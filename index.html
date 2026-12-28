@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v319-splash-style">
+<style id="v321-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -524,7 +524,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v319-upload-style">
+<style id="v321-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -3311,7 +3311,7 @@ body:not(.lgn-bg) #app[data-stk] .attw > .aseg.tabseg {
 </style>
 
 <header><div class="w"><div class="ht"><h1>ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്</h1><div id="whoami"></div></div><div class="row" style="gap:6px;align-items:center;flex:none"><span id="fbPill" class="cloud-pill" hidden><i></i><span>Cloud</span></span><div id="who" class="row"></div></div></div></header>
-<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 319 -->
+<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 321 -->
 <main class="w" id="app"></main>
 <div id="msg" role="status" hidden></div><input id="backupFile" type="file" accept="application/json,.json" hidden>
 <script>
@@ -5070,7 +5070,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:319,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V319_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:321,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V321_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -5182,7 +5182,7 @@ osave:()=>{if(!clsEd())return;const i=myInst(),z=D.inst.find(q=>q.id==i);if(!z)r
 clsave:()=>{if(!clsEd())return;const i=myInst(),z=D.inst.find(q=>q.id==i);if(!z)return;const nc=[...Array(11).keys()].filter(c=>$('cc'+c)?.checked),add=nc.filter(c=>!z.cls.includes(c)),rem=z.cls.filter(c=>!nc.includes(c));
 if(!nc.length)return say('കുറഞ്ഞത് ഒരു ക്ലാസ് വേണം.');if(!add.length&&!rem.length)return say('മാറ്റമൊന്നുമില്ല.');
 const bad=rem.filter(c=>act(D.students).some(s=>!isH(s)&&s.inst==i&&s.cls==c));if(bad.length)return say('കുട്ടികളുള്ള ക്ലാസ് ('+bad.join(', ')+') ഒഴിവാക്കാൻ കഴിയില്ല.');
-if(!pwOk(U.user.aid,V('ccpw')))return say('പാസ്‌വേഡ് തെറ്റാണ്.');
+if(!window.__irfPwVerified&&!pwOk(U.user.aid,V('ccpw')))return say('പാസ്‌വേഡ് തെറ്റാണ്.');
 rem.forEach(c=>{const d=D.divs&&D.divs[i+'|'+c];if(d){Object.keys(d.sep).forEach(sid=>sepOff(i,c,sid));delete D.divs[i+'|'+c]}});
 const old=z.cls.join(', ');z.cls=nc;z.clsChk=D.year;log(i+' ക്ലാസുകൾ മാറ്റി ('+U.user.name+')',old,nc.join(', '));save();say('ക്ലാസുകൾ സേവ് ചെയ്തു.');render()},
 divon:()=>{const i=myInst(),c=+U.dvc;if(!i||divOn(i,c)||!clsEd())return;if(!(D.inst.find(q=>q.id==i).cls||[]).includes(c))return;D.divs=D.divs||{};D.divs[i+'|'+c]={sep:{}};act(D.students).filter(q=>!isH(q)&&q.inst==i&&q.cls==c).forEach(q=>{q.div=q.div||'A'});log(i+' ക്ലാസ് '+c+' ഡിവിഷനാക്കി',null,'A, B');save();say('ക്ലാസ് '+c+' ഡിവിഷനാക്കി. കുട്ടികൾ എല്ലാവരും A-യിൽ ആണ്; ടിക് ചെയ്ത് B-യിലേക്ക് മാറ്റുക.');render()},
@@ -6531,7 +6531,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v319-firebase-bridge">
+<script id="v321-firebase-bridge">
 (function(){
 'use strict';
 
@@ -6594,6 +6594,7 @@ function initFirebase(){
     fbAuth=firebase.auth(fbApp);
     fbDb=firebase.firestore(fbApp);
     fbReady=true;
+    try{fbAuth.setPersistence(firebase.auth.Persistence.LOCAL).catch(()=>{})}catch(_){}
     try{fbDb.enablePersistence({synchronizeTabs:true}).catch(()=>{})}catch(_){}
     return true;
   }catch(e){
@@ -7221,6 +7222,7 @@ async function syncAllCloudAccounts(){
 }
 
 // ===== REAL FIREBASE LOGIN (NO hardcoded ctl / 1234!) =====
+let fbManualLogin=false,fbRestoring=false;
 async function fbLogin(){
   const raw=V('lu').trim(),v=raw.toLowerCase(),p=V('lp'),lpEl=$('lp'),dobPicked=lpEl&&lpEl.dataset.dob||'';
   if(!raw||!p)return say('ID-യും Password-ഉം നൽകുക.');
@@ -7242,6 +7244,7 @@ async function fbLogin(){
   }
 
   let signedUser=null,lastErr=null;
+  fbManualLogin=true;
   setPill('busy','Signing in…');
   for(const [em,pw] of attempts){
     try{
@@ -7253,6 +7256,7 @@ async function fbLogin(){
     }
   }
   if(!signedUser){
+    fbManualLogin=false;
     setPill('err','Sign in failed');
     if(lastErr&&lastErr.code==='auth/network-request-failed')return say('ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിക്കുക.');
     if(lastErr&&lastErr.code==='auth/too-many-requests')return say('കൂടുതൽ തവണ ശ്രമിച്ചു. കുറച്ചു കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക.');
@@ -7290,16 +7294,137 @@ async function fbLogin(){
     console.error('Post-login load error:',e);
     setPill('err','Load Error');
     say('ഡാറ്റ ലോഡ് ചെയ്യാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിക്കുക.');
+  }finally{
+    fbManualLogin=false;
   }
 }
 
+// ===== REAL FIREBASE RE-AUTHENTICATION FOR ALL PASSWORD-GATED ACTIONS =====
+async function verifyPwWithFirebase(rawPw){
+  const pw=String(rawPw||'');
+  if(!pw)return false;
+  if(!fbAuth||!fbAuth.currentUser||!fbAuth.currentUser.email){
+    return (typeof pwOk==='function')?pwOk(U.user&&U.user.aid?U.user.aid:'ctl',pw):false;
+  }
+  const em=fbAuth.currentUser.email;
+  const tries=[pw];
+  const dp=dig(pw);if(dp&&dp.length>=6&&dp!==pw)tries.push(dp);
+  for(const candidate of tries){
+    try{
+      const cred=firebase.auth.EmailAuthProvider.credential(em,candidate);
+      await fbAuth.currentUser.reauthenticateWithCredential(cred);
+      return true;
+    }catch(e){
+      if(e&&e.code==='auth/too-many-requests')throw new Error('കൂടുതൽ തവണ തെറ്റായി ശ്രമിച്ചു. കുറച്ചു കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക.');
+      if(e&&e.code==='auth/network-request-failed')throw new Error('ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിക്കുക.');
+    }
+  }
+  return false;
+}
+window.verifyPwWithFirebase=verifyPwWithFirebase;
+
+window.verifyCurrentLogin=verifyCurrentLogin=function(onOK){
+  const old=document.getElementById('pwverify');if(old)old.remove();
+  const isMainUser=(fbAuth&&fbAuth.currentUser&&(fbAuth.currentUser.email||'').toLowerCase()===MAIN_CTL_EMAIL);
+  const labelHint=isMainUser
+    ?'ഈ പ്രധാന പ്രവർത്തനം തുടരാൻ മെയിൻ കൺട്രോളറുടെ ലോഗിൻ പാസ്‌വേഡ് നൽകുക.'
+    :'ഈ പ്രധാന പ്രവർത്തനം തുടരാൻ നിങ്ങളുടെ നിലവിലെ ലോഗിൻ പാസ്‌വേഡ് നൽകുക.';
+  const o=document.createElement('div');
+  o.id='pwverify';o.className='ask-ov';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');
+  o.innerHTML='<div class="ask-bd"></div><div class="ask-card"><div class="ask-ic">'+svgI('lock')+'</div><div class="ask-tt">Confirm your login password</div><div class="ask-msg">'+labelHint+'</div><div style="width:100%;margin:12px 0"><input id="pwverifyval" type="password" autocomplete="current-password" placeholder="Login Password" style="width:100%;box-sizing:border-box;padding:12px;border:1px solid #cbd5e1;border-radius:10px"></div><div class="ask-acts"><button type="button" id="pwverifyno" class="ask-no">Cancel</button><button type="button" id="pwverifyyes" class="ask-yes">Confirm</button></div></div>';
+  document.body.appendChild(o);
+  const close=()=>{o.classList.remove('on');setTimeout(()=>o.remove(),200)};
+  const noBtn=document.getElementById('pwverifyno');
+  const yesBtn=document.getElementById('pwverifyyes');
+  const bd=o.querySelector('.ask-bd');
+  const inpEl=document.getElementById('pwverifyval');
+  const msgEl=o.querySelector('.ask-msg');
+  if(noBtn)noBtn.onclick=close;
+  if(bd)bd.onclick=close;
+  let busy=false;
+  const submit=async()=>{
+    if(busy)return;
+    const v=inpEl?inpEl.value:'';
+    if(!v){msgEl.textContent='പാസ്‌വേഡ് നൽകുക.';msgEl.style.color='#c0262d';if(inpEl)inpEl.focus();return;}
+    busy=true;if(yesBtn)yesBtn.disabled=true;
+    msgEl.textContent='പരിശോധിക്കുന്നു…';msgEl.style.color='#1553b8';
+    try{
+      const ok=await verifyPwWithFirebase(v);
+      if(!ok){
+        msgEl.textContent='പാസ്‌വേഡ് ശരിയല്ല. വീണ്ടും ശ്രമിക്കുക.';
+        msgEl.style.color='#c0262d';
+        if(inpEl){inpEl.value='';inpEl.focus();}
+        return;
+      }
+      close();
+      onOK&&onOK();
+    }catch(err){
+      msgEl.textContent=String(err&&err.message||'പരിശോധിക്കാൻ കഴിഞ്ഞില്ല.');
+      msgEl.style.color='#c0262d';
+    }finally{
+      busy=false;if(yesBtn)yesBtn.disabled=false;
+    }
+  };
+  if(yesBtn)yesBtn.onclick=submit;
+  if(inpEl)inpEl.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();submit()}};
+  requestAnimationFrame(()=>o.classList.add('on'));
+  setTimeout(()=>inpEl?.focus(),60);
+};
+
+// Also sync block/unblock & controller deletion directly to Firebase roles/{uid} (server-side lockout!)
+if(typeof A==='object'&&A){
+  const _origBlock=A.block;
+  if(typeof _origBlock==='function'){
+    A.block=function(x){
+      const res=_origBlock.apply(this,arguments);
+      try{
+        if(fbReady&&fbAuth&&fbAuth.currentUser&&activeRoleDoc&&activeRoleDoc.role==='ctl'&&x&&x!=='ctl'){
+          const blocked=!!D.blocked[x];
+          fbDb.collection('roles').where('id','==',x).get().then(qs=>{
+            qs.forEach(doc=>doc.ref.update({blocked,updatedAt:Date.now()}).catch(()=>{}));
+          }).catch(()=>{});
+        }
+      }catch(_){}
+      return res;
+    };
+  }
+  const _origCdelyes=A.cdelyes;
+  if(typeof _origCdelyes==='function'){
+    A.cdelyes=function(x){
+      const res=_origCdelyes.apply(this,arguments);
+      try{
+        if(fbReady&&fbAuth&&fbAuth.currentUser&&activeRoleDoc&&activeRoleDoc.role==='ctl'&&x&&x!=='ctl'){
+          fbDb.collection('roles').where('id','==',x).get().then(qs=>{
+            qs.forEach(doc=>doc.ref.update({blocked:true,updatedAt:Date.now()}).catch(()=>{}));
+          }).catch(()=>{});
+        }
+      }catch(_){}
+      return res;
+    };
+  }
+  // Class Save (ccpw): also verify using real Firebase Auth password instead of old local pwOk()
+  const _origCsave=A.csave;
+  if(typeof _origCsave==='function'){
+    A.csave=async function(...args){
+      const v=V('ccpw');
+      if(!v)return say('പാസ്‌വേഡ് നൽകുക.');
+      try{
+        const ok=await verifyPwWithFirebase(v);
+        if(!ok)return say('പാസ്‌വേഡ് തെറ്റാണ്.');
+      }catch(e){return say(e.message||'പാസ്‌വേഡ് പരിശോധിക്കാൻ കഴിഞ്ഞില്ല.');}
+      window.__irfPwVerified=true;
+      try{return _origCsave.apply(this,args);}
+      finally{window.__irfPwVerified=false;}
+    };
+  }
+}
 // Wire actions safely
 if(typeof A==='object'&&A){
   A.login=()=>{fbLogin()};
   A.fbsync=()=>{syncAllCloudAccounts()};
   const _origLogout0=A.logout0;
   A.logout0=()=>{
-    clearUnsubs();activeRoleDoc=null;resetTrackers();
+    clearUnsubs();activeRoleDoc=null;resetTrackers();try{localStorage.removeItem(KEY)}catch(_){}
     if(fbAuth&&fbAuth.currentUser){fbAuth.signOut().catch(()=>{})}
     setPill('','');
     if(typeof _origLogout0==='function')_origLogout0();
@@ -7307,7 +7432,7 @@ if(typeof A==='object'&&A){
   const _origLogout=A.logout;
   A.logout=()=>{
     askOK('ലോഗൗട്ട് ചെയ്യണോ?',()=>{
-      clearUnsubs();activeRoleDoc=null;resetTrackers();
+      clearUnsubs();activeRoleDoc=null;resetTrackers();try{localStorage.removeItem(KEY)}catch(_){}
       if(fbAuth&&fbAuth.currentUser){fbAuth.signOut().catch(()=>{})}
       viewYear('cur');U.user=null;U.lt='normal';U.pg=[];__lastRootBack=0;window.__hd=0;
       setPill('','');
@@ -7668,8 +7793,62 @@ window.addEventListener('online',()=>{if(fbAuth&&fbAuth.currentUser){if(fbDirty)
 window.addEventListener('offline',()=>{if(U.user)setPill('err','Offline')});
 
 initFirebase();
+// Keep user logged in across page refreshes & app restarts until explicit Logout!
+if(fbReady&&fbAuth){
+  let authChecked=false;
+  const finishSplash=()=>{
+    const sp=document.getElementById('irfSplash');
+    if(sp&&!sp.classList.contains('hide')){
+      sp.classList.add('hide');
+      setTimeout(()=>{if(sp&&sp.parentNode)sp.parentNode.removeChild(sp)},460);
+    }
+  };
+  fbAuth.onAuthStateChanged(async user=>{
+    if(authChecked)return;
+    authChecked=true;
+    if(!user||U.user||fbManualLogin||fbRestoring){
+      return;
+    }
+    fbRestoring=true;
+    setPill('busy','Loading…');
+    try{
+      const emailLower=(user.email||'').toLowerCase();
+      let roleDoc=null;
+      if(emailLower===MAIN_CTL_EMAIL){
+        roleDoc={role:'ctl',id:'ctl',email:emailLower,blocked:false};
+      }else{
+        const rSnap=await fbDb.doc('roles/'+user.uid).get();
+        if(rSnap.exists)roleDoc=rSnap.data();
+      }
+      if(!roleDoc||roleDoc.blocked){
+        await fbAuth.signOut();
+        try{localStorage.removeItem(KEY)}catch(_){}
+        setPill('','');
+        finishSplash();
+        return;
+      }
+      activeRoleDoc=roleDoc;
+      await loadFromFirestore(roleDoc);
+      attachRealtimeListeners();
+      login(roleDoc.id,false);
+      if(U.user){
+        const isMainAccount=(emailLower===MAIN_CTL_EMAIL||roleDoc.id==='ctl');
+        if(isMainAccount||roleDoc.pwChanged===true){delete U.user.must;}
+        else{U.user.must=true;}
+        render();
+      }
+      setPill('ok','Synced');
+    }catch(e){
+      console.error('Session restore failed:',e);
+      setPill('err','Offline');
+    }finally{
+      fbRestoring=false;
+      finishSplash();
+    }
+  });
+}
 window.irfCloud={
-  version:319,
+  version:321,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -7680,7 +7859,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v319-splash-script">
+<script id="v321-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
