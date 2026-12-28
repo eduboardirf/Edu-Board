@@ -1,7 +1,7 @@
 {
-  "name": "IRFANIYYA Educational Board",
-  "short_name": "Irfaniyya",
-  "description": "Irfaniyya Educational Board Portal",
+  "name": "Edu-Board",
+  "short_name": "Edu-Board",
+  "description": "Edu-Board",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
