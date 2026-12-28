@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v314-splash-style">
+<style id="v317-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -523,6 +523,37 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.busy i{background:#fbbf24;box-shadow:0 0 0 2.5px rgba(251,191,36,.35)}
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
+</style>
+<style id="v317-upload-style">
+.upbox{
+  display:flex;flex-direction:column;gap:6px;
+  padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
+  background:rgba(244,248,255,.85);margin:4px 0;
+}
+.upbox label{font:600 12.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#153673}
+.upbox input[type=file]{font-size:12.5px;color:#1e293b;max-width:100%}
+.upbox-st{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#475569}
+.upbox-st a{color:#1553b8;font-weight:600;text-decoration:underline}
+.upbox-clr{border:1px solid #cbd5e1;background:#fff;color:#b91c1c;border-radius:8px;padding:3px 9px;font-size:11.5px;cursor:pointer}
+.upbox-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.upbox-row select,.upbox-custom{
+  padding:7px 10px;border:1px solid #b6c9ea;border-radius:9px;background:#fff;
+  font:500 12.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;max-width:100%;
+}
+.upbox-custom{min-width:140px;flex:1}
+.doc-list{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.doc-item{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding:9px 12px;border:1px solid #d5e2f7;border-radius:11px;background:#f8fbff;
+}
+.doc-item b{font:600 13px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c}
+.doc-item small{display:block;font-size:11.5px;color:#64748b}
+.doc-item-acts{display:flex;gap:6px;align-items:center}
+.doc-open{
+  padding:5px 11px;border-radius:8px;background:#1553b8;color:#fff !important;
+  font:600 12px/1.2 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;text-decoration:none;
+}
+.doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
 </head><body>
 <link rel="icon" type="image/png" href="data:image/png;base64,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">
@@ -3280,7 +3311,7 @@ body:not(.lgn-bg) #app[data-stk] .attw > .aseg.tabseg {
 </style>
 
 <header><div class="w"><div class="ht"><h1>ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്</h1><div id="whoami"></div></div><div class="row" style="gap:6px;align-items:center;flex:none"><span id="fbPill" class="cloud-pill" hidden><i></i><span>Cloud</span></span><div id="who" class="row"></div></div></div></header>
-<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 314 -->
+<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 317 -->
 <main class="w" id="app"></main>
 <div id="msg" role="status" hidden></div><input id="backupFile" type="file" accept="application/json,.json" hidden>
 <script>
@@ -3607,7 +3638,18 @@ const photo=x=>x.photo?`<img class="ph" src="${x.photo}" alt="${esc(x.name)} ഫ
 const pl=(a,b)=>b?`<div class="pl"><small>${a}</small><b>${b}</b></div>`:'';
 const photoBox=(x,main)=>`<div class="phbox"><div class="phcol">${photo(x)}${canRec(x)&&canEd()?`<label class="upl">${x.photo?'Change Photo':'Upload Photo'}<input type="file" accept="image/*" id="photo" data-id="${esc(x.id)}"></label>`:''}</div><div class="phmain">${main||''}</div></div>`;
 const DOCS=['ജനന സർട്ടിഫിക്കറ്റ്','ടിസി','യോഗ്യതാ സർട്ടിഫിക്കറ്റ്','തിരിച്ചറിയൽ രേഖ','മറ്റ് രേഖ'];
-const docCard=x=>!seeDocs(x)?'':card(x.stream?'രേഖകൾ':'രേഖകളും സർട്ടിഫിക്കറ്റുകളും',x.docUrl?`<a href="${esc(x.docUrl)}" target="_blank" rel="noopener">Google Drive തുറക്കുക</a>`:'<div class="mut">ലിങ്ക് ചേർത്തിട്ടില്ല.</div>');
+const docCard=x=>!seeDocs(x)?'':(()=>{
+  const docs=Array.isArray(x.docs)?x.docs.slice():[];
+  if(!docs.length&&x.docUrl){docs.push({type:'രേഖ',name:'അപ്‌ലോഡ് ചെയ്ത ഫയൽ',url:x.docUrl})}
+  const ed=canEd()&&canRec(x);
+  const rows=docs.length
+    ?'<div class="doc-list">'+docs.map((d,idx)=>`<div class="doc-item"><div><b>${esc(d.name||d.type||'രേഖ')}</b><small>${esc(d.type||'')}${d.size?' · '+esc(d.size):''}</small></div><div class="doc-item-acts"><a class="doc-open" href="${esc(d.url)}" target="_blank" rel="noopener">തുറക്കുക</a>${ed?`<button type="button" class="upbox-clr" data-docdel="${esc(x.id)}" data-docidx="${idx}">നീക്കം</button>`:''}</div></div>`).join('')+'</div>'
+    :'<div class="mut" style="margin-bottom:8px">ഫയലുകൾ ചേർത്തിട്ടില്ല.</div>';
+  const types=x.stream?STU_DOC_TYPES:(x.mg||x.role==='board'||x.role==='exam'||x.role==='ctl'?GEN_DOC_TYPES:STF_DOC_TYPES);
+  const folderTxt=personDriveFolder(x).join(' / ');
+  const up=ed?`<div class="upbox"><label for="pdoc_file_${esc(x.id)}">പുതിയ രേഖ ചേർക്കുക (പരമാവധി ${MAX_UPLOAD_MB} MB)</label><div class="upbox-row"><select id="pdoc_dt_${esc(x.id)}" data-pdocdt="${esc(x.id)}">${types.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('')}</select><input type="text" id="pdoc_dc_${esc(x.id)}" class="upbox-custom" placeholder="രേഖയുടെ പേര്" hidden></div><input type="file" id="pdoc_file_${esc(x.id)}" data-pdoc="${esc(x.id)}"><div class="upbox-st"><span>ഏത് ഫയലും തിരഞ്ഞെടുക്കാം · പേര് തനിയെ നൽകും</span></div><div class="doc-path-hint">Drive ഫോൾഡർ: ${esc(folderTxt)}</div></div>`:'';
+  return card(x.stream?'രേഖകൾ':'രേഖകളും സർട്ടിഫിക്കറ്റുകളും',rows+up);
+})();
 const svc=x=>{const f=x.jin||x.joined;return x.status=='active'?dur(f):x.out?dur(f,x.out)+' (പിരിഞ്ഞ '+dmy(x.out)+' വരെ)':'—'};
 const prevCard=x=>(x.prev&&x.prev.length)?card('മുൻ സർവീസ്',`<div class="fit">${table(['സ്ഥാപനം','ചേർന്നത്','പിരിഞ്ഞത്','കാലയളവ്'],x.prev.map(r=>[esc(iname(r.inst)),dmy(r.from),dmy(r.to),dur(r.from,r.to)]))}</div>`):'';
 function staffProfile(id){const x=sf(id),i=x.inst,subj=Object.entries(D.assign).filter(([k,t])=>t==x.id&&k.startsWith(i+'|')).map(([k])=>{const[,c,id]=k.split('|'),z=subs(i,+c).find(y=>y.id==id);return z&&[c,esc(z.name)]}).filter(Boolean);
@@ -4098,7 +4140,7 @@ const bSyl=()=>{
   }
   const annualBody=`<div class="row">${pick('ascls','ക്ലാസ്',clsOpts)}${canCtl()?btn('asyled',ed?'Done':'Edit','',ed?'sm':'g sm'):''}</div>`+editBlk;
   const addMonBody=`<div class="mut">വാർഷിക സിലബസിൽ ചേർത്ത സബക്കുകളിൽ ഈ മാസം പഠിപ്പിക്കേണ്ട പാഠം മുതൽ വരെ മാത്രം ചേർക്കുക. കിതാബ് വാർഷിക സിലബസ് അനുസരിച്ച് തനിയെ വരും.</div><div class="row">${pick('mscls','ക്ലാസ്',clsOpts)}${sel('ym','മാസം',YM('s').map(z=>[z,z]))}${sel('ys','സബക്ക്',sOpts(mc))}${inp('yf','പാഠം മുതൽ')}${inp('yt','പാഠം വരെ')}${btn('syl','Publish')}</div>`;
-  const circNewBody=`<div class="row">${inp('ct','വിഷയം')}${inp('cu','PDF ലിങ്ക് (https://)','','url')}${btn('circ','Publish')}</div>`,addBar=(k,open)=>canCtl()?`<div class="row">${btn(k,open?'Close':'Add',"",open?'sm':'g sm')}</div>`:'';
+  const circNewBody=`<div class="row">${inp('ct','വിഷയം')}${docUploadBox('cu','സർക്കുലർ ഫയൽ അപ്‌ലോഡ്','')}${btn('circ','Publish')}</div>`,addBar=(k,open)=>canCtl()?`<div class="row">${btn(k,open?'Close':'Add',"",open?'sm':'g sm')}</div>`:'';
   const circListBody=D.circ.length?`<div class="fit">${table(['വിഷയം','PDF'],D.circ.map(c=>[esc(c.t),/^https:\/\//.test(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">തുറക്കുക</a>`:'<span class="mut">ലിങ്ക് ചേർത്തിട്ടില്ല</span>']))}</div>`:'<div class="mut">സർക്കുലറുകൾ ഒന്നുമില്ല.</div>';
   const monRows=[...D.syl].map(z=>{let sid=z.sid;if(!sid){const o=[...D.mand[z.cls||0].map((n,k)=>['m'+k,n]),...(D.copt||[]).filter(x=>x.cls==z.cls).map(x=>[x.id,x.name])].find(q=>q[1]==z.sub);sid=o?o[0]:'';}let sub=z.sub;if(!sid&&sbPh(sub)){const n=+(String(sub).match(/(\d+)\s*$/)||[])[1];if(n&&D.mand[z.cls||0][n-1]!==undefined){sid='m'+(n-1);sub=D.mand[z.cls][n-1]}}return {...z,sub,sid,no:sid?sbNo(z.cls,sid):99}}),mi=YM('s');
   monRows.sort((p,q)=>p.cls-q.cls||mi.indexOf(p.m)-mi.indexOf(q.m)||p.no-q.no);
@@ -4113,6 +4155,36 @@ function bOver(){const l=act(D.students).filter(s=>!isH(s)&&pubOf(s)&&s.marks.an
 
 /* controller */
 const instPick=()=>`<section class="card">${pick('ci','സ്ഥാപനം',D.inst.map(i=>[i.id,i.name]))}</section>`;
+const MAX_UPLOAD_MB=5;
+const STU_DOC_TYPES=['ആധാർ','ബർത്ത് സർട്ടിഫിക്കറ്റ്','ടിസി','മാർക്ക് ലിസ്റ്റ്','പാസ്‌പോർട്ട്','മറ്റ് രേഖ'];
+const STF_DOC_TYPES=['ആധാർ','യോഗ്യതാ സർട്ടിഫിക്കറ്റ്','പരിചയ സർട്ടിഫിക്കറ്റ്','ബർത്ത് സർട്ടിഫിക്കറ്റ്','മറ്റ് രേഖ'];
+const GEN_DOC_TYPES=['ആധാർ','സർട്ടിഫിക്കറ്റ്','മറ്റ് രേഖ'];
+function docTypesFor(id){
+  if(id==='du'||id==='pdu')return STU_DOC_TYPES;
+  if(id==='fdu'||id==='pl')return STF_DOC_TYPES;
+  return GEN_DOC_TYPES;
+}
+function docUploadBox(id,label,val){
+  const v=String(val||'');
+  const isCirc=(id==='cu');
+  const types=docTypesFor(id);
+  const typeUi=isCirc?'':`<div class="upbox-row"><select id="${esc(id)}_dt" data-updt="${esc(id)}">${types.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('')}</select><input type="text" id="${esc(id)}_dc" class="upbox-custom" placeholder="രേഖയുടെ പേര്" hidden></div>`;
+  const st=v
+    ?`<div class="upbox-st"><span>✓ ഫയൽ അപ്‌ലോഡ് ചെയ്തിട്ടുണ്ട് · <a href="${esc(v)}" target="_blank" rel="noopener">തുറക്കുക</a></span><button type="button" class="upbox-clr" data-upclr="${esc(id)}">നീക്കം ചെയ്യുക</button></div>`
+    :`<div class="upbox-st" id="${esc(id)}_st">പരമാവധി ${MAX_UPLOAD_MB} MB · പേരും ഫോൾഡറും തനിയെ സെറ്റ് ആകും</div>`;
+  return `<div class="upbox"><label for="${esc(id)}_file">${esc(label)} (പരമാവധി ${MAX_UPLOAD_MB} MB)</label>${typeUi}<input type="hidden" id="${esc(id)}" value="${esc(v)}"><input type="file" id="${esc(id)}_file" data-upbox="${esc(id)}">${st}</div>`;
+}
+function personDriveFolder(x){
+  if(!x)return ['General'];
+  const iName=x.inst?(iname(x.inst)||('Institution '+x.inst)):'Board';
+  const pLabel=String(x.name||x.id||'Unknown').trim()+(x.id?' ('+x.id+')':'');
+  if(x.stream)return [iName,'Students',pLabel];
+  if(x.mg)return [iName,'Management',pLabel];
+  if(x.role==='board')return ['Board','Board Members',pLabel];
+  if(x.role==='exam')return ['Board','Mufattish',pLabel];
+  if(x.role==='ctl')return ['Board','Controllers',pLabel];
+  return [iName,'Staff',pLabel];
+}
 const IF=[['name','പേര്'],['place','സ്ഥലം'],['district','ജില്ല'],['address','മേൽവിലാസം'],['phone','ഫോൺ (ആദ്യ പാസ്‌വേഡ്) *','tel'],['email','ഇമെയിൽ (ലോഗിൻ യൂസർ നെയിം) *','email'],['since','അംഗീകാരം / നിലവിൽ വന്ന തീയതി','date'],['reg','അഫിലിയേഷൻ / രജിസ്ട്രേഷൻ നമ്പർ']],COM=[['pres','പ്രസിഡൻ്റ്'],['sec','സെക്രട്ടറി'],['tres','ട്രഷറർ']];
 const iform=(z,save)=>`<div class="form"><div class="mut">ഇമെയിൽ = ലോഗിൻ യൂസർ നെയിം; ഫോൺ നമ്പർ = ആദ്യ പാസ്‌വേഡ്. രണ്ടും നിർബന്ധം.</div>${IF.map(([k,l,t])=>inp('i_'+k,l,z[k]||'',t||'text')).join('')}<fieldset><legend>വിഭാഗങ്ങൾ (ഒന്നോ രണ്ടോ തിരഞ്ഞെടുക്കുക)</legend><label class="ck"><input type="checkbox" id="it_s"${(z.types||['shariat','hifz']).includes('shariat')?' checked':''}>ശരീഅത്ത്</label><label class="ck"><input type="checkbox" id="it_h"${(z.types||['shariat','hifz']).includes('hifz')?' checked':''}>ഹിഫ്ള്</label></fieldset>${z.id&&(z.cls||[]).length?'<div class="mut">ക്ലാസുകൾ ചേർക്കാനും ഒഴിവാക്കാനും പ്രൊഫൈലിലെ "ക്ലാസുകൾ" കാർഡ് ഉപയോഗിക്കുക.</div>':`<fieldset><legend>ക്ലാസുകൾ (ശരീഅത്തിന് മാത്രം)</legend>${[...Array(11).keys()].map(c=>`<label class="ck"><input type="checkbox" id="ic${c}"${z.cls?.includes(c)?' checked':''}>${c}</label>`).join('')}</fieldset>`}${COM.map(([k,l])=>inp('i_'+k+'n',l+': പേര്',z.com?.[k]?.n||'')+inp('i_'+k+'p',l+': ഫോൺ',z.com?.[k]?.p||'','tel')).join('')}</div><div class="row">${btn(save,'Save')}${btn('icancel','Cancel','','g')}</div>`;
 const readInst=()=>{const o={types:[$('it_s')?.checked?'shariat':null,$('it_h')?.checked?'hifz':null].filter(Boolean),com:{},cls:[...Array(11).keys()].filter(c=>$('ic'+c)?.checked)};IF.forEach(([k])=>o[k]=V('i_'+k));COM.forEach(([k])=>o.com[k]={n:V('i_'+k+'n'),p:V('i_'+k+'p')});return o};
@@ -4187,7 +4259,7 @@ const stuEditForm=s=>stuEditBase(s)+stuFdEdit(s);
 const readFD=()=>{const o={};document.querySelectorAll('[data-fd]').forEach(e=>{if(e.type=='checkbox'){o[e.dataset.fd]=e.checked?'1':'';return}const v=e.value.trim();o[e.dataset.fd]=keepCase(e)?v:v.toUpperCase()});if(o.aadhaar)o.aadhaar=o.aadhaar.replace(/\D/g,'');return o};
 const fdErr=o=>qErr(o)||(o.aadhaar&&!/^\d{12}$/.test(o.aadhaar)?'ആധാർ നമ്പർ കൃത്യം 12 അക്കം ആയിരിക്കണം (കൂടാനോ കുറയാനോ പാടില്ല).':o.email&&!/^\S+@\S+\.\S+$/.test(o.email)?'ശരിയായ ഇ-മെയിൽ ചേർക്കുക.':'');
 function saveFD(p,o){const old=p.fd||{},ch=Object.keys(o).filter(k=>(old[k]||'')!=o[k]);p.fd=Object.assign({},old,o);if(ch.length)log(p.inst+' ഫോം വിവരങ്ങൾ തിരുത്തി, '+p.name+' ('+p.id+')',null,ch.length+' ഫീൽഡ്')}
-const memEditForm=x=>`<div class="form">${inp('mname','പേര്',x.name)}${inp('mdesig','സ്ഥാനം',x.desig)}${inp('mjoin','ചുമതലയിൽ പ്രവേശിച്ച തീയതി',x.joined||'','date')}${inp('mphone','മൊബൈൽ / WhatsApp നമ്പർ (അന്താരാഷ്ട്ര നമ്പർ ആകാം)',x.phone||'','tel')}${inp('mdu','Google Drive ലിങ്ക് (രേഖകളും സർട്ടിഫിക്കറ്റുകളും)',x.docUrl||'','url')}</div>`+fdEdit(x);
+const memEditForm=x=>`<div class="form">${inp('mname','പേര്',x.name)}${inp('mdesig','സ്ഥാനം',x.desig)}${inp('mjoin','ചുമതലയിൽ പ്രവേശിച്ച തീയതി',x.joined||'','date')}${inp('mphone','മൊബൈൽ / WhatsApp നമ്പർ (അന്താരാഷ്ട്ര നമ്പർ ആകാം)',x.phone||'','tel')}${docUploadBox('mdu','രേഖകളും സർട്ടിഫിക്കറ്റുകളും അപ്‌ലോഡ്',x.docUrl||'')}</div>`+fdEdit(x);
 function memProfile(id){const x=mem(id);if(!x)return card('കണ്ടെത്തിയില്ല','');if(U.pe==id&&canEd())return card(esc(x.name),memEditForm(x)+`<div class="row">${btn('emsave','Save',id)}${btn('pcancel','Cancel','','g')}${canCtl()?btn('mdel','Remove',id,'g'):''}</div>`);return card(hdr(x),photoBox(x,pl('സ്ഥാനം',esc(x.desig))+pl('സ്ഥാപനം',esc(iname(x.inst)))+(U.user.type=='ctl'?pl('ID',esc(x.id)):'')+pl('ഫോൺ',esc(x.phone||fdv(x,'phone')))))+fdCards(x)+docCard(x)+printCard(x)}
 const cmCard=z=>{const l=D.mgmt.filter(m=>m.inst==z.id);return card(`<span class="hd"><span>മാനേജ്മെൻ്റ് കമ്മിറ്റി (ഫോം 2)</span>${canCtl()&&!U.ma?'<button class="sm" data-a="madd">+ Add</button>':''}</span>`,(canCtl()&&U.ma?`<div class="form">${inp('mn','പേര്')}${inp('md','സ്ഥാനം')}${inp('mph','മൊബൈൽ','','tel')}${inp('mad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')}</div><div class="row">${btn('mnew','Add')}${btn('macancel','Cancel','','g')}</div>`:'')+(l.length?`<div class="fit">${table(['പേര്','സ്ഥാനം','ഫോൺ',''],l.map(m=>[esc(m.name),esc(m.desig),esc(m.phone)||'—',seeDocs(m)?`<button class="g sm" data-a="mprof" data-x="${m.id}">Details</button>`:'']))}</div>`:'<div class="mut">ആരെയും ചേർത്തിട്ടില്ല.</div>'))};
 /* ---- PDF sheet ---- */
@@ -4413,12 +4485,12 @@ const STU_ST=[['active','Active'],['transferred','Transferred'],['dropout','Drop
 const hdr=x=>`<span class="hd"><span>${esc(x.name)}</span>${['teacher','head','board'].includes(U.user.type)?'':canEd()?`<button class="g sm" data-a="pedit" data-x="${esc(x.id)}">Edit</button>`:`<button class="g sm" data-a="ask">Edit</button>`}</span>`;
 const statusSel=(id,list,cur)=>sel(id,'നില',list.some(([v])=>v==cur)?list:[...list,[cur,stl(cur)]],cur);
 const moveFields=(p,g)=>`<div data-g="${g}" data-st="transferred" hidden>${sel(g=='s'?'eti':'fti','മാറുന്ന സ്ഥാപനം',D.inst.filter(z=>z.id!=p.inst).map(z=>[z.id,z.name+' (ക്ലാസ് '+z.cls.join(', ')+')']),'')}</div><div data-g="${g}" data-st="transferred dropout dismissed resigned" hidden>${inp(g=='s'?'esr':'fsr','കാരണം (നിർബന്ധം)')}</div>`;
-const stuEditBase=s=>{const z=D.inst.find(i=>i.id==s.inst),H=isH(s);return `<div class="form">${inp('en','പേര്',s.name)}${sel('es2','വിഭാഗം',STREAMS,s.stream)}${inp('ej','അഡ്മിഷൻ തീയതി',s.joined,'date')}${inp('edob','ജനനത്തീയതി',s.dob,'date')}${H?sel('et','മുഹഫിള്',[['','ആരുമില്ല'],...muh(s.inst).map(x=>[x.id,x.name])],s.teacher)+`<div class="pair"><span>ഹിഫ്ളായത്</span><div>${inp('ez','ജുസ്അ്',s.juz,'number','n')}${inp('ezp','പേജ്',s.page??0,'number','n')}</div></div>`+Object.entries(HEX).map(([e,t])=>inp('ex'+e,'ഹിഫ്ള് '+t+' (100-ൽ)',s.hm[e]??'','number','n')).join(''):sel('ec','ക്ലാസ്',z.cls.map(c=>[c,c]),s.cls)}${inp('eadm','സ്ഥാപനത്തിലെ അഡ്മിഷൻ നമ്പർ',s.adm)+inp('el','സ്ഥലം',s.place)}${inp('efa','പിതാവിൻ്റെ പേര്',s.father)}${inp('emo','മാതാവ്',s.mother)}${inp('ep','രക്ഷിതാവിൻ്റെ പേര് (ആധാർ പ്രകാരം)',s.parent)}${inp('eh','ഫോൺ നമ്പർ',s.phone,'tel')}${inp('ea','വിലാസം (ആധാർ പ്രകാരം)',s.addr)}${statusSel('est',STU_ST,s.status)}${moveFields(s,'s')}${inp('du','Google Drive ലിങ്ക് (രേഖകൾ)',s.docUrl||'','url')}</div>`+'<b>ഹോസ്റ്റൽ ഹാജർ</b>'+table(['മാസം','ഹാജർ','ആകെ'],Object.entries(s.hostel||{}).map(([m,a],n)=>[m,`<input class="n" type="number" id="op${n}" aria-label="ഹോസ്റ്റൽ ഹാജർ" value="${a.p}">`,`<input class="n" type="number" id="ot${n}" aria-label="ആകെ ദിവസം" value="${a.t??31}">`]))+(isH(s)?'<b>ക്ലാസ് ഹാജർ</b>'+table(['മാസം','ഹാജർ','ആകെ'],Object.entries(s.hatt||{}).map(([m,a],n)=>[m,`<input class="n" type="number" id="qp${n}" aria-label="ക്ലാസ് ഹാജർ" value="${a.p}">`,`<input class="n" type="number" id="qt${n}" aria-label="ആകെ ക്ലാസ് ദിവസം" value="${a.t}">`])):'<b>മാർക്ക്</b>'+table(['പരീക്ഷ',...KS(s).map(k=>k+1)],Object.entries(EX).map(([e,t])=>[t,...KS(s).map(k=>`<input class="n" type="number" id="m${e}${k}" aria-label="${t} വിഷയം ${k+1}" value="${s.marks[e][k]??''}">`)]))+'<b>ഹാജർ</b>'+table(['വിഷയം, മാസം','ഹാജർ','ആകെ'],Object.entries(s.att).map(([k,a],n)=>[esc(k.replace('|',', ')),`<input class="n" type="number" id="hp${n}" aria-label="ഹാജർ" value="${a.p}">`,`<input class="n" type="number" id="ht${n}" aria-label="ആകെ" value="${a.t}">`])))};
-const staffEditBase=(f,own,h)=>`<div class="form">${inp('fn','പേര്',f.name)}${own?'':sel('fr','തസ്തിക',kindsFor(f.inst,f.id),f.kind)}${inp('fdb','ജനനത്തീയതി (ലോഗിൻ പാസ്‌വേഡ്) *',f.dob||'','date')}${inp('fh','ഫോൺ',f.phone,'tel')}${inp('fa','വിലാസം',f.addr)}${inp('fq','യോഗ്യത',f.qual)}${inp('fj','ചേർന്ന തീയതി',f.joined,'date')}${own?'':statusSel('fs',STF_ST,f.status)+moveFields(f,'f')}${inp('fdu','Google Drive ലിങ്ക് (രേഖകളും സർട്ടിഫിക്കറ്റുകളും)',f.docUrl||'','url')}</div>`;
+const stuEditBase=s=>{const z=D.inst.find(i=>i.id==s.inst),H=isH(s);return `<div class="form">${inp('en','പേര്',s.name)}${sel('es2','വിഭാഗം',STREAMS,s.stream)}${inp('ej','അഡ്മിഷൻ തീയതി',s.joined,'date')}${inp('edob','ജനനത്തീയതി',s.dob,'date')}${H?sel('et','മുഹഫിള്',[['','ആരുമില്ല'],...muh(s.inst).map(x=>[x.id,x.name])],s.teacher)+`<div class="pair"><span>ഹിഫ്ളായത്</span><div>${inp('ez','ജുസ്അ്',s.juz,'number','n')}${inp('ezp','പേജ്',s.page??0,'number','n')}</div></div>`+Object.entries(HEX).map(([e,t])=>inp('ex'+e,'ഹിഫ്ള് '+t+' (100-ൽ)',s.hm[e]??'','number','n')).join(''):sel('ec','ക്ലാസ്',z.cls.map(c=>[c,c]),s.cls)}${inp('eadm','സ്ഥാപനത്തിലെ അഡ്മിഷൻ നമ്പർ',s.adm)+inp('el','സ്ഥലം',s.place)}${inp('efa','പിതാവിൻ്റെ പേര്',s.father)}${inp('emo','മാതാവ്',s.mother)}${inp('ep','രക്ഷിതാവിൻ്റെ പേര് (ആധാർ പ്രകാരം)',s.parent)}${inp('eh','ഫോൺ നമ്പർ',s.phone,'tel')}${inp('ea','വിലാസം (ആധാർ പ്രകാരം)',s.addr)}${statusSel('est',STU_ST,s.status)}${moveFields(s,'s')}${docUploadBox('du','രേഖകൾ അപ്‌ലോഡ്',s.docUrl||'')}</div>`+'<b>ഹോസ്റ്റൽ ഹാജർ</b>'+table(['മാസം','ഹാജർ','ആകെ'],Object.entries(s.hostel||{}).map(([m,a],n)=>[m,`<input class="n" type="number" id="op${n}" aria-label="ഹോസ്റ്റൽ ഹാജർ" value="${a.p}">`,`<input class="n" type="number" id="ot${n}" aria-label="ആകെ ദിവസം" value="${a.t??31}">`]))+(isH(s)?'<b>ക്ലാസ് ഹാജർ</b>'+table(['മാസം','ഹാജർ','ആകെ'],Object.entries(s.hatt||{}).map(([m,a],n)=>[m,`<input class="n" type="number" id="qp${n}" aria-label="ക്ലാസ് ഹാജർ" value="${a.p}">`,`<input class="n" type="number" id="qt${n}" aria-label="ആകെ ക്ലാസ് ദിവസം" value="${a.t}">`])):'<b>മാർക്ക്</b>'+table(['പരീക്ഷ',...KS(s).map(k=>k+1)],Object.entries(EX).map(([e,t])=>[t,...KS(s).map(k=>`<input class="n" type="number" id="m${e}${k}" aria-label="${t} വിഷയം ${k+1}" value="${s.marks[e][k]??''}">`)]))+'<b>ഹാജർ</b>'+table(['വിഷയം, മാസം','ഹാജർ','ആകെ'],Object.entries(s.att).map(([k,a],n)=>[esc(k.replace('|',', ')),`<input class="n" type="number" id="hp${n}" aria-label="ഹാജർ" value="${a.p}">`,`<input class="n" type="number" id="ht${n}" aria-label="ആകെ" value="${a.t}">`])))};
+const staffEditBase=(f,own,h)=>`<div class="form">${inp('fn','പേര്',f.name)}${own?'':sel('fr','തസ്തിക',kindsFor(f.inst,f.id),f.kind)}${inp('fdb','ജനനത്തീയതി (ലോഗിൻ പാസ്‌വേഡ്) *',f.dob||'','date')}${inp('fh','ഫോൺ',f.phone,'tel')}${inp('fa','വിലാസം',f.addr)}${inp('fq','യോഗ്യത',f.qual)}${inp('fj','ചേർന്ന തീയതി',f.joined,'date')}${own?'':statusSel('fs',STF_ST,f.status)+moveFields(f,'f')}${docUploadBox('fdu','രേഖകളും സർട്ടിഫിക്കറ്റുകളും അപ്‌ലോഡ്',f.docUrl||'')}</div>`;
 const acctCard=(id,title,o)=>{const c=cred(id)||{},isP=!stu(id)&&!sf(id);const st=D.blocked[id]?'<span class="bad">തടഞ്ഞു</span>':'അനുവദിച്ചു';let r='';if(sf(id))r=row('ലോഗിൻ','ID + ജനനത്തീയതി')+row('ലോഗിൻ ID',esc(id));else if(isP){r=row(id=='ctl'||D.ctls.some(q=>q.id==id)?'ലോഗിൻ ID':'ഇമെയിൽ (യൂസർ നെയിം)',esc(c.user||id));if(c.main)r+=row('പാസ്‌വേഡ്','ആദ്യ പാസ്‌വേഡ് (1234)');else r+=row('പാസ്‌വേഡ്',D.pins[id]==null?'ഇതുവരെ മാറ്റിയിട്ടില്ല (ആദ്യ പാസ്‌വേഡ് = ഫോൺ നമ്പർ)':'ഉപയോക്താവ് സ്വയം സെറ്റ് ചെയ്തു')}else r=row('ലോഗിൻ ID',esc(id));if(o.block)r+=row('അവസ്ഥ',st);return card(title,`<dl>${r}</dl>`+(o.reset&&c&&!c.main?`<div>${btn('pwreset','Reset Password',id,'g')}</div>`:'')+(o.block?`<div>${btn('block',D.blocked[id]?'Allow':'Block',id,'g')}</div>`:'')+(stu(id)?'<div class="mut">വിദ്യാർത്ഥി ലോഗിൻ: ID + ജനനത്തീയതി.</div>':''))};
 const acctBlock=x=>!canCtl()?'':acctCard(x.id,'അക്കൗണ്ട്',{block:x.role!='office'});
 const addBar=(i,k)=>!canCtl()?'':U.pa==k?addCard(k,i,true):card(`<span class="hd"><span>${esc(iname(i))}: ${k=='s'?'വിദ്യാർത്ഥികൾ':'സ്റ്റാഫ്'}</span><button class="sm" data-a="padd" data-x="${k}">+ Add</button></span>`,'<div class="mut">പുതിയ '+(k=='s'?'അഡ്മിഷൻ':'നിയമനം')+' ചേർക്കാൻ + Add അമർത്തുക.</div>');
-const addCard=(kind,i,cx)=>{const isS=kind=='s',cl=D.inst.find(x=>x.id==i).cls,mo=muh(i).map(x=>[x.id,x.name]);return card(isS?'പുതിയ അഡ്മിഷൻ':'പുതിയ നിയമനം',`<div class="row">${inp('pn','പേര്')}${isS?sel('ps','വിഭാഗം',STREAMS)+`<div data-for="shariat" hidden>${sel('pc','ക്ലാസ് (അഡ്മിഷൻ നൽകുന്ന ക്ലാസ്)',cl.map(z=>[z,z]))}${hasDiv(i)?sel('pdv','ഡിവിഷൻ (ക്ലാസ് തിരിച്ചിട്ടുണ്ടെങ്കിൽ മാത്രം)',[['A','A'],['B','B']]):''}</div><div data-for="hifz">${sel('pt','അധ്യാപകൻ (മുഹഫിള്)',mo)}</div><div class="pair" data-for="hifz"><span>മുമ്പ് ഹിഫ്ളായത്</span><div>${inp('pj','ജുസ്അ്','0','number','n')}${inp('pjp','പേജ്','0','number','n')}</div></div>`+inp('pd','അഡ്മിഷൻ തീയതി',isoToday(),'date')+inp('pdob','ജനനത്തീയതി','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')+inp('padm','സ്ഥാപനത്തിലെ അഡ്മിഷൻ നമ്പർ')+inp('pl2','സ്ഥലം')+inp('pf','പിതാവ്')+inp('pm','മാതാവ്')+inp('pp','രക്ഷിതാവ്')+inp('ph','ഫോൺ','','tel')+inp('pa','മേൽവിലാസം')+inp('pdu','Google Drive ലിങ്ക് (രേഖകൾ)','','url'):sel('pr','തസ്തിക',kindsFor(i))+sel('ptime','ജോലി സമയം (മുദരിസ് / ടീച്ചർ)',[['full','Full Time'],['part','Part Time']])+inp('pdob','ജനനത്തീയതി (ലോഗിൻ പാസ്‌വേഡ്) *','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')+inp('ph','ഫോൺ','','tel')+inp('pa','വിലാസം')+inp('pq','യോഗ്യത')+inp('psd','ചേർന്ന തീയതി',isoToday(),'date')+inp('pl','Google Drive ലിങ്ക് (രേഖകളും സർട്ടിഫിക്കറ്റുകളും)','','url')}${btn('add','Add',kind)}${cx?btn('pacancel','Cancel','','g'):''}</div>`)};
+const addCard=(kind,i,cx)=>{const isS=kind=='s',cl=D.inst.find(x=>x.id==i).cls,mo=muh(i).map(x=>[x.id,x.name]);return card(isS?'പുതിയ അഡ്മിഷൻ':'പുതിയ നിയമനം',`<div class="row">${inp('pn','പേര്')}${isS?sel('ps','വിഭാഗം',STREAMS)+`<div data-for="shariat" hidden>${sel('pc','ക്ലാസ് (അഡ്മിഷൻ നൽകുന്ന ക്ലാസ്)',cl.map(z=>[z,z]))}${hasDiv(i)?sel('pdv','ഡിവിഷൻ (ക്ലാസ് തിരിച്ചിട്ടുണ്ടെങ്കിൽ മാത്രം)',[['A','A'],['B','B']]):''}</div><div data-for="hifz">${sel('pt','അധ്യാപകൻ (മുഹഫിള്)',mo)}</div><div class="pair" data-for="hifz"><span>മുമ്പ് ഹിഫ്ളായത്</span><div>${inp('pj','ജുസ്അ്','0','number','n')}${inp('pjp','പേജ്','0','number','n')}</div></div>`+inp('pd','അഡ്മിഷൻ തീയതി',isoToday(),'date')+inp('pdob','ജനനത്തീയതി','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')+inp('padm','സ്ഥാപനത്തിലെ അഡ്മിഷൻ നമ്പർ')+inp('pl2','സ്ഥലം')+inp('pf','പിതാവ്')+inp('pm','മാതാവ്')+inp('pp','രക്ഷിതാവ്')+inp('ph','ഫോൺ','','tel')+inp('pa','മേൽവിലാസം')+docUploadBox('pdu','രേഖകൾ അപ്‌ലോഡ്',''):sel('pr','തസ്തിക',kindsFor(i))+sel('ptime','ജോലി സമയം (മുദരിസ് / ടീച്ചർ)',[['full','Full Time'],['part','Part Time']])+inp('pdob','ജനനത്തീയതി (ലോഗിൻ പാസ്‌വേഡ്) *','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')+inp('ph','ഫോൺ','','tel')+inp('pa','വിലാസം')+inp('pq','യോഗ്യത')+inp('psd','ചേർന്ന തീയതി',isoToday(),'date')+docUploadBox('pl','രേഖകളും സർട്ടിഫിക്കറ്റുകളും അപ്‌ലോഡ്','')}${btn('add','Add',kind)}${cx?btn('pacancel','Cancel','','g'):''}</div>`)};
 const moveErr=(p,k,tc,to)=>{if(tc){if(!to||to==p.inst)return 'മാറുന്ന സ്ഥാപനം തിരഞ്ഞെടുക്കുക.';const z=D.inst.find(x=>x.id==to);if(!z)return 'സ്ഥാപനം കണ്ടെത്തിയില്ല.';if(k=='s'&&!isH(p)&&!z.cls.includes(p.cls)&&!(pubOf(p)&&yearPass(p)&&z.cls.includes(p.cls+1)))return 'ആ സ്ഥാപനത്തിൽ ഈ കുട്ടിക്കുള്ള ക്ലാസ് ഇല്ല.';
 if(k!='s'&&p.kind=='head'&&hasHead(to,p.id))return 'ആ സ്ഥാപനത്തിൽ ഇപ്പോൾ ഒരു സദർ മുദരിസ് ഉണ്ട്. ഒരാൾ മാത്രമേ പാടുള്ളൂ.'}return ''};
 function moveP(p,k,tc,r,to,st){const e=moveErr(p,k,tc,to);if(e)return e;const i=p.inst,a=tc?'ടിസി':(STL[st]||'Dismissed');D.moves.unshift({d:today(),n:p.name,k:k=='s'?'വിദ്യാർത്ഥി':'സ്റ്റാഫ്',a,i:iname(i)+(tc?' → '+iname(to):''),r});log(i+' '+a+', '+p.name,iname(i),tc?iname(to):a);if(k!='s'){if(!p.prev)p.prev=[];if(tc){p.prev.push({inst:i,from:p.jin||p.joined,to:isoToday()});p.jin=isoToday();p.out=null}else p.out=isoToday()}if(tc){p.inst=to;p.status='active'}else p.status=st||'dismissed';if(k=='s'){if(tc&&isH(p))p.teacher=''}else{D.students.forEach(z=>{if(z.teacher==p.id)z.teacher=''});Object.keys(D.ct).forEach(z=>{if(D.ct[z]==p.id)delete D.ct[z]});Object.keys(D.assign).forEach(z=>{if(D.assign[z]==p.id)delete D.assign[z]})}return ''}
@@ -4566,10 +4638,10 @@ if(U[sk+'s']=='t'){if(!D.inst.some(z=>z.id==U[sk+'i']))U[sk+'i']=D.inst[0]?.id;h
 h+=pick(sk+'p','വ്യക്തി (കൃത്യമായി തിരഞ്ഞെടുക്കുക)',[['','— തിരഞ്ഞെടുക്കുക —'],...l]);const q=pplSrc(U[sk+'s'],U[sk+'i'],U[sk+'p']);
 if(!q)return h+'<div class="mut">വ്യക്തിയെ തിരഞ്ഞെടുത്താൽ ബാക്കി വിവരങ്ങൾ വരും.</div>';
 h+=`<div class="note"><b>${esc(q.name)}</b>${q.dob?'<br>ജനനത്തീയതി: '+esc(dmy(q.dob)):''}${q.phone||q.mobile?'<br>ഫോൺ: '+esc(q.phone||q.mobile):''}${q.addr?'<br>'+esc(q.addr):''}<br>ഈ വിവരങ്ങൾ അതേപടി എടുക്കും.</div>`+inp(k+'e','ഇമെയിൽ ID (ലോഗിൻ ID)',q.email||'','email')+inp(mid,'മൊബൈൽ നമ്പർ (ആദ്യ പാസ്‌വേഡ്)',q.mobile||q.phone||'','tel');return `<div class="form">${h}${btn(act,'+ Add')}</div>`}
-return `<div class="form">${h}${inp(k+'n','പേര്')}${inp(k+'e','ഇമെയിൽ ID (ലോഗിൻ ID)','','email')}${inp(mid,'മൊബൈൽ നമ്പർ (ആദ്യ പാസ്‌വേഡ്)','','tel')}${inp(k+'_dob','ജനനത്തീയതി','','date')}${inp(k+'_ad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')}${inp(k+'_a','വിലാസം')}${inp(k+'_j','ചേർന്ന തീയതി',isoToday(),'date')}${inp(k+'_u','Google Drive ലിങ്ക് (രേഖകളും സർട്ടിഫിക്കറ്റുകളും)','','url')}${btn(act,'+ Add')}</div>`};
+return `<div class="form">${h}${inp(k+'n','പേര്')}${inp(k+'e','ഇമെയിൽ ID (ലോഗിൻ ID)','','email')}${inp(mid,'മൊബൈൽ നമ്പർ (ആദ്യ പാസ്‌വേഡ്)','','tel')}${inp(k+'_dob','ജനനത്തീയതി','','date')}${inp(k+'_ad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')}${inp(k+'_a','വിലാസം')}${inp(k+'_j','ചേർന്ന തീയതി',isoToday(),'date')}${docUploadBox(k+'_u','രേഖകളും സർട്ടിഫിക്കറ്റുകളും അപ്‌ലോഡ്','')}${btn(act,'+ Add')}</div>`};
 function pplRead(k,mid,ask){const sk='pp_'+k+'_';const yes=ask&&U[sk+'x']=='y';let o;const e=V(k+'e').trim().toLowerCase(),m=V(mid).trim();
 if(yes){const q=pplSrc(U[sk+'s'],U[sk+'i'],U[sk+'p']);if(!q)return{err:'വ്യക്തിയെ തിരഞ്ഞെടുക്കുക.'};o={name:q.name,dob:q.dob||'',addr:q.addr||'',joined:q.joined||'',docUrl:q.docUrl||'',fd:{aadhaar:aadOf(q)||''},link:{t:U[sk+'s'],id:q.id,inst:U[sk+'s']=='t'?q.inst:''}};o.skip=q.id}
-else{const n=V(k+'n').trim();if(!n)return{err:'പേര് ചേർക്കുക.'};const dob=V(k+'_dob'),ad=V(k+'_ad').replace(/\s/g,''),u=V(k+'_u');if(!dob)return{err:'ജനനത്തീയതി ചേർക്കുക.'};let er=aadAdd('t',ad)||aadAdd('s',ad);if(!er&&[...D.mufs,...D.ctls,...D.board].some(z=>aadOf(z)==ad))er='ഈ ആധാർ നമ്പർ ഇതിനകം രജിസ്റ്റർ ചെയ്തിട്ടുണ്ട്.';if(er)return{err:er};if(u&&!/^https:\/\/\S+$/.test(u))return{err:'https:// എന്ന് തുടങ്ങുന്ന ലിങ്ക് ചേർക്കുക.'};o={name:n,dob,addr:V(k+'_a'),joined:V(k+'_j')||isoToday(),docUrl:u,fd:{aadhaar:ad}}}
+else{const n=V(k+'n').trim();if(!n)return{err:'പേര് ചേർക്കുക.'};const dob=V(k+'_dob'),ad=V(k+'_ad').replace(/\s/g,''),u=V(k+'_u');if(!dob)return{err:'ജനനത്തീയതി ചേർക്കുക.'};let er=aadAdd('t',ad)||aadAdd('s',ad);if(!er&&[...D.mufs,...D.ctls,...D.board].some(z=>aadOf(z)==ad))er='ഈ ആധാർ നമ്പർ ഇതിനകം രജിസ്റ്റർ ചെയ്തിട്ടുണ്ട്.';if(er)return{err:er};o={name:n,dob,addr:V(k+'_a'),joined:V(k+'_j')||isoToday(),docUrl:u,fd:{aadhaar:ad}}}
 if(!mailOk(e))return{err:'ശരിയായ ഇമെയിൽ ID ചേർക്കുക (ഇതാണ് ലോഗിൻ ID).'};if(!phOk(m))return{err:'ശരിയായ മൊബൈൽ നമ്പർ ചേർക്കുക (7 മുതൽ 15 അക്കം). ഇതാണ് ആദ്യ പാസ്‌വേഡ്.'};if(mailUsed(e,o.skip))return{err:'ഈ ഇമെയിൽ നേരത്തെ ഉപയോഗത്തിലുണ്ട്.'};delete o.skip;o.email=e;o.mobile=m;return{o}}
 const mufCard=()=>card('മുഫത്തിഷ് അംഗങ്ങൾ',`<div class="mut">${D.mufs.length} അംഗം · ഇമെയിൽ = ലോഗിൻ യൂസർ നെയിം, മൊബൈൽ നമ്പർ = ആദ്യ പാസ്‌വേഡ്; ആദ്യ ലോഗിനിൽ പുതിയ പാസ്‌വേഡ് സെറ്റ് ചെയ്യണം.</div>`+table(['പേര്','ഇമെയിൽ','അവസ്ഥ'],D.mufs.map(m=>[esc(m.name),esc(m.email),D.blocked[m.id]?'<span class="bad">തടഞ്ഞു</span>':'അനുവദിച്ചു'])))+D.mufs.map(m=>acctCard(m.id,'മുഫത്തിഷ്: '+esc(m.name),{reset:1,block:1})+(U.mdl==m.id?`<div class="note row"><span>${esc(m.name)} എന്നയാളെ നീക്കം ചെയ്യട്ടെ?</span>${btn('mufdelyes','Remove',m.id)}${btn('mufdelno','Cancel','','g')}</div>`:D.mufs.length>1?`<div class="row">${btn('mufdel','Remove',m.id,'g')}</div>`:'')).join('')+card('പുതിയ മുഫത്തിഷ്',pplForm('mf','mufsave','mfm',true));
 const SGL=['Controller','Board Members','Mufattish','Institution','Staff','Students','Academic Year','Edit Requests'];
@@ -4998,7 +5070,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:314,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V314_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:317,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V317_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -5036,7 +5108,7 @@ const ch=(l,a,b)=>{if(String(a??'')!==String(b??''))log(z.id+' സ്ഥാപ�
 iadd:()=>{if(!canCtl())return;const o=readInst();if(!o.name)return say('സ്ഥാപനത്തിൻ്റെ പേര് വേണം.');if(!mailOk(String(o.email).trim()))return say('ഇമെയിൽ ID നിർബന്ധം (ഇതാണ് ലോഗിൻ യൂസർ നെയിം).');if(!phOk(o.phone))return say('ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം) (ഇതാണ് ആദ്യ പാസ്‌വേഡ്).');if(COM.some(([k])=>o.com[k]?.p&&!phOk(o.com[k].p)))return say('ഭാരവാഹികളുടെ ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');o.email=String(o.email).trim().toLowerCase();if(mailUsed(o.email))return say('ഈ ഇമെയിൽ നേരത്തെ ഉപയോഗത്തിലുണ്ട്.');if(!o.types.length)return say('ശരീഅത്ത് / ഹിഫ്ള് — ഒരു വിഭാഗമെങ്കിലും തിരഞ്ഞെടുക്കുക.');if(o.types.includes('shariat')&&!o.cls.length)return say('ശരീഅത്തിന് കുറഞ്ഞത് ഒരു ക്ലാസ് വേണം.');let k=0,id;do{id=k<26?String.fromCharCode(65+k):'I'+(k+1);k++}while(D.inst.some(i=>i.id==id));D.inst.push({id,...o});log(id+' പുതിയ സ്ഥാപനം',null,o.name);U.ci=id;U.ia=false;save();say('ചേർത്തു: inst'+id+'. സദർ മുദരിസിനെ സ്റ്റാഫിൽ ചേർക്കുക.');render();scrollTo(0,0)},
 pin:x=>{if(!canCtl()||(isCtlId(x)&&!isMain()))return;const v=V('ap_'+x);if(stu(x))return say('വിദ്യാർത്ഥികൾക്ക് PIN ഇല്ല; ജനനത്തീയതിയാണ് ഉപയോഗിക്കുന്നത്.');if(!/^\d{4}$/.test(v))return say('4 അക്ക PIN വേണം.');D.pins[x]=v;log('കൺട്രോളർ PIN മാറ്റി',null,x);save();say('PIN മാറ്റി.');render()},
 block:x=>{if(!canCtl()||(isCtlId(x)&&!isMain()))return;if(x=='ctl')return say('കൺട്രോളർ അക്കൗണ്ട് തടയാൻ കഴിയില്ല.');D.blocked[x]=!D.blocked[x];log('കൺട്രോളർ അക്കൗണ്ട് '+x,null,D.blocked[x]?'തടഞ്ഞു':'അനുവദിച്ചു');save();render()},
-estu:()=>{if(!canEd())return;if(scoped()&&stu(U.es).inst!=U.user.inst)return;const s=stu(U.es),H=isH(s),att=H?[]:Object.entries(s.att),hs=Object.entries(s.hostel||{});if(!V('en')||!V('est'))return say('പേരും നിലയും വേണം.');if(V('eh')&&!phOk(V('eh')))return say('ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');const nfd=readFD(),fe=fdErr(nfd)||aadErr(nfd,s.id);if(fe)return say(fe);const ns=V('est');if(ns!=s.status&&ns!='active'){if(!V('esr'))return say('കാരണം ചേർക്കുക.');const me=moveErr(s,'s',ns=='transferred',V('eti'));if(me)return say(me)}if(V('du')&&!/^https:\/\/\S+$/.test(V('du')))return say('https:// എന്ന് തുടങ്ങുന്ന ലിങ്ക് ചേർക്കുക.');
+estu:()=>{if(!canEd())return;if(scoped()&&stu(U.es).inst!=U.user.inst)return;const s=stu(U.es),H=isH(s),att=H?[]:Object.entries(s.att),hs=Object.entries(s.hostel||{});if(!V('en')||!V('est'))return say('പേരും നിലയും വേണം.');if(V('eh')&&!phOk(V('eh')))return say('ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');const nfd=readFD(),fe=fdErr(nfd)||aadErr(nfd,s.id);if(fe)return say(fe);const ns=V('est');if(ns!=s.status&&ns!='active'){if(!V('esr'))return say('കാരണം ചേർക്കുക.');const me=moveErr(s,'s',ns=='transferred',V('eti'));if(me)return say(me)}
 if(H){if(!num(V('ez'),30))return say('ജുസ്അ് 0 മുതൽ 30 വരെ.');if(!(num(V('ezp'),99)&&+V('ezp')<jpg(+V('ez')))||tp({juz:V('ez'),page:V('ezp')})>QMAX)return say('ഈ ജുസ്അിൽ പേജ് 0 മുതൽ '+(jpg(+V('ez'))-1)+' വരെ ആകാം (ആകെ 604 പേജിൽ കൂടരുത്).');if(Object.keys(HEX).some(e=>V('ex'+e)!==''&&!num(V('ex'+e),100)))return say('മാർക്ക് 0 മുതൽ 100 വരെ.')}
 else{for(const e in EX)for(let k=0;k<20;k++){if(!$('m'+e+k))break;const v=V('m'+e+k);if(v!==''&&!num(v,exMax(s,e,k)))return say('മാർക്ക് 0 മുതൽ '+exMax(s,e,k)+' വരെ.')}
 if(att.some((x,n)=>!num(V('ht'+n),60)||!num(V('hp'+n),+V('ht'+n))))return say('ഹാജർ ആകെ എണ്ണത്തിൽ കൂടരുത്.')}
@@ -5072,7 +5144,7 @@ if(hwDays(i,hostelSel(i)=='H'?'h':'s',U.m)&&+t>hwDays(i,hostelSel(i)=='H'?'h':'s
 l.forEach(s=>{const v=V('ch'+s.id);if(v==='')return;const o=s.hostel?.[U.m],n=v+'/'+t;if(!o||o.p+'/'+o.t!=n)log(i+' ഹോസ്റ്റൽ ഹാജർ, '+s.name+', '+U.m,o&&o.p+'/'+o.t,n);(s.hostel=s.hostel||{})[U.m]={p:+v,t:+t}});save();say('Saved.');render()},
 ctsave:()=>{const i=U.user.inst,k=i+'|'+(+U.cls),v=V('ctsel');if((D.ct[k]||'')!=v){log(i+' ക്ലാസ് അധ്യാപകൻ, ക്ലാസ് '+(+U.cls),sf(D.ct[k])?.name,sf(v)?.name);D.ct[k]=v}save();say('Saved.');render()},
 hassign:()=>{const i=U.user.inst;act(D.students).filter(s=>isH(s)&&s.inst==i&&$('ha'+s.id)).forEach(s=>{const v=V('ha'+s.id);if((s.teacher||'')!=v){log(i+' ഹിഫ്ള് ചുമതല, '+s.name,sf(s.teacher)?.name,sf(v)?.name);s.teacher=v}});save();say('Saved.');render()},
-estf:()=>{if(!canEd())return;const f=sf(U.ef),h=scoped();if(!f)return;if(h&&(f.inst!=U.user.inst||(U.user.type=='teacher'&&f.kind=='head')))return;const own=h&&f.id==U.user.id,n=V('fn'),k=own?f.kind:V('fr'),r=roleOf(k),st=own?f.status:V('fs'),du=V('fdu');if(!n||!st)return say('പേരും നിലയും വേണം.');if(!V('fdb'))return say('ജനനത്തീയതി വേണം (ലോഗിൻ പാസ്‌വേഡ്).');if(k=='head'&&st=='active'&&hasHead(f.inst,f.id))return say('ഈ സ്ഥാപനത്തിന് ഇപ്പോൾ ഒരു സദർ മുദരിസ് ഉണ്ട്. ഒരാൾ മാത്രമേ പാടുള്ളൂ.');if(du&&!/^https:\/\/\S+$/.test(du))return say('https:// എന്ന് തുടങ്ങുന്ന ലിങ്ക് ചേർക്കുക.');const mv=st!=f.status;if(mv&&st!='active'){if(!V('fsr'))return say('കാരണം ചേർക്കുക.');const me=moveErr(f,'f',st=='transferred',V('fti'));if(me)return say(me)}
+estf:()=>{if(!canEd())return;const f=sf(U.ef),h=scoped();if(!f)return;if(h&&(f.inst!=U.user.inst||(U.user.type=='teacher'&&f.kind=='head')))return;const own=h&&f.id==U.user.id,n=V('fn'),k=own?f.kind:V('fr'),r=roleOf(k),st=own?f.status:V('fs'),du=V('fdu');if(!n||!st)return say('പേരും നിലയും വേണം.');if(!V('fdb'))return say('ജനനത്തീയതി വേണം (ലോഗിൻ പാസ്‌വേഡ്).');if(k=='head'&&st=='active'&&hasHead(f.inst,f.id))return say('ഈ സ്ഥാപനത്തിന് ഇപ്പോൾ ഒരു സദർ മുദരിസ് ഉണ്ട്. ഒരാൾ മാത്രമേ പാടുള്ളൂ.');const mv=st!=f.status;if(mv&&st!='active'){if(!V('fsr'))return say('കാരണം ചേർക്കുക.');const me=moveErr(f,'f',st=='transferred',V('fti'));if(me)return say(me)}
 if(V('fh')&&!phOk(V('fh')))return say('ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');const nfd=readFD(),fe=fdErr(nfd)||aadErr(nfd,f.id);if(fe)return say(fe);if(n!=f.name||k!=f.kind)log(f.inst+' സ്റ്റാഫ് തിരുത്തൽ, '+f.id,[f.name,kname(f.kind)].join(', '),[n,kname(k)].join(', '));
 if(V('fdb')!=(f.dob||'')){log(f.inst+' സ്റ്റാഫ് തിരുത്തൽ, '+f.id+', ജനനത്തീയതി',dmy(f.dob),dmy(V('fdb')));f.dob=V('fdb')}
 if(V('fj')&&V('fj')!=f.joined){log(f.inst+' സ്റ്റാഫ് തിരുത്തൽ, '+f.id+', ചേർന്ന തീയതി',dmy(f.joined),dmy(V('fj')));f.joined=V('fj');if(!(f.prev&&f.prev.length))delete f.jin}
@@ -5100,7 +5172,7 @@ sec:x=>{const p=U.pg[U.pg.length-1],f=()=>{p.sec=p.sec==x?null:x;p.cls=null;rend
 dcls:x=>{const f=()=>{U.dc=U.dc===+x?null:+x;render();if(U.dc!=null)go('cdet')};U.dc===+x?back('dcls',x,'cdet',f):f()},
 mprof:x=>push({p:'mem1',id:x}),madd:()=>{if(!canCtl())return;U.ma=true;render()},macancel:()=>{U.ma=false;render()},
 mnew:()=>{if(!canCtl())return;const n=V('mn'),d=V('md'),ph=V('mph');if(!n||!d)return say('പേരും സ്ഥാനവും ചേർക്കുക.');if(ph&&!phOk(ph))return say('മൊബൈൽ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');const ad=V('mad').replace(/\s/g,''),ae=aadAdd('m',ad);if(ae)return say(ae);let q=D.mgmt.length+1;while(mem('M'+String(q).padStart(3,'0')))q++;const id='M'+String(q).padStart(3,'0');D.mgmt.push({id,mg:1,inst:U.ci,name:n,desig:d,phone:ph,joined:isoToday(),status:'active',fd:{aadhaar:ad}});log(U.ci+' കമ്മിറ്റി അംഗത്തെ ചേർത്തു',null,n+' ('+d+')');U.ma=false;save();say('ചേർത്തു.'+(U.user.type=='ctl'?' ID: '+id:''));render()},
-emsave:x=>{const m=mem(x);if(!m||!canEd())return;const n=V('mname'),d=V('mdesig'),du=V('mdu');if(!n||!d)return say('പേരും സ്ഥാനവും വേണം.');if(du&&!/^https:\/\/\S+$/.test(du))return say('https:// എന്ന് തുടങ്ങുന്ന ലിങ്ക് ചേർക്കുക.');const nfd=readFD(),fe=fdErr(nfd)||aadErr(nfd,m.id);if(fe)return say(fe);if(n!=m.name||d!=m.desig)log(m.inst+' കമ്മിറ്റി തിരുത്തൽ, '+m.id,m.name+' / '+m.desig,n+' / '+d);Object.assign(m,{name:n,desig:d,joined:V('mjoin'),phone:V('mphone'),docUrl:du});saveFD(m,nfd);U.pe=null;save();say('Saved.');render()},
+emsave:x=>{const m=mem(x);if(!m||!canEd())return;const n=V('mname'),d=V('mdesig'),du=V('mdu');if(!n||!d)return say('പേരും സ്ഥാനവും വേണം.');const nfd=readFD(),fe=fdErr(nfd)||aadErr(nfd,m.id);if(fe)return say(fe);if(n!=m.name||d!=m.desig)log(m.inst+' കമ്മിറ്റി തിരുത്തൽ, '+m.id,m.name+' / '+m.desig,n+' / '+d);Object.assign(m,{name:n,desig:d,joined:V('mjoin'),phone:V('mphone'),docUrl:du});saveFD(m,nfd);U.pe=null;save();say('Saved.');render()},
 mdel:x=>{const m=mem(x);if(!m||!canCtl())return;askOK('ഈ അംഗത്തെ ഒഴിവാക്കണോ?',()=>{D.mgmt=D.mgmt.filter(z=>z!==m);log(m.inst+' കമ്മിറ്റി അംഗത്തെ ഒഴിവാക്കി',m.name,null);U.pg.pop();U.pe=null;save();render()})},
 pdf:x=>downloadForm(person(x)),
 cdet:k=>{const i=boss()?U.ci:U.user.inst,z=D.inst.find(q=>q.id==i),c=z&&z.com&&z.com[k];if(!c||!c.n)return;const dz={pres:'PRESIDENT',sec:'SECRETARY',tres:'TREASURER'}[k];let m=D.mgmt.find(q=>q.inst==i&&q.src==k);if(!m){let q=D.mgmt.length+1;while(mem('M'+String(q).padStart(3,'0')))q++;m={id:'M'+String(q).padStart(3,'0'),mg:1,inst:i,src:k,joined:isoToday(),status:'active',fd:{}};D.mgmt.push(m)}m.name=c.n;m.phone=c.p||'';m.desig=dz;save();push({p:'mem1',id:m.id})},
@@ -5211,8 +5283,8 @@ addsub:()=>{if(!V('ns'))return say('വിഷയത്തിൻ്റെ പേ�
 delsub:x=>{const ex=D.extra.find(z=>z.id==x);if(!ex)return;const n=ex.name;D.extra=D.extra.filter(z=>z.id!=x);log(myInst()+' വിഷയം നീക്കി',n);save();render()},
 add:k=>{if(isTch()&&(k!='s'||!admOK(U.user.inst)||U.vy))return say('അഡ്മിഷൻ അനുമതി ഇപ്പോൾ അടച്ചിരിക്കുന്നു.');const i=(U.user.type=='ctl'&&U.pg.length&&U.pg[U.pg.length-1].inst)||(U.user.type=='ctl'&&U.tab>=0&&tabName()=='ക്രമീകരണം'&&U.sgai)||U.user.inst,n=V('pn');if(!n)return say('പേര് ചേർക്കുക.');if(V('ph')&&!phOk(V('ph')))return say('ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');const ad=V('pad').replace(/\s/g,''),ae=aadAdd(k,ad);if(ae)return say(ae);let id;if(k=='s'){id=nextReg(V('pd')||isoToday())}else{id=staffIdFor(V('psd')||isoToday(),new Set([...D.staff,...D.students].map(z=>z.id)));if(!id)return say('ഈ മാസത്തെ ID പരിധി (99) കഴിഞ്ഞു.')}if(k!='s'&&!V('pdob'))return say('ജനനത്തീയതി ചേർക്കുക (സ്റ്റാഫ് ലോഗിന് ആവശ്യമാണ്).');if(k=='s'&&!V('pdob'))return say('ജനനത്തീയതി ചേർക്കുക (വിദ്യാർത്ഥി ലോഗിന് ആവശ്യമാണ്).');
 const H=k=='s'&&V('ps')=='hifz';if(H&&!V('pt'))return say('ഹിഫ്ള് വിദ്യാർത്ഥിക്ക് അധ്യാപകൻ വേണം. ആദ്യം ഒരു മുഹഫിളിനെ നിയമിക്കുക.');if(H&&!num(V('pj'),30))return say('ജുസ്അ് 0 മുതൽ 30 വരെ.');
-if(H&&(!(num(V('pjp'),99)&&+V('pjp')<jpg(+V('pj')))||tp({juz:V('pj'),page:V('pjp')})>QMAX))return say('ഈ ജുസ്അിൽ പേജ് 0 മുതൽ '+(jpg(+V('pj'))-1)+' വരെ ആകാം (ആകെ 604 പേജിൽ കൂടരുത്).');if(k=='s'&&V('pdu')&&!/^https:\/\/\S+$/.test(V('pdu')))return say('https:// എന്ന് തുടങ്ങുന്ന ലിങ്ക് ചേർക്കുക.');
-if(k=='s')D.students.push({stream:V('ps'),id,name:n,inst:i,dob:V('pdob'),cls:H?null:+V('pc'),div:H?'':(divOn(i,+V('pc'))?(V('pdv')||'A'):''),joined:V('pd')||isoToday(),docUrl:V('pdu'),...(H?{teacher:V('pt'),juz:+V('pj'),page:+V('pjp'),prog:{},base:{juz:+V('pj'),page:+V('pjp')},hm:{half:null,annual:null}}:{}),hostel:{},status:'active',place:V('pl2'),adm:V('padm'),father:V('pf'),mother:V('pm'),parent:V('pp'),phone:V('ph'),addr:V('pa'),marks:{half:[],annual:[],say:[]},att:{},past:[],fd:{aadhaar:ad},...(isTch()?{addedBy:U.user.id}:{})});else{if(V('pr')=='head'&&hasHead(i))return say('ഈ സ്ഥാപനത്തിന് ഇപ്പോൾ ഒരു സദർ മുദരിസ് ഉണ്ട്. ഒരാൾ മാത്രമേ പാടുള്ളൂ.');D.staff.push({dob:V('pdob'),phone:V('ph'),addr:V('pa'),qual:V('pq'),docUrl:/^https:\/\/\S+$/.test(V('pl'))?V('pl'):'',joined:V('psd')||isoToday(),id,name:n,inst:i,kind:V('pr'),role:roleOf(V('pr')),status:'active',fd:{aadhaar:ad,time:V('ptime')||'full'}})}
+if(H&&(!(num(V('pjp'),99)&&+V('pjp')<jpg(+V('pj')))||tp({juz:V('pj'),page:V('pjp')})>QMAX))return say('ഈ ജുസ്അിൽ പേജ് 0 മുതൽ '+(jpg(+V('pj'))-1)+' വരെ ആകാം (ആകെ 604 പേജിൽ കൂടരുത്).');
+if(k=='s')D.students.push({stream:V('ps'),id,name:n,inst:i,dob:V('pdob'),cls:H?null:+V('pc'),div:H?'':(divOn(i,+V('pc'))?(V('pdv')||'A'):''),joined:V('pd')||isoToday(),docUrl:V('pdu'),...(H?{teacher:V('pt'),juz:+V('pj'),page:+V('pjp'),prog:{},base:{juz:+V('pj'),page:+V('pjp')},hm:{half:null,annual:null}}:{}),hostel:{},status:'active',place:V('pl2'),adm:V('padm'),father:V('pf'),mother:V('pm'),parent:V('pp'),phone:V('ph'),addr:V('pa'),marks:{half:[],annual:[],say:[]},att:{},past:[],fd:{aadhaar:ad},...(isTch()?{addedBy:U.user.id}:{})});else{if(V('pr')=='head'&&hasHead(i))return say('ഈ സ്ഥാപനത്തിന് ഇപ്പോൾ ഒരു സദർ മുദരിസ് ഉണ്ട്. ഒരാൾ മാത്രമേ പാടുള്ളൂ.');D.staff.push({dob:V('pdob'),phone:V('ph'),addr:V('pa'),qual:V('pq'),docUrl:V('pl'),joined:V('psd')||isoToday(),id,name:n,inst:i,kind:V('pr'),role:roleOf(V('pr')),status:'active',fd:{aadhaar:ad,time:V('ptime')||'full'}})}
 D.moves.unshift({d:today(),n,k:k=='s'?'വിദ്യാർത്ഥി':'സ്റ്റാഫ്',a:k=='s'?'അഡ്മിഷൻ':'നിയമനം',i:iname(i),r:'—'});log(i+' ചേർത്തു'+(isTch()?' ('+(sf(U.user.id)||{}).name+')':''),null,n+' ('+id+')');U.pa=null;save();say('ചേർത്തു.'+(U.user.type=='ctl'||isTch()?' ID: '+id:''));render()},
 tc:k=>A.move(k,true),out:k=>A.move(k,false),
 move:(k,tc)=>{const p=(k=='s'?stu:sf)(V('tw')),r=V('tr');if(!p)return;if(!r)return say('കാരണം ചേർക്കുക.');const e=moveP(p,k,tc,r,V('ti'),'dismissed');if(e)return say(e);save();say((tc?'ടിസി':'പിരിച്ചുവിട്ടു')+' രേഖപ്പെടുത്തി.');render()},
@@ -5244,7 +5316,7 @@ if(sid=='new'){sid=addSubject(c,nm,t);log('കൺട്രോളർ സബക്
 D.asyl.push({id:++D.seq,cls:c,sid,sb:sOrd(c,sid)+1,kitab:kb,from:V('af'),to:V('at'),p});U.asbSel=sid;save();say(autoNm?'കിതാബിന്റെ പേര് സബക്കിന് നൽകി; വാർഷിക സിലബസ് വരി ചേർത്തു.':'വാർഷിക സിലബസ് വരി ചേർത്തു.');render()},delasyl:x=>{if(!canCtl())return;D.asyl=D.asyl.filter(z=>z.id!=+x);save();render()},admopen:()=>{if(!canCtl())return;const v=U.admi||'all',l=v=='all'?D.inst:D.inst.filter(z=>z.id==v);if(!l.length)return;D.admperm=D.admperm||{};l.forEach(z=>D.admperm[z.id]=true);const nm=v=='all'?'എല്ലാ സ്ഥാപനങ്ങളും':l[0].name;log('അധ്യാപകർക്ക് അഡ്മിഷൻ അനുമതി · '+nm,null,'തുറന്നു');save();say(nm+': അഡ്മിഷൻ അനുമതി തുറന്നു.');render()},
 admclose:x=>{if(!canCtl())return;D.admperm=D.admperm||{};const nm=x=='all'?'എല്ലാ സ്ഥാപനങ്ങളും':iname(x);if(x=='all')D.admperm={};else delete D.admperm[x];log('അധ്യാപകർക്ക് അഡ്മിഷൻ അനുമതി · '+nm,null,'അടച്ചു');save();say(nm+': അഡ്മിഷൻ അനുമതി അടച്ചു.');render()},
 tadm:()=>{if(!isTch()||!admOK(U.user.inst)||U.vy)return;const t=U.pg[U.pg.length-1];t&&t.p=='tadm'||push({p:'tadm'})},
-circ:()=>{if(!V('ct'))return say('വിഷയം ചേർക്കുക.');let cu=String(V('cu')||'').trim();if(cu){cu=cu.replace(/^https?:\/\//i,'');if(/\s/.test(cu)||!/^[\w-]+(\.[\w-]+)+([\/?#]\S*)?$/.test(cu))return say('ലിങ്ക് ശരിയല്ല. പൂർണ്ണമായ വെബ് ലിങ്ക് പേസ്റ്റ് ചെയ്യുക.');cu='https://'+cu}D.circ.unshift({id:++D.seq,t:V('ct'),url:cu});save();U.circAdd=false;render()},
+circ:()=>{if(!V('ct'))return say('വിഷയം ചേർക്കുക.');let cu=String(V('cu')||'').trim();D.circ.unshift({id:++D.seq,t:V('ct'),url:cu});save();U.circAdd=false;render()},
 over:()=>{const s=stu(V('os')),r=V('or');if(!r)return say('കാരണം നിർബന്ധം.');const o=promote(s);log('ബോർഡ് അനുമതിയോടെ കയറ്റം, '+s.name+' ('+r+')',o,s.cls);save();say('കയറ്റം നൽകി.');render()},
 
 
@@ -6459,7 +6531,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v314-firebase-bridge">
+<script id="v317-firebase-bridge">
 (function(){
 'use strict';
 
@@ -6475,8 +6547,8 @@ const FIREBASE_CONFIG = {
 const MAIN_CTL_EMAIL = 'edu.board.data@gmail.com';
 
 // ===== GOOGLE DRIVE PHOTO UPLOADER (Optional — paste deployed Web App URL & Secret) =====
-const GDRIVE_UPLOAD_URL = ''; // Paste script.google.com/macros/s/.../exec URL here
-const GDRIVE_SECRET     = ''; // Must match SECRET_KEY in gdrive_photo_upload.gs
+const GDRIVE_UPLOAD_URL = 'https://script.google.com/macros/s/AKfycbwwLgR49lsbhdWIEx9lQsG4zE6FsmV_lg5BULLRbJxGTjYArwn84ANsWyfgJoWwtoqA1Q/exec';
+const GDRIVE_SECRET     = 'Edu.123@cpdv';
 
 // Schema partition lists
 const BOARD_PUBLIC_KEYS = [
@@ -7334,7 +7406,17 @@ window.setPhoto=setPhoto=function(inpEl){
         const resp=await fetch(GDRIVE_UPLOAD_URL,{
           method:'POST',
           headers:{'Content-Type':'text/plain;charset=utf-8'},
-          body:JSON.stringify({secret:GDRIVE_SECRET,name:'photo_'+x.id+'.jpg',mime:'image/jpeg',data:dataUrl})
+          body:JSON.stringify({
+            secret:GDRIVE_SECRET,
+            kind:'photo',
+            folderPath:personDriveFolder(x),
+            docType:'Photo',
+            personName:x.name||x.id,
+            personId:x.id,
+            name:'photo_'+x.id+'.jpg',
+            mime:'image/jpeg',
+            data:dataUrl
+          })
         });
         const j=await resp.json();
         if(!j||!j.ok||!j.url)throw new Error(j&&j.error||'Upload failed');
@@ -7352,6 +7434,210 @@ window.setPhoto=setPhoto=function(inpEl){
   r.readAsDataURL(file);
 };
 
+// ===== ANY-FILE AUTO-FOLDER UPLOADER (5 MB max, auto folder + auto naming, ZERO link pasting!) =====
+const MAX_UPLOAD_BYTES = 5 * 1024 * 1024; // 5 MB
+
+function fmtSize(bytes){
+  return bytes>=1048576?(bytes/1048576).toFixed(2)+' MB':Math.max(1,Math.round(bytes/1024))+' KB';
+}
+function readAsDataUrl(file){
+  return new Promise((res,rej)=>{
+    const fr=new FileReader();
+    fr.onload=()=>res(fr.result);
+    fr.onerror=()=>rej(new Error('File read error'));
+    fr.readAsDataURL(file);
+  });
+}
+function inferFormTarget(id){
+  if(id==='cu'){
+    const subj=(V('ct')||'Circular').trim()||'Circular';
+    return {folderPath:['Circulars'],docType:'Circular',personName:'',autoName:subj};
+  }
+  const instId=(typeof myInst==='function'?myInst():'')||'';
+  const iName=instId?(iname(instId)||('Institution '+instId)):'Board';
+  if(id==='du'||id==='fdu'||id==='mdu'){
+    const pid=(U.pe||U.es||U.ef||'');
+    const p=pid?person(pid):null;
+    if(p)return {folderPath:personDriveFolder(p),docType:'Document',personName:p.name||p.id};
+  }
+  if(id==='pdu'){
+    const nm=(V('pn')||'New Student').trim()||'New Student';
+    return {folderPath:[iName,'Students',nm],docType:'Document',personName:nm};
+  }
+  if(id==='pl'){
+    const nm=(V('pn')||'New Staff').trim()||'New Staff';
+    return {folderPath:[iName,'Staff',nm],docType:'Document',personName:nm};
+  }
+  const prefix=id.replace(/_u$/,'');
+  const nm=(V(prefix+'_n')||'Member').trim()||'Member';
+  const cat=prefix==='b'?'Board Members':(prefix==='mf'?'Mufattish':'Controllers');
+  return {folderPath:['Board',cat,nm],docType:'Document',personName:nm};
+}
+function pickedDocType(selEl,custEl){
+  const v=(selEl&&selEl.value)||'രേഖ';
+  if(v==='മറ്റ് രേഖ'){
+    const c=(custEl&&custEl.value||'').trim();
+    return c||'മറ്റ് രേഖ';
+  }
+  return v;
+}
+
+// Show/hide custom document name box when "മറ്റ് രേഖ" is selected
+document.addEventListener('change',function(ev){
+  const el=ev.target;if(!el)return;
+  if(el.matches&&el.matches('select[data-updt]')){
+    const id=el.getAttribute('data-updt');
+    const c=document.getElementById(id+'_dc');
+    if(c){c.hidden=(el.value!=='മറ്റ് രേഖ');if(!c.hidden)c.focus();}
+  }
+  if(el.matches&&el.matches('select[data-pdocdt]')){
+    const pid=el.getAttribute('data-pdocdt');
+    const c=document.getElementById('pdoc_dc_'+pid);
+    if(c){c.hidden=(el.value!=='മറ്റ് രേഖ');if(!c.hidden)c.focus();}
+  }
+});
+
+// Clear button on form upload box
+document.addEventListener('click',function(ev){
+  const btn=ev.target&&ev.target.closest&&ev.target.closest('[data-upclr]');
+  if(!btn)return;
+  const id=btn.getAttribute('data-upclr');
+  const hid=document.getElementById(id);if(hid)hid.value='';
+  const fi=document.getElementById(id+'_file');if(fi)fi.value='';
+  const box=btn.closest('.upbox');
+  if(box){
+    const st=box.querySelector('.upbox-st');
+    if(st)st.innerHTML='പരമാവധി 5 MB · പേരും ഫോൾഡറും തനിയെ സെറ്റ് ആകും';
+  }
+});
+
+// Remove individual document from Profile docsCard
+document.addEventListener('click',function(ev){
+  const btn=ev.target&&ev.target.closest&&ev.target.closest('[data-docdel]');
+  if(!btn)return;
+  const pid=btn.getAttribute('data-docdel'),idx=+btn.getAttribute('data-docidx');
+  const x=person(pid);if(!x||!canEd()||!canRec(x))return;
+  askOK('ഈ രേഖ പ്രൊഫൈലിൽ നിന്ന് നീക്കം ചെയ്യണോ?',()=>{
+    if(!Array.isArray(x.docs))x.docs=[];
+    const removed=x.docs.splice(idx,1)[0];
+    x.docUrl=(x.docs[0]&&x.docs[0].url)||'';
+    log((x.inst||'')+' രേഖ നീക്കി, '+x.id,removed&&removed.name||'രേഖ',null);
+    save();render();say('രേഖ നീക്കം ചെയ്തു.');
+  });
+});
+
+// Direct multi-document upload from Profile Card (auto-folder + auto-rename!)
+document.addEventListener('change',async function(ev){
+  const fi=ev.target;
+  if(!fi||!fi.matches||!fi.matches('input[type="file"][data-pdoc]'))return;
+  const pid=fi.getAttribute('data-pdoc');
+  const x=person(pid);
+  const file=fi.files&&fi.files[0];
+  const stEl=(fi.closest('.upbox')||document).querySelector('.upbox-st');
+  if(!file||!x||!canEd()||!canRec(x))return;
+  if(file.size>MAX_UPLOAD_BYTES){
+    const mb=(file.size/(1024*1024)).toFixed(1);
+    fi.value='';
+    if(stEl)stEl.innerHTML='<span style="color:#b91c1c;font-weight:600">ഫയൽ വലുപ്പം 5 MB-യിൽ കൂടരുത് ('+mb+' MB)</span>';
+    return say('ഫയൽ വലുപ്പം 5 MB-യിൽ കൂടരുത്! (തിരഞ്ഞെടുത്തത്: '+mb+' MB)');
+  }
+  const sz=fmtSize(file.size);
+  const docType=pickedDocType(document.getElementById('pdoc_dt_'+pid),document.getElementById('pdoc_dc_'+pid));
+  const folderPath=personDriveFolder(x);
+  if(!GDRIVE_UPLOAD_URL){
+    if(stEl)stEl.innerHTML='<span>തിരഞ്ഞെടുത്തു: <b>'+esc(docType+' - '+x.name)+'</b> ('+sz+') · <i>Google Drive കണക്ട് ചെയ്യുമ്പോൾ ഈ പേരിൽ സേവ് ആകും</i></span>';
+    return say('ഫയൽ തിരഞ്ഞെടുത്തു ('+sz+'). Google Drive കണക്ട് ചെയ്താൽ തനിയെ ഫോൾഡറിൽ സേവ് ആകും.');
+  }
+  if(stEl)stEl.innerHTML='<span>അപ്‌ലോഡ് ചെയ്യുന്നു… <b>'+esc(docType+' - '+x.name)+'</b> ('+sz+')</span>';
+  try{
+    const dataUrl=await readAsDataUrl(file);
+    const resp=await fetch(GDRIVE_UPLOAD_URL,{
+      method:'POST',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify({
+        secret:GDRIVE_SECRET,
+        kind:'file',
+        folderPath,
+        docType,
+        personName:x.name||x.id,
+        personId:x.id,
+        name:file.name,
+        mime:file.type||'application/octet-stream',
+        data:dataUrl,
+        replaceSameType:true
+      })
+    });
+    const j=await resp.json();
+    if(!j||!j.ok||!(j.viewUrl||j.url))throw new Error(j&&j.error||'Upload failed');
+    const finalUrl=j.viewUrl||j.url;
+    if(!Array.isArray(x.docs))x.docs=[];
+    const entry={type:docType,name:j.fileName||(docType+' - '+x.name),url:finalUrl,size:sz,path:j.folderPath||folderPath.join(' / '),at:isoToday()};
+    const oldIdx=x.docs.findIndex(d=>d&&d.type===docType);
+    if(oldIdx>=0)x.docs[oldIdx]=entry;else x.docs.push(entry);
+    x.docUrl=x.docs[0].url;
+    log((x.inst||'')+' രേഖ ചേർത്തു, '+x.id,null,entry.name);
+    save();render();say('Google Drive-ൽ സേവ് ചെയ്തു: '+entry.name);
+  }catch(e){
+    console.error('Drive profile doc upload error:',e);
+    if(stEl)stEl.innerHTML='<span style="color:#b91c1c">അപ്‌ലോഡ് പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കുക.</span>';
+    say('Google Drive അപ്‌ലോഡ് പരാജയപ്പെട്ടു.');
+  }
+});
+
+// Add / Edit form file uploader (auto-folder + auto-rename!)
+document.addEventListener('change',async function(ev){
+  const fi=ev.target;
+  if(!fi||!fi.matches||!fi.matches('input[type="file"][data-upbox]'))return;
+  const id=fi.getAttribute('data-upbox');
+  const file=fi.files&&fi.files[0];
+  const hid=document.getElementById(id);
+  const stEl=(fi.closest('.upbox')||document).querySelector('.upbox-st');
+  if(!file)return;
+  if(file.size>MAX_UPLOAD_BYTES){
+    const mb=(file.size/(1024*1024)).toFixed(1);
+    fi.value='';
+    if(stEl)stEl.innerHTML='<span style="color:#b91c1c;font-weight:600">ഫയൽ വലുപ്പം 5 MB-യിൽ കൂടരുത് ('+mb+' MB)</span>';
+    return say('ഫയൽ വലുപ്പം 5 MB-യിൽ കൂടരുത്! (തിരഞ്ഞെടുത്തത്: '+mb+' MB)');
+  }
+  const sz=fmtSize(file.size);
+  const meta=inferFormTarget(id);
+  const docType=id==='cu'?'Circular':pickedDocType(document.getElementById(id+'_dt'),document.getElementById(id+'_dc'));
+  const previewName=meta.autoName||(meta.personName?(docType+' - '+meta.personName):docType);
+  if(!GDRIVE_UPLOAD_URL){
+    if(stEl)stEl.innerHTML='<span>തിരഞ്ഞെടുത്തു: <b>'+esc(previewName)+'</b> ('+sz+') · <i>Drive കണക്ട് ചെയ്യുമ്പോൾ "'+esc(meta.folderPath.join(' / '))+'"-ൽ സേവ് ആകും</i></span>';
+    return say('ഫയൽ തിരഞ്ഞെടുത്തു ('+sz+'). Google Drive കണക്ട് ചെയ്താൽ തനിയെ സേവ് ആകും.');
+  }
+  if(stEl)stEl.innerHTML='<span>അപ്‌ലോഡ് ചെയ്യുന്നു… <b>'+esc(previewName)+'</b> ('+sz+')</span>';
+  try{
+    const dataUrl=await readAsDataUrl(file);
+    const resp=await fetch(GDRIVE_UPLOAD_URL,{
+      method:'POST',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify({
+        secret:GDRIVE_SECRET,
+        kind:'file',
+        folderPath:meta.folderPath,
+        docType,
+        personName:meta.personName,
+        autoName:meta.autoName||'',
+        name:file.name,
+        mime:file.type||'application/octet-stream',
+        data:dataUrl,
+        replaceSameType:true
+      })
+    });
+    const j=await resp.json();
+    if(!j||!j.ok||!(j.viewUrl||j.url))throw new Error(j&&j.error||'Upload failed');
+    const finalUrl=j.viewUrl||j.url;
+    if(hid)hid.value=finalUrl;
+    if(stEl)stEl.innerHTML='<span>✓ സേവ് ചെയ്തു: <b>'+esc(j.fileName||previewName)+'</b> ('+sz+') · <a href="'+esc(finalUrl)+'" target="_blank" rel="noopener">തുറക്കുക</a></span>';
+    say('Google Drive-ൽ സേവ് ചെയ്തു: '+(j.fileName||previewName));
+  }catch(e){
+    console.error('Drive file upload error:',e);
+    if(stEl)stEl.innerHTML='<span style="color:#b91c1c">അപ്‌ലോഡ് പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കുക.</span>';
+    say('Google Drive അപ്‌ലോഡ് പരാജയപ്പെട്ടു.');
+  }
+});
 // Re-check pill visibility after render()
 const _origRender=render;
 window.render=render=function(){
@@ -7366,7 +7652,7 @@ window.addEventListener('offline',()=>{if(U.user)setPill('err','Offline')});
 
 initFirebase();
 window.irfCloud={
-  version:314,
+  version:317,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -7377,7 +7663,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v314-splash-script">
+<script id="v317-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
