@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v317-splash-style">
+<style id="v319-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -524,7 +524,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v317-upload-style">
+<style id="v319-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -3311,7 +3311,7 @@ body:not(.lgn-bg) #app[data-stk] .attw > .aseg.tabseg {
 </style>
 
 <header><div class="w"><div class="ht"><h1>ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്</h1><div id="whoami"></div></div><div class="row" style="gap:6px;align-items:center;flex:none"><span id="fbPill" class="cloud-pill" hidden><i></i><span>Cloud</span></span><div id="who" class="row"></div></div></div></header>
-<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 317 -->
+<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 319 -->
 <main class="w" id="app"></main>
 <div id="msg" role="status" hidden></div><input id="backupFile" type="file" accept="application/json,.json" hidden>
 <script>
@@ -4676,7 +4676,7 @@ if(g=='Staff'||g=='Students')return pplSet(g);if(g=='Academic Year')return years
 const d=sgData(g),main=g=='Controller'?isMain():true,cand=d.rows.filter(r=>!r.main);
 if(!cand.some(r=>r.id==U.sgp))U.sgp=cand[0]?.id;const sel1=U.sgp,cur=d.rows.find(r=>r.id==sel1);
 const list=card(d.title,`<div class="mut">${d.rows.length} എണ്ണം</div><div class="fit stg">${table(['പേര്','ID','ഇമെയിൽ','സ്റ്റാറ്റസ്'],d.rows.map(r=>[esc(r.name),esc(r.idl),esc(r.email),d.st(r.id)]))}</div>`);
-if(!main)return list+card('അനുമതി','<div class="note">കൺട്രോളറെ ചേർക്കാനും നീക്കാനും പാസ്‌വേഡ് റീസെറ്റ് ചെയ്യാനും മെയിൻ കൺട്രോളർക്ക് മാത്രമേ കഴിയൂ.</div>');
+if(!main)return list;
 const addF=g=='Controller'?pplForm('c','cnew','cp',true):g=='Board Members'?pplForm('b','bnew','bm',false):g=='Mufattish'?pplForm('mf','mufsave','mfm',true):iform({},'iadd');
 const note='<div class="mut">മൊബൈൽ നമ്പറാണ് ആദ്യ പാസ്‌വേഡ്. ആദ്യ ലോഗിനിൽ പുതിയ പാസ്‌വേഡ് സെറ്റ് ചെയ്യണം.</div>';
 const who=cand.length?pick('sgp','തിരഞ്ഞെടുക്കുക',cand.map(r=>[r.id,r.name+' · '+r.idl])):'<div class="mut">മറ്റാരും ഇല്ല.</div>';
@@ -4927,7 +4927,7 @@ return `<div class="lgn-shell">
 
   
 </div>`}
-function pwView(){const c=cred(U.user.aid)||{};return `<section class="card lgc"><div class="lgi">${svgI('lock')}</div><h1 class="lgen">പുതിയ പാസ്‌വേഡ് സെറ്റ് ചെയ്യുക</h1><div class="note">ഇത് ആദ്യ ലോഗിൻ ആണ്. ഇപ്പോൾ ഉപയോഗിച്ചത് ഫോൺ നമ്പർ ആണ്. സ്വന്തമായി ഒരു പാസ്‌വേഡ് ഉണ്ടാക്കണം (കുറഞ്ഞത് 6 അക്ഷരം). ഇത് സെറ്റ് ചെയ്യാതെ ആപ്പ് ഉപയോഗിക്കാൻ കഴിയില്ല.</div><div class="lgf"><div class="pwr">${inp('np','പുതിയ പാസ്‌വേഡ്','','password')}</div><div class="pwr">${inp('np2','പാസ്‌വേഡ് വീണ്ടും ടൈപ്പ് ചെയ്യുക','','password')}<button type="button" class="eye" data-a="eye" aria-label="Show password">${svgI('eyeoff')}</button></div>${btn('pwset','Set Password')}</div></section>`}
+function pwView(){const c=cred(U.user.aid)||{};return `<section class="card lgc"><div class="lgi">${svgI('lock')}</div><h1 class="lgen">പുതിയ പാസ്‌വേഡ് സെറ്റ് ചെയ്യുക</h1><div class="note">ഇത് ആദ്യ ലോഗിൻ ആണ്. ആദ്യ പാസ്‌വേഡ് മാറ്റി സ്വന്തമായി ഒരു പുതിയ പാസ്‌വേഡ് ഉണ്ടാക്കണം (കുറഞ്ഞത് 6 അക്ഷരം). ഇത് സെറ്റ് ചെയ്യാതെ ആപ്പ് ഉപയോഗിക്കാൻ കഴിയില്ല.</div><div class="lgf"><div class="pwr">${inp('np','പുതിയ പാസ്‌വേഡ്','','password')}</div><div class="pwr">${inp('np2','പാസ്‌വേഡ് വീണ്ടും ടൈപ്പ് ചെയ്യുക','','password')}<button type="button" class="eye" data-a="eye" aria-label="Show password">${svgI('eyeoff')}</button></div>${btn('pwset','Set Password')}</div></section>`}
 function render(){const app=$('app');
 if(!U.user){window.__hk=null;document.documentElement.classList.add('lgn-bg');document.body.classList.add('lgn-bg');$('who').innerHTML='';$('whoami').innerHTML='';app.classList.remove('shell');app.innerHTML=loginView();addIcons();postRender();return}
 document.documentElement.classList.remove('lgn-bg');document.body.classList.remove('lgn-bg');
@@ -5070,7 +5070,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:317,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V317_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:319,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V319_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -6531,7 +6531,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v317-firebase-bridge">
+<script id="v319-firebase-bridge">
 (function(){
 'use strict';
 
@@ -7193,7 +7193,7 @@ async function ensureCloudAccount(email,password,roleDoc){
     return null;
   }
   if(uid){
-    await fbDb.collection('roles').doc(uid).set(Object.assign({},roleDoc,{email,blocked:false,updatedAt:Date.now()}),{merge:true});
+    await fbDb.collection('roles').doc(uid).set(Object.assign({},roleDoc,{email,blocked:false,pwChanged:false,updatedAt:Date.now()}),{merge:true});
   }
   return uid;
 }
@@ -7236,6 +7236,8 @@ async function fbLogin(){
       attempts.push([idToEmail(raw.toUpperCase(),'s'),dobToPw(dob)]);
       attempts.push([idToEmail(raw,'f'),dobToPw(dob)]);
     }
+    attempts.push([idToEmail(raw.toUpperCase(),'s'),p]);
+    attempts.push([idToEmail(raw,'f'),p]);
     attempts.push([v+'@irfaniyya.app',p]);
   }
 
@@ -7276,7 +7278,13 @@ async function fbLogin(){
     activeRoleDoc=roleDoc;
     await loadFromFirestore(roleDoc);
     attachRealtimeListeners();
-    login(roleDoc.id,true);
+    login(roleDoc.id,false);
+    if(U.user){
+      const isMainAccount=(emailLower===MAIN_CTL_EMAIL||roleDoc.id==='ctl');
+      if(isMainAccount||roleDoc.pwChanged===true){delete U.user.must;}
+      else{U.user.must=true;}
+      render();
+    }
     setPill('ok','Synced');
   }catch(e){
     console.error('Post-login load error:',e);
@@ -7368,19 +7376,28 @@ if(typeof A==='object'&&A){
   }
 
   // Update password inside Firebase Auth on first-login password change
-  const _origPwset=A.pwset;
   A.pwset=async()=>{
     const u=U.user;if(!u||!u.must)return;
-    const a=V('np'),b=V('np2');
+    const a=V('np'),b=V('np2'),c=cred(u.aid);
     if(a.length<6)return say('പാസ്‌വേഡിന് കുറഞ്ഞത് 6 അക്ഷരം വേണം.');
     if(a!==b)return say('രണ്ട് പാസ്‌വേഡുകളും ഒരുപോലെയല്ല.');
+    if(c&&dig(a)&&c.first&&dig(a)==dig(c.first))return say('പഴയ ഫോൺ നമ്പർ / ജനനത്തീയതി തന്നെ പാസ്‌വേഡ് ആക്കാൻ പറ്റില്ല. പുതിയ ഒന്ന് വേണം.');
     if(fbAuth&&fbAuth.currentUser){
-      try{await fbAuth.currentUser.updatePassword(a)}catch(e){
+      try{
+        await fbAuth.currentUser.updatePassword(a);
+        await fbDb.doc('roles/'+fbAuth.currentUser.uid).update({pwChanged:true,updatedAt:Date.now()});
+        if(activeRoleDoc)activeRoleDoc.pwChanged=true;
+      }catch(e){
         console.error('updatePassword failed:',e);
-        return say('പാസ്‌വേഡ് മാറ്റാൻ കഴിഞ്ഞില്ല. വീണ്ടും ലോഗിൻ ചെയ്ത് ശ്രമിക്കുക.');
+        return say('പാസ്‌വേഡ് മാറ്റാൻ കഴിഞ്ഞില്ല. ഒന്ന് ലോഗൗട്ട് ചെയ്ത് വീണ്ടും ലോഗിൻ ചെയ്തു ശ്രമിക്കുക.');
       }
     }
-    if(typeof _origPwset==='function')_origPwset();
+    if(D.pins)D.pins[u.aid]='set';
+    log('പാസ്‌വേഡ് സെറ്റ് ചെയ്തു',null,u.aid);
+    delete u.must;
+    if(U.user.type==='ctl')save();
+    say('പുതിയ പാസ്‌വേഡ് വിജയകരമായി സെറ്റ് ചെയ്തു.');
+    render();
   };
 }
 
@@ -7652,7 +7669,7 @@ window.addEventListener('offline',()=>{if(U.user)setPill('err','Offline')});
 
 initFirebase();
 window.irfCloud={
-  version:317,
+  version:319,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -7663,7 +7680,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v317-splash-script">
+<script id="v319-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
