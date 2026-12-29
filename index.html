@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v325-splash-style">
+<style id="v326-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v325-upload-style">
+<style id="v326-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v325-crop-style">
+<style id="v326-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -3388,7 +3388,7 @@ body:not(.lgn-bg) #app[data-stk] .attw > .aseg.tabseg {
 </style>
 
 <header><div class="w"><div class="ht"><h1>ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്</h1><div id="whoami"></div></div><div class="row" style="gap:6px;align-items:center;flex:none"><span id="fbPill" class="cloud-pill" hidden><i></i><span>Cloud</span></span><div id="who" class="row"></div></div></div></header>
-<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 325 -->
+<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 326 -->
 <main class="w" id="app"></main>
 <div id="msg" role="status" hidden></div><input id="backupFile" type="file" accept="application/json,.json" hidden>
 <script>
@@ -4262,7 +4262,7 @@ function personDriveFolder(x){
   if(x.role==='ctl')return ['Board','Controllers',pLabel];
   return [iName,'Staff',pLabel];
 }
-const IF=[['name','മുഴുവൻ പേര് (കോളേജിൻ്റെ പേര്)'],['short','പ്രദർശിപ്പിക്കേണ്ട പേര്'],['place','സ്ഥലം'],['post','പോസ്റ്റ്'],['panch','പഞ്ചായത്ത്'],['district','ജില്ല'],['state','സംസ്ഥാനം'],['pin','പിൻകോഡ്','tel'],['phone','ഫോൺ (ആദ്യ പാസ്‌വേഡ്) *','tel'],['email','ഇമെയിൽ (ലോഗിൻ യൂസർ നെയിം) *','email'],['since','സ്ഥാപനം ആരംഭിച്ച തീയതി','date'],['reg','അഫിലിയേഷൻ നമ്പർ (സ്ഥാപന ID) *']],COM=[['pres','പ്രസിഡൻ്റ്'],['sec','സെക്രട്ടറി'],['tres','ട്രഷറർ']];
+const IF=[['name','മുഴുവൻ പേര് (കോളേജിൻ്റെ പേര്) *'],['short','പ്രദർശിപ്പിക്കേണ്ട പേര് *'],['place','സ്ഥലം *'],['pin','പിൻകോഡ് (6 അക്കം) *','tel'],['post','പോസ്റ്റ് *'],['panch','പഞ്ചായത്ത് *'],['district','ജില്ല *'],['state','സംസ്ഥാനം *'],['phone','ഫോൺ (ആദ്യ പാസ്‌വേഡ്) *','tel'],['email','ഇമെയിൽ (ലോഗിൻ യൂസർ നെയിം) *','email'],['since','സ്ഥാപനം ആരംഭിച്ച തീയതി *','date'],['reg','അഫിലിയേഷൻ നമ്പർ (സ്ഥാപന ID) *']],COM=[['pres','പ്രസിഡൻ്റ്'],['sec','സെക്രട്ടറി'],['tres','ട്രഷറർ']];
 const iform=(z,save)=>`<div class="form"><div class="mut">ഇമെയിൽ = ലോഗിൻ യൂസർ നെയിം; ഫോൺ നമ്പർ = ആദ്യ പാസ്‌വേഡ്. രണ്ടും നിർബന്ധം.</div>${IF.map(([k,l,t])=>inp('i_'+k,l,z[k]||'',t||'text')).join('')}<fieldset><legend>വിഭാഗങ്ങൾ (ഒന്നോ രണ്ടോ തിരഞ്ഞെടുക്കുക)</legend><label class="ck"><input type="checkbox" id="it_s"${(z.types||['shariat','hifz']).includes('shariat')?' checked':''}>ശരീഅത്ത്</label><label class="ck"><input type="checkbox" id="it_h"${(z.types||['shariat','hifz']).includes('hifz')?' checked':''}>ഹിഫ്ള്</label></fieldset>${z.id&&(z.cls||[]).length?'<div class="mut">ക്ലാസുകൾ ചേർക്കാനും ഒഴിവാക്കാനും പ്രൊഫൈലിലെ "ക്ലാസുകൾ" കാർഡ് ഉപയോഗിക്കുക.</div>':`<fieldset><legend>ക്ലാസുകൾ (ശരീഅത്തിന് മാത്രം)</legend>${[...Array(11).keys()].map(c=>`<label class="ck"><input type="checkbox" id="ic${c}"${z.cls?.includes(c)?' checked':''}>${c}</label>`).join('')}</fieldset>`}${COM.map(([k,l])=>inp('i_'+k+'n',l+': പേര്',z.com?.[k]?.n||'')+inp('i_'+k+'p',l+': ഫോൺ',z.com?.[k]?.p||'','tel')).join('')}</div><div class="row">${btn(save,'Save')}${btn('icancel','Cancel','','g')}</div>`;
 const readInst=()=>{const o={types:[$('it_s')?.checked?'shariat':null,$('it_h')?.checked?'hifz':null].filter(Boolean),com:{},cls:[...Array(11).keys()].filter(c=>$('ic'+c)?.checked)};IF.forEach(([k])=>o[k]=V('i_'+k));COM.forEach(([k])=>o.com[k]={n:V('i_'+k+'n'),p:V('i_'+k+'p')});return o};
 const boss=()=>['board','ctl'].includes(U.user.type),myInst=()=>boss()?U.ci:U.user.inst;
@@ -4273,7 +4273,7 @@ const clsCard=z=>{if(!hasS(z.id))return '';const cnt=c=>act(D.students).filter(s
 const optCard=z=>{if(!hasS(z.id)||!hasOpt(z))return '';const cls=[...z.cls].sort((a,b)=>a-b).filter(c=>(D.copt||[]).some(x=>x.cls==c));return card('ഓപ്ഷണൽ വിഷയങ്ങൾ',`<div class="mut">ഈ സ്ഥാപനം പഠിപ്പിക്കുന്ന ഓപ്ഷണൽ സബക്കുകൾ ടിക് ചെയ്ത് സേവ് ചെയ്യുക. ടിക് ചെയ്തവയുടെ ഹാജർ മാസത്തിൽ സബ്മിറ്റ് ചെയ്യണം. ടിക് ചെയ്യാത്തവ ഈ സ്ഥാപനത്തിൽ കാണില്ല. ഓരോ വർഷത്തിന്റെ തുടക്കത്തിൽ ഇത് പരിശോധിക്കുക.</div>`+cls.map(c=>`<fieldset><legend>ക്ലാസ് ${c}</legend>${(D.copt||[]).filter(x=>x.cls==c).map(x=>`<label class="ck"><input type="checkbox" id="os_${c}_${x.id}"${optOn(z.id,c,x.id)?' checked':''}> ${esc(sbl(c,x.id))}</label>`).join('<br>')}</fieldset>`).join('')+`<div class="row">${btn('osave','Save Optional Subjects')}</div>`)};
 const divProfile=z=>{if(!hasS(z.id)||!z.cls.length)return '';if(!z.cls.includes(+U.dvc))U.dvc=[...z.cls].sort((a,b)=>a-b)[0];return card('ക്ലാസ് ഡിവിഷനായി തിരിക്കുക',pick('dvc','ക്ലാസ്',[...z.cls].sort((a,b)=>a-b).map(c=>[c,'ക്ലാസ് '+c+(divOn(z.id,c)?' (A, B)':'')])))+divCards(z.id,+U.dvc)};
 const cInst=()=>{const z=D.inst.find(i=>i.id==myInst()),can=canEd(),st=act(D.staff).filter(x=>x.inst==z.id),kids=act(D.students).filter(x=>x.inst==z.id);
-const view=U.ie&&can?card('സ്ഥാപനം തിരുത്തുക: '+esc(z.name),iform(z,'isave')):card(`<span class="hd"><span>${esc(z.name)}</span>${can?'<button class="g sm" data-a="iedit">Edit</button>':(U.user.type!='ctl'&&U.user.type!='board'?'<button class="g sm" data-a="ask">Edit</button>':'')}</span>`,`<dl>${IF.slice(1).map(([k,l,t])=>row(l,t=='date'?dmy(z[k]):esc(z[k]))).join('')+(z.address&&!z.post&&!z.panch?row('പഴയ മേൽവിലാസം',esc(z.address)):'')+row('വിഭാഗങ്ങൾ',itypes(z.id).map(t=>t=='hifz'?'ഹിഫ്ള്':'ശരീഅത്ത്').join(' + '))+row('ക്ലാസുകളുടെ എണ്ണം',String(z.cls.length))+row('ക്ലാസുകൾ',z.cls.join(', '))+row('സ്റ്റാഫ്',String(st.length))+row('കുട്ടികൾ',String(kids.length))+row('സദർ മുദരിസ്',st.filter(x=>x.kind=='head').map(x=>esc(x.name)).join(', '))+row('സ്ഥാപന ID','inst'+z.id)}</dl>`)+card('ഭാരവാഹികൾ',`<dl>${COM.map(([k,l])=>row(l,z.com?.[k]?.n?esc(z.com[k].n)+'<br>'+(esc(z.com[k].p)||'—')+(seeDocs({inst:z.id,mg:1})?'<br><button class="g sm" data-a="cdet" data-x="'+k+'">Details</button>':''):'')).join('')}</dl>`)+cmCard(z)+(clsEd()?clsRemind(z)+clsCard(z)+optCard(z)+divProfile(z):'');
+const view=U.ie&&can?card('സ്ഥാപനം തിരുത്തുക: '+esc(z.name),iform(z,'isave')):card(`<span class="hd"><span>${esc(z.name)}</span>${can?'<button class="g sm" data-a="iedit">Edit</button>':(U.user.type!='ctl'&&U.user.type!='board'?'<button class="g sm" data-a="ask">Edit</button>':'')}</span>`,`<dl>${IF.slice(1).map(([k,l,t])=>row(l,t=='date'?dmy(z[k]):esc(z[k]))).join('')+(z.address&&!z.post&&!z.panch?row('പഴയ മേൽവിലാസം',esc(z.address)):'')+row('വിഭാഗങ്ങൾ',itypes(z.id).map(t=>t=='hifz'?'ഹിഫ്ള്':'ശരീഅത്ത്').join(' + '))+row('ക്ലാസുകളുടെ എണ്ണം',String(z.cls.length))+row('ക്ലാസുകൾ',z.cls.join(', '))+row('സ്റ്റാഫ്',String(st.length))+row('കുട്ടികൾ',String(kids.length))+row('സദർ മുദരിസ്',st.filter(x=>x.kind=='head').map(x=>esc(x.name)).join(', '))+row('സ്ഥാപന ID',z.id)}</dl>`)+card('ഭാരവാഹികൾ',`<dl>${COM.map(([k,l])=>row(l,z.com?.[k]?.n?esc(z.com[k].n)+'<br>'+(esc(z.com[k].p)||'—')+(seeDocs({inst:z.id,mg:1})?'<br><button class="g sm" data-a="cdet" data-x="'+k+'">Details</button>':''):'')).join('')}</dl>`)+cmCard(z)+(clsEd()?clsRemind(z)+clsCard(z)+optCard(z)+divProfile(z):'');
 return !boss()?view:view+(U.user.type=='ctl'?acctCard('inst'+z.id,'സ്ഥാപന ലോഗിൻ',{reset:1,block:1}):'')};
 
 /* ---- forms (staff / management), capital-letter rule, PDF ---- */
@@ -4336,7 +4336,7 @@ const stuEditForm=s=>stuEditBase(s)+stuFdEdit(s);
 const readFD=()=>{const o={};document.querySelectorAll('[data-fd]').forEach(e=>{if(e.type=='checkbox'){o[e.dataset.fd]=e.checked?'1':'';return}const v=e.value.trim();o[e.dataset.fd]=keepCase(e)?v:v.toUpperCase()});if(o.aadhaar)o.aadhaar=o.aadhaar.replace(/\D/g,'');return o};
 const fdErr=o=>qErr(o)||(o.aadhaar&&!/^\d{12}$/.test(o.aadhaar)?'ആധാർ നമ്പർ കൃത്യം 12 അക്കം ആയിരിക്കണം (കൂടാനോ കുറയാനോ പാടില്ല).':o.email&&!/^\S+@\S+\.\S+$/.test(o.email)?'ശരിയായ ഇ-മെയിൽ ചേർക്കുക.':'');
 function saveFD(p,o){const old=p.fd||{},ch=Object.keys(o).filter(k=>(old[k]||'')!=o[k]);p.fd=Object.assign({},old,o);if(ch.length)log(p.inst+' ഫോം വിവരങ്ങൾ തിരുത്തി, '+p.name+' ('+p.id+')',null,ch.length+' ഫീൽഡ്')}
-const memEditForm=x=>`<div class="form">${inp('mname','പേര്',x.name)}${inp('mdesig','സ്ഥാനം',x.desig)}${inp('mjoin','ചുമതലയിൽ പ്രവേശിച്ച തീയതി',x.joined||'','date')}${inp('mphone','മൊബൈൽ / WhatsApp നമ്പർ (അന്താരാഷ്ട്ര നമ്പർ ആകാം)',x.phone||'','tel')}${docUploadBox('mdu','രേഖകളും സർട്ടിഫിക്കറ്റുകളും അപ്‌ലോഡ്',x.docUrl||'')}</div>`+fdEdit(x);
+const memEditForm=x=>`<div class="form">${inp('mname','പേര്',x.name)}${inp('mdesig','സ്ഥാനം',x.desig)}${inp('mjoin','ചുമതലയിൽ പ്രവേശിച്ച തീയതി',x.joined||'','date')}${inp('mphone','മൊബൈൽ / WhatsApp നമ്പർ',x.phone||'','tel')}${docUploadBox('mdu','രേഖകളും സർട്ടിഫിക്കറ്റുകളും അപ്‌ലോഡ്',x.docUrl||'')}</div>`+fdEdit(x);
 function memProfile(id){const x=mem(id);if(!x)return card('കണ്ടെത്തിയില്ല','');if(U.pe==id&&canEd())return card(esc(x.name),memEditForm(x)+`<div class="row">${btn('emsave','Save',id)}${btn('pcancel','Cancel','','g')}${canCtl()?btn('mdel','Remove',id,'g'):''}</div>`);return card(hdr(x),photoBox(x,pl('സ്ഥാനം',esc(x.desig))+pl('സ്ഥാപനം',esc(iname(x.inst)))+(U.user.type=='ctl'?pl('ID',esc(x.id)):'')+pl('ഫോൺ',esc(x.phone||fdv(x,'phone')))))+fdCards(x)+docCard(x)+printCard(x)}
 const cmCard=z=>{const l=D.mgmt.filter(m=>m.inst==z.id);return card(`<span class="hd"><span>മാനേജ്മെൻ്റ് കമ്മിറ്റി (ഫോം 2)</span>${canCtl()&&!U.ma?'<button class="sm" data-a="madd">+ Add</button>':''}</span>`,(canCtl()&&U.ma?`<div class="form">${inp('mn','പേര്')}${inp('md','സ്ഥാനം')}${inp('mph','മൊബൈൽ','','tel')}${inp('mad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')}</div><div class="row">${btn('mnew','Add')}${btn('macancel','Cancel','','g')}</div>`:'')+(l.length?`<div class="fit">${table(['പേര്','സ്ഥാനം','ഫോൺ',''],l.map(m=>[esc(m.name),esc(m.desig),esc(m.phone)||'—',seeDocs(m)?`<button class="g sm" data-a="mprof" data-x="${m.id}">Details</button>`:'']))}</div>`:'<div class="mut">ആരെയും ചേർത്തിട്ടില്ല.</div>'))};
 /* ---- PDF sheet ---- */
@@ -4726,7 +4726,7 @@ const sgData=g=>{const st=id=>D.blocked[id]?'<span class="bad">Deactive</span>':
 if(g=='Controller')return{title:'Controllers',one:'controller',rows:[{id:'ctl',name:'മെയിൻ കൺട്രോളർ',idl:'ctl',email:'—',main:1},...D.ctls.map(c=>({id:c.id,name:c.name,idl:c.id,email:c.email||'—'}))],st};
 if(g=='Board Members')return{title:'Board Members',one:'board member',rows:D.board.map(b=>({id:b.id,name:b.name,idl:b.id,email:b.email||b.id})),st};
 if(g=='Mufattish')return{title:'Mufattish',one:'mufattish',rows:D.mufs.map(m=>({id:m.id,name:m.name,idl:m.id,email:m.email})),st};
-return{title:'Institutions',one:'institution',rows:D.inst.map(i=>({id:'inst'+i.id,name:iname(i.id),idl:'inst'+i.id,email:i.email||'—'})),st}};
+return{title:'Institutions',one:'institution',rows:D.inst.map(i=>({id:'inst'+i.id,name:iname(i.id),idl:i.id,email:i.email||'—'})),st}};
 const accOf=(k,html)=>{const m=html.match(/^<section class="card"><h2>([\s\S]*?)<\/h2>([\s\S]*)<\/section>$/);return m?sgItem(k,m[1],m[2]):html};
 const accs=h=>'<div class="sbks">'+h+'</div>';
 const sgItem=(k,title,body)=>{const on=U.sacc==k;return `<div class="sbk${on?' on':''}"><button class="tile sbkh" data-a="sacc" data-x="${k}" aria-expanded="${on}"><div><b>${title}</b></div><span class="chev">›</span></button>${on?`<div class="cxbody">${body}</div>`:''}</div>`};
@@ -4955,7 +4955,7 @@ const hs=myClsSafe();if(u.type=='teacher'||u.type=='head'){const has=D.students.
 if(u.type=='inst')return[['Home',mgmt],...head.slice(1),['സിലബസ്',()=>instSyl()],['Summary',iSummary]];if(u.type=='exam')return[['Visit',mVisit],['റിപ്പോർട്ട്',exam],['സർക്കുലർ',circulars]];return[['ഫലം',result]]}
 const PCATS={data:'ഡാറ്റ / ഫോം ചേർക്കൽ',att:'ഹാജർ',marks:'മാർക്ക്',subj:'ക്ലാസ് വിഷയങ്ങൾ തിരഞ്ഞെടുക്കൽ'};
 const PGROUPS=[['inst','സ്ഥാപനം (Institution)',['data','subj','att','marks']],['staff','Staff (സദർ മുദരിസ് + അധ്യാപകർ)',['data','att','marks']],['muf','മുഫത്തിഷ്',['data','att','marks']],['board','ബോർഡ് മെമ്പർ',['data','att','marks']],['stu','വിദ്യാർത്ഥികൾ',['data']]];
-const pPeople=g=>g=='inst'?D.inst.map(z=>['inst'+z.id,iname(z.id),'inst'+z.id]):g=='staff'?D.staff.map(z=>[z.id,z.name+' · '+iname(z.inst),z.id]):g=='board'?D.board.map(z=>[z.id,z.name,z.id]):g=='stu'?D.students.map(z=>[z.id,z.name+' · '+iname(z.inst),z.id]):[];
+const pPeople=g=>g=='inst'?D.inst.map(z=>['inst'+z.id,iname(z.id),z.id]):g=='staff'?D.staff.map(z=>[z.id,z.name+' · '+iname(z.inst),z.id]):g=='board'?D.board.map(z=>[z.id,z.name,z.id]):g=='stu'?D.students.map(z=>[z.id,z.name+' · '+iname(z.inst),z.id]):[];
 const pName=id=>{const z=D.inst.find(x=>'inst'+x.id==id);return z?z.name:(person(id)||D.board.find(b=>b.id==id)||{}).name||id};
 const PB_ITEMS=[
   {k:'half',st:'s',ex:'Half-Yearly Exam'},
@@ -5147,7 +5147,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:325,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V325_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:326,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V326_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -5781,7 +5781,7 @@ function enhanceField(el){
     el.setAttribute('inputmode','tel');
     el.setAttribute('maxlength','20');
     el.setAttribute('autocomplete','tel');
-    if(!el.placeholder)el.placeholder='നമ്പർ (വിദേശമെങ്കിൽ +971…)';
+    if(!el.placeholder)el.placeholder='നമ്പർ';
     sanitizeValue(el,'phone',0);
     return;
   }
@@ -6106,7 +6106,7 @@ const PHRASES=[
   ['ആധാർ നമ്പർ','Aadhaar Number','ಆಧಾರ್ ಸಂಖ್ಯೆ','آدھار نمبر'],
   ['12 അക്ക ആധാർ നമ്പർ','12-digit Aadhaar number','12 ಅಂಕಿಯ ಆಧಾರ್ ಸಂಖ್ಯೆ','12 ہندسوں کا آدھار نمبر'],
   ['10 അക്ക നമ്പർ','10-digit number','10 ಅಂಕಿಯ ಸಂಖ್ಯೆ','10 ہندسوں کا نمبر'],
-  ['മൊബൈൽ / WhatsApp നമ്പർ (അന്താരാഷ്ട്ര നമ്പർ ആകാം)','Mobile / WhatsApp Number (International allowed)','ಮೊಬೈಲ್ / WhatsApp ಸಂಖ್ಯೆ (ಅಂತಾರಾಷ್ಟ್ರೀಯ ಸಂಖ್ಯೆ ಅನುಮತಿ)','موبائل / WhatsApp نمبر (بین الاقوامی نمبر کی اجازت ہے)'],
+  ['മൊബൈൽ / WhatsApp നമ്പർ','Mobile / WhatsApp Number','ಮೊಬೈಲ್ / WhatsApp ಸಂಖ್ಯೆ (ಅಂತಾರಾಷ್ಟ್ರೀಯ ಸಂಖ್ಯೆ ಅನುಮತಿ)','موبائل / WhatsApp نمبر (بین الاقوامی نمبر کی اجازت ہے)'],
   ['മൊബൈൽ നമ്പർ (ആദ്യ പാസ്‌വേഡ്)','Mobile Number (First Password)','ಮೊಬೈಲ್ ಸಂಖ್ಯೆ (ಮೊದಲ ಪಾಸ್‌ವರ್ಡ್)','موبائل نمبر (پہلا پاس ورڈ)'],
   ['ഫോൺ (ആദ്യ പാസ്‌വേഡ്, 10 അക്കം) *','Phone (First Password, 10 digits) *','ಫೋನ್ (ಮೊದಲ ಪಾಸ್‌ವರ್ಡ್, 10 ಅಂಕಿಗಳು) *','فون (پہلا پاس ورڈ، 10 ہندسے) *'],
   ['ഫോൺ (10 അക്കം)','Phone (10 digits)','ಫೋನ್ (10 ಅಂಕಿಗಳು)','فون (10 ہندسے)'],
@@ -6608,7 +6608,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v325-firebase-bridge">
+<script id="v326-firebase-bridge">
 (function(){
 'use strict';
 
@@ -8146,6 +8146,196 @@ if(typeof A==='object'&&A&&typeof A.add==='function'){
     return res;
   };
 }
+// ===== PINCODE EXACT 6-DIGIT ENFORCEMENT + INDIA POST AUTO-FILL =====
+let _pinTimer=0,_lastFetchedPin='';
+function _pinStatusEl(inpEl){
+  let el=document.getElementById('i_pin_st');
+  if(!el&&inpEl&&inpEl.parentNode){
+    el=document.createElement('div');
+    el.id='i_pin_st';
+    el.style.cssText='font-size:11.5px;margin-top:3px;font-weight:600;';
+    inpEl.parentNode.appendChild(el);
+  }
+  return el;
+}
+function _ensurePostDatalist(){
+  let dl=document.getElementById('i_post_list');
+  if(!dl){
+    dl=document.createElement('datalist');
+    dl.id='i_post_list';
+    document.body.appendChild(dl);
+  }
+  const postInp=document.getElementById('i_post');
+  if(postInp)postInp.setAttribute('list','i_post_list');
+  return dl;
+}
+async function lookupIndianPin(pin,inpEl){
+  if(!/^\d{6}$/.test(pin)||pin===_lastFetchedPin)return;
+  _lastFetchedPin=pin;
+  const st=_pinStatusEl(inpEl);
+  if(st){st.style.color='#1553b8';st.textContent='പിൻകോഡ് വിവരങ്ങൾ ശേഖരിക്കുന്നു…';}
+  try{
+    const resp=await fetch('https://api.postalpincode.in/pincode/'+pin);
+    const data=await resp.json();
+    const row=Array.isArray(data)&&data[0];
+    if(!row||row.Status!=='Success'||!Array.isArray(row.PostOffice)||!row.PostOffice.length){
+      if(st){st.style.color='#b91c1c';st.textContent='ഈ പിൻകോഡ് കണ്ടെത്താനായില്ല — നേരിട്ട് ടൈപ്പ് ചെയ്യുക';}
+      return;
+    }
+    const list=row.PostOffice;
+    const first=list[0];
+    const postEl=document.getElementById('i_post');
+    const distEl=document.getElementById('i_district');
+    const stateEl=document.getElementById('i_state');
+    const dl=_ensurePostDatalist();
+    const uniqueNames=[...new Set(list.map(p=>p.Name).filter(Boolean))];
+    dl.innerHTML=uniqueNames.map(n=>'<option value="'+esc(n)+'"></option>').join('');
+    if(postEl&&!postEl.value.trim())postEl.value=first.Name||'';
+    else if(postEl&&uniqueNames.length)postEl.value=first.Name||'';
+    if(distEl)distEl.value=first.District||'';
+    if(stateEl)stateEl.value=first.State||'';
+    if(st){
+      st.style.color='#15803d';
+      st.textContent='✓ '+(first.District||'')+(first.State?', '+first.State:'')+(uniqueNames.length>1?' · '+uniqueNames.length+' പോസ്റ്റ് ഓഫീസുകൾ (ആവശ്യമെങ്കിൽ മാറ്റാം)':' · വിവരങ്ങൾ തനിയെ പൂരിപ്പിച്ചു');
+    }
+  }catch(e){
+    if(st){st.style.color='#64748b';st.textContent='ഓഫ്‌ലൈൻ — വിവരങ്ങൾ നേരിട്ട് ടൈപ്പ് ചെയ്യാം';}
+  }
+}
+document.addEventListener('input',function(ev){
+  const el=ev.target;
+  if(!el||el.id!=='i_pin')return;
+  const clean=String(el.value||'').replace(/\D/g,'').slice(0,6);
+  if(el.value!==clean)el.value=clean;
+  el.setAttribute('maxlength','6');
+  el.setAttribute('inputmode','numeric');
+  const st=_pinStatusEl(el);
+  if(clean.length<6){
+    _lastFetchedPin='';
+    if(st){st.style.color='#b91c1c';st.textContent=clean.length?clean.length+' / 6 അക്കം':'കൃത്യം 6 അക്കം നിർബന്ധം';}
+    return;
+  }
+  if(st){st.style.color='#15803d';st.textContent='6 / 6 ✓';}
+  clearTimeout(_pinTimer);
+  _pinTimer=setTimeout(()=>lookupIndianPin(clean,el),220);
+});
+
+// Enforce maxlength=6 & numeric keypad when Institution form renders
+const _v326PostPinHook=()=>{
+  const el=document.getElementById('i_pin');
+  if(el){
+    el.setAttribute('maxlength','6');
+    el.setAttribute('inputmode','numeric');
+    el.setAttribute('autocomplete','postal-code');
+  }
+};
+const _v326OrigRender=render;
+window.render=render=function(){
+  const r=_v326OrigRender.apply(this,arguments);
+  try{_v326PostPinHook()}catch(_){}
+  return r;
+};
+
+// ===== MANDATORY FIELD CHECKS ACROSS INSTITUTION, STUDENT, STAFF, COMMITTEE FORMS =====
+function checkInstMandatory(o){
+  const req=[
+    ['name','മുഴുവൻ പേര് (കോളേജിൻ്റെ പേര്) നൽകുക.'],
+    ['short','പ്രദർശിപ്പിക്കേണ്ട പേര് നൽകുക.'],
+    ['place','സ്ഥലം നൽകുക.'],
+    ['pin','പിൻകോഡ് കൃത്യം 6 അക്കം നൽകുക.'],
+    ['post','പോസ്റ്റ് നൽകുക.'],
+    ['panch','പഞ്ചായത്ത് നൽകുക.'],
+    ['district','ജില്ല നൽകുക.'],
+    ['state','സംസ്ഥാനം നൽകുക.'],
+    ['phone','ഫോൺ നമ്പർ നൽകുക.'],
+    ['email','ഇമെയിൽ ID നൽകുക.'],
+    ['since','സ്ഥാപനം ആരംഭിച്ച തീയതി നൽകുക.'],
+    ['reg','അഫിലിയേഷൻ നമ്പർ നൽകുക.']
+  ];
+  for(const [k,msg] of req){
+    if(!String(o[k]||'').trim())return msg;
+  }
+  const p=String(o.pin||'').replace(/\s/g,'');
+  if(!/^\d{6}$/.test(p))return 'പിൻകോഡ് കൃത്യം 6 അക്കം ആയിരിക്കണം.';
+  o.pin=p;
+  return '';
+}
+
+if(typeof A==='object'&&A){
+  // Institution Add: enforce ALL 12 mandatory fields + exact 6-digit PIN
+  if(typeof A.iadd==='function'){
+    const _v326Iadd=A.iadd;
+    A.iadd=function(...args){
+      const o=readInst();
+      const err=checkInstMandatory(o);
+      if(err)return say(err);
+      return _v326Iadd.apply(this,args);
+    };
+  }
+  // Institution Edit: enforce ALL 12 mandatory fields + exact 6-digit PIN
+  if(typeof A.isave==='function'){
+    const _v326Isave=A.isave;
+    A.isave=function(...args){
+      const o=readInst();
+      const err=checkInstMandatory(o);
+      if(err)return say(err);
+      return _v326Isave.apply(this,args);
+    };
+  }
+  // Committee Member Add: require name, designation, mobile, Aadhaar
+  if(typeof A.mnew==='function'){
+    const _v326Mnew=A.mnew;
+    A.mnew=function(...args){
+      if(!V('mn').trim())return say('പേര് നൽകുക.');
+      if(!V('md').trim())return say('സ്ഥാനം നൽകുക.');
+      if(!V('mph').trim())return say('മൊബൈൽ നമ്പർ നൽകുക.');
+      if(!V('mad').replace(/\s/g,''))return say('ആധാർ നമ്പർ നൽകുക (കൃത്യം 12 അക്കം).');
+      return _v326Mnew.apply(this,args);
+    };
+  }
+  // Student & Staff Add: require all standard personal/address/academic fields
+  if(typeof A.add==='function'){
+    const _v326Add=A.add;
+    A.add=async function(...args){
+      const k=args[0]||U.pa;
+      const isStu=(k==='s');
+      if(isStu){
+        const reqS=[
+          ['pn','പേര് നൽകുക.'],
+          ['pd','അഡ്മിഷൻ തീയതി നൽകുക.'],
+          ['pdob','ജനനത്തീയതി നൽകുക.'],
+          ['pad','ആധാർ നമ്പർ നൽകുക (കൃത്യം 12 അക്കം).'],
+          ['padm','സ്ഥാപനത്തിലെ അഡ്മിഷൻ നമ്പർ നൽകുക.'],
+          ['pl2','സ്ഥലം നൽകുക.'],
+          ['pf','പിതാവിന്റെ പേര് നൽകുക.'],
+          ['pm','മാതാവിന്റെ പേര് നൽകുക.'],
+          ['pp','രക്ഷിതാവിന്റെ പേര് നൽകുക.'],
+          ['ph','ഫോൺ നമ്പർ നൽകുക.'],
+          ['pa','മേൽവിലാസം നൽകുക.']
+        ];
+        for(const [fid,msg] of reqS){
+          const el=document.getElementById(fid);
+          if(el&&!String(el.value||'').trim())return say(msg);
+        }
+      }else{
+        const reqF=[
+          ['pn','പേര് നൽകുക.'],
+          ['pdob','ജനനത്തീയതി നൽകുക.'],
+          ['pad','ആധാർ നമ്പർ നൽകുക (കൃത്യം 12 അക്കം).'],
+          ['ph','ഫോൺ നമ്പർ നൽകുക.'],
+          ['pa','വിലാസം നൽകുക.'],
+          ['pq','യോഗ്യത നൽകുക.'],
+          ['psd','ചേർന്ന തീയതി നൽകുക.']
+        ];
+        for(const [fid,msg] of reqF){
+          const el=document.getElementById(fid);
+          if(el&&!String(el.value||'').trim())return say(msg);
+        }
+      }
+      return _v326Add.apply(this,args);
+    };
+  }
+}
 // Re-check pill visibility after render()
 const _origRender=render;
 window.render=render=function(){
@@ -8219,7 +8409,7 @@ if(fbReady&&fbAuth){
   });
 }
 window.irfCloud={
-  version:325,
+  version:326,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -8230,7 +8420,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v325-splash-script">
+<script id="v326-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
