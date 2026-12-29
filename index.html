@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v328-splash-style">
+<style id="v329-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v328-upload-style">
+<style id="v329-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v328-crop-style">
+<style id="v329-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -3388,7 +3388,7 @@ body:not(.lgn-bg) #app[data-stk] .attw > .aseg.tabseg {
 </style>
 
 <header><div class="w"><div class="ht"><h1>ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്</h1><div id="whoami"></div></div><div class="row" style="gap:6px;align-items:center;flex:none"><span id="fbPill" class="cloud-pill" hidden><i></i><span>Cloud</span></span><div id="who" class="row"></div></div></div></header>
-<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 328 -->
+<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 329 -->
 <main class="w" id="app"></main>
 <div id="msg" role="status" hidden></div><input id="backupFile" type="file" accept="application/json,.json" hidden>
 <script>
@@ -5151,7 +5151,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:328,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V328_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:329,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V329_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -6612,7 +6612,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v328-firebase-bridge">
+<script id="v329-firebase-bridge">
 (function(){
 'use strict';
 
@@ -7362,7 +7362,7 @@ async function fbLogin(){
 
     activeRoleDoc=roleDoc;
     await loadFromFirestore(roleDoc);
-    if(roleDoc.role==='ctl'){const _mp=autoMigrateOldInstIds();if(_mp.length){for(const [o,n] of _mp){migrateInstIdCloud(o,n)}save();}}
+    if(roleDoc.role==='ctl'){const _mp=autoMigrateOldInstIds();if(_mp.length){for(const [o,n] of _mp){migrateInstIdCloud(o,n)}save();}await runPeopleIdMigration();}
     attachRealtimeListeners();
     login(roleDoc.id,false);
     if(U.user){
@@ -7622,6 +7622,93 @@ if(typeof A==='object'&&A&&typeof A.isave==='function'){
     return res;
   };
 }
+// ===== AUTOMATIC MIGRATION FOR OLD COMMITTEE (qadim001...) & BOARD (ADM001...) IDs =====
+async function tryRenameDriveFolder(parentPath,oldName,newName){
+  if(!GDRIVE_UPLOAD_URL||!oldName||!newName||oldName===newName)return false;
+  try{
+    const resp=await fetch(GDRIVE_UPLOAD_URL,{
+      method:'POST',
+      redirect:'follow',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify({secret:GDRIVE_SECRET,action:'renameFolder',parentPath,oldName,newName})
+    });
+    const txt=await resp.text();
+    const j=JSON.parse(txt);
+    return !!(j&&j.ok&&j.renamed);
+  }catch(_){
+    return false;
+  }
+}
+
+function autoMigrateOldMgmtIds(){
+  const list=D.mgmt||[];
+  const renamed=[];
+  let maxQ=Math.max(0,...list.map(z=>{const m=/^qadim(\d+)$/i.exec(z&&z.id||'');return m?+m[1]:0}));
+  list.forEach(z=>{
+    if(!z||!z.id||/^qadim\d+$/i.test(z.id))return;
+    const oldId=z.id;
+    let newId;
+    do{maxQ++;newId='qadim'+String(maxQ).padStart(3,'0');}
+    while(list.some(q=>q&&q.id===newId));
+    z.id=newId;
+    ['pins','blocked','seen'].forEach(k=>{
+      if(D[k]&&oldId in D[k]){D[k][newId]=D[k][oldId];delete D[k][oldId];}
+    });
+    if(U.pe===oldId)U.pe=newId;
+    const pName=String(z.name||oldId).trim();
+    const iFolder=z.inst?instDriveFolderName(z.inst):'General';
+    renamed.push({kind:'mgmt',oldId,newId,parentPath:['Institutions',iFolder,'Committee'],oldFolder:pName+' ('+oldId+')',newFolder:pName+' ('+newId+')'});
+  });
+  return renamed;
+}
+
+function autoMigrateOldBoardIds(){
+  const list=D.board||[];
+  const renamed=[];
+  let maxB=Math.max(0,...list.map(z=>{const m=/^ADM(\d+)$/i.exec(z&&z.id||'');return m?+m[1]:0}));
+  list.forEach(z=>{
+    if(!z||!z.id||/^ADM\d+$/i.test(z.id))return;
+    const oldId=z.id;
+    let newId;
+    do{maxB++;newId='ADM'+String(maxB).padStart(3,'0');}
+    while(list.some(q=>q&&q.id===newId));
+    z.id=newId;
+    ['pins','blocked','seen'].forEach(k=>{
+      if(D[k]&&oldId in D[k]){D[k][newId]=D[k][oldId];delete D[k][oldId];}
+    });
+    const pName=String(z.name||oldId).trim();
+    renamed.push({kind:'board',oldId,newId,parentPath:['Members','Board Members'],oldFolder:pName+' ('+oldId+')',newFolder:pName+' ('+newId+')'});
+  });
+  return renamed;
+}
+
+async function runPeopleIdMigration(){
+  if(!activeRoleDoc||activeRoleDoc.role!=='ctl')return;
+  const mg=autoMigrateOldMgmtIds();
+  const bd=autoMigrateOldBoardIds();
+  const all=[...mg,...bd];
+  if(!all.length)return;
+  save();
+  try{await saveToFirestoreNow();}catch(_){}
+  for(const item of all){
+    // Rename folder on Google Drive (works automatically once updated Apps Script is deployed)
+    tryRenameDriveFolder(item.parentPath,item.oldFolder,item.newFolder);
+    // For board members, also update roles/{uid}.id so login stays matched!
+    if(item.kind==='board'&&fbReady&&fbAuth&&fbAuth.currentUser){
+      try{
+        const rq=await fbDb.collection('roles').where('id','==',item.oldId).get();
+        if(!rq.empty){
+          const b=fbDb.batch();
+          rq.forEach(sn=>b.update(sn.ref,{id:item.newId,updatedAt:Date.now()}));
+          await b.commit();
+        }
+      }catch(_){}
+    }
+  }
+  console.log('Migrated legacy IDs:',all.map(x=>x.oldId+'->'+x.newId));
+}
+window.autoMigrateOldMgmtIds=autoMigrateOldMgmtIds;
+window.autoMigrateOldBoardIds=autoMigrateOldBoardIds;
 // Wire actions safely
 if(typeof A==='object'&&A){
   A.login=()=>{fbLogin()};
@@ -8436,7 +8523,7 @@ if(fbReady&&fbAuth){
       }
       activeRoleDoc=roleDoc;
       await loadFromFirestore(roleDoc);
-      if(roleDoc.role==='ctl'){const _mp=autoMigrateOldInstIds();if(_mp.length){for(const [o,n] of _mp){migrateInstIdCloud(o,n)}save();}}
+      if(roleDoc.role==='ctl'){const _mp=autoMigrateOldInstIds();if(_mp.length){for(const [o,n] of _mp){migrateInstIdCloud(o,n)}save();}await runPeopleIdMigration();}
       attachRealtimeListeners();
       login(roleDoc.id,false);
       if(U.user){
@@ -8457,7 +8544,7 @@ if(fbReady&&fbAuth){
   });
 }
 window.irfCloud={
-  version:328,
+  version:329,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -8468,7 +8555,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v328-splash-script">
+<script id="v329-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
