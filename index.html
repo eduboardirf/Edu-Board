@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v345-splash-style">
+<style id="v346-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v345-upload-style">
+<style id="v346-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v345-crop-style">
+<style id="v346-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v345-polish-style">
+<style id="v346-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v345-slots-style">
+<style id="v346-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .dslot{
   border:1px solid #c9daf5;border-radius:13px;padding:10px 12px;background:#f8fbff;
@@ -753,7 +753,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v345-com2-style">
+<style id="v346-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -809,7 +809,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v345-addr-lock-style">
+<style id="v346-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -838,7 +838,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v345-qdet-style">
+<style id="v346-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -3909,7 +3909,7 @@ D.inst.forEach((z,i)=>{if(!mailOk(z.email))z.email='inst'+String(z.id).toLowerCa
 D.board.forEach((b,i)=>{if(!mailOk(b.email))b.email=(/^[A-Za-z0-9_-]+$/.test(b.id)?b.id:'board'+(i+1)).toLowerCase()+'@example.com';b.email=b.email.trim().toLowerCase();if(!phOk(b.mobile))b.mobile='9000001'+String(i+1).padStart(3,'0')});
 D.ctls.forEach((c,i)=>{if(!phOk(c.phone))c.phone='9000002'+String(i+1).padStart(3,'0')});
 if(!D.mufs)D.mufs=[D.muf?{id:'mufattish',...D.muf}:{id:'mufattish',name:'മുഫത്തിഷ്',email:'mufattish@example.com',mobile:'9000000090'}];delete D.muf};
-const mig=()=>{if(D.pub){if(D.pub.public==null)D.pub.public=false;if(D.pub.say==null)D.pub.say=false;if(D.pub.hsay==null)D.pub.hsay=false}if(!D.exset)D.exset={};if(!D.copt)D.copt=[];if(!D.kcur)D.kcur={};if(!D.kmon)D.kmon={};(D.asyl||[]).forEach(x=>{if(!x.sid)x.sid='m'+(Math.max(1,+x.sb||1)-1)});migReg();if(!D.mgmt)D.mgmt=[];(D.staff||[]).forEach(x=>{if(x.kind=='canteen')x.kind='cook'});migAad();if(!D.csched)D.csched={};if(!D.msent)D.msent={};if(!D.asyl)D.asyl=[];D.asyl=D.asyl.filter(x=>x.kitab!=null);if(!D.hsched)D.hsched={};if(!D.hses)D.hses={};if(!D.hwd)D.hwd={};if(!D.hw)D.hw={h:{...D.hwd},s:{...D.hwd}};if(!D.hwi)D.hwi={};if(!D.cpub){D.cpub={ch:{...D.hsched},cs:{}};const bm={};Object.keys(D.csched||{}).forEach(q=>{const p=q.split('|'),mm=p[2];(bm[mm]=bm[mm]||new Set()).add(D.csched[q])});Object.keys(bm).forEach(mm=>{if(bm[mm].size==1)D.cpub.cs[mm]=[...bm[mm]][0]})}Object.keys(D.assign||{}).forEach(k=>{const x=D.staff.find(z=>z.id==D.assign[k]);if(x&&x.kind=='muhaffil')delete D.assign[k]});D.staff.forEach(x=>{if(x.name&&/^പ്രധാന അധ്യാപകൻ /.test(x.name))x.name=x.name.replace(/^പ്രധാന അധ്യാപകൻ /,'സദർ മുദരിസ് ')});if(!D.staff.find(x=>x.name=='ടീച്ചർ 1')&&D.inst.find(i=>i.id=='A')){D.staff.push({id:'tc1',name:'ടീച്ചർ 1',inst:'A',role:'teacher',status:'active',kind:'teacher',phone:'90000 00099',addr:'മാതൃകാ വിലാസം',joined:'2020-06-01',qual:'മാതൃകാ യോഗ്യത',cert:''});D.assign=D.assign||{};['A|6|m1','A|6|m2'].forEach(k=>{if(!D.assign[k])D.assign[k]='tc1'})}D.inst.forEach(i=>{if(!i.types)i.types=['shariat','hifz']});if(!D.years){const n=D.year||'2026-27',y0=+n.slice(0,4)||2026;D.years=[{id:1,name:n,from:y0+'-06-01',to:(y0+1)+'-05-31'}];D.cy=1}if(!D.cy||!D.years.find(y=>y.id==D.cy))D.cy=D.years[D.years.length-1].id;if(!D.cyh||!D.years.find(y=>y.id==D.cyh))D.cyh=D.cy;if(!D.exwin)D.exwin={};['half','annual','say','hhalf','hannual','hsay'].forEach(k=>{if(!D.exwin[k])D.exwin[k]={};if(typeof D.exwin[k].open!=='boolean')D.exwin[k].open=false});if(!D.saccess)D.saccess={};['sh_half','sh_annual','sh_say','h_half','h_annual','h_say'].forEach(k=>{if(typeof D.saccess[k]!=='boolean')D.saccess[k]=false});if(!D.monthOpen)D.monthOpen={};MONTHS.forEach(m=>{if(typeof D.monthOpen[m]!=='boolean')D.monthOpen[m]=false});if(!D.attEditOpen)D.attEditOpen={};if(!D.hplan)D.hplan={};if(!D.hdone)D.hdone={};if(!D.mgmt)D.mgmt=[];if(!D.ctls)D.ctls=[];if(!D.req)D.req=[];if(!D.exn)D.exn=[];if(!D.perm)D.perm={grp:{},ppl:{}};if(!D.board)D.board=[{id:'board',name:'വിദ്യാഭ്യാസ ബോർഡ്'}];[...D.students,...D.staff].forEach(x=>{if(x.docUrl===undefined)x.docUrl=((x.docs||[]).find(d=>/^https:\/\/\S+$/.test(d.url))||{}).url||''})};mig();
+const mig=()=>{if(D.pub){if(D.pub.public==null)D.pub.public=false;if(D.pub.say==null)D.pub.say=false;if(D.pub.hsay==null)D.pub.hsay=false}if(!D.exset)D.exset={};if(!D.copt)D.copt=[];if(!D.kcur)D.kcur={};if(!D.kmon)D.kmon={};(D.asyl||[]).forEach(x=>{if(!x.sid)x.sid='m'+(Math.max(1,+x.sb||1)-1)});migReg();if(!D.mgmt)D.mgmt=[];(D.staff||[]).forEach(x=>{if(x.kind=='canteen')x.kind='cook'});migAad();if(!D.csched)D.csched={};if(!D.msent)D.msent={};if(!D.asyl)D.asyl=[];D.asyl=D.asyl.filter(x=>x.kitab!=null);if(!D.hsched)D.hsched={};if(!D.hses)D.hses={};if(!D.hwd)D.hwd={};if(!D.hw)D.hw={h:{...D.hwd},s:{...D.hwd}};if(!D.hwi)D.hwi={};if(!D.cpub){D.cpub={ch:{...D.hsched},cs:{}};const bm={};Object.keys(D.csched||{}).forEach(q=>{const p=q.split('|'),mm=p[2];(bm[mm]=bm[mm]||new Set()).add(D.csched[q])});Object.keys(bm).forEach(mm=>{if(bm[mm].size==1)D.cpub.cs[mm]=[...bm[mm]][0]})}Object.keys(D.assign||{}).forEach(k=>{const x=D.staff.find(z=>z.id==D.assign[k]);if(x&&x.kind=='muhaffil')delete D.assign[k]});D.staff.forEach(x=>{if(x.name&&/^പ്രധാന അധ്യാപകൻ /.test(x.name))x.name=x.name.replace(/^പ്രധാന അധ്യാപകൻ /,'സദർ മുദരിസ് ')});D.inst.forEach(i=>{if(!i.types)i.types=['shariat','hifz']});if(!D.years){const n=D.year||'2026-27',y0=+n.slice(0,4)||2026;D.years=[{id:1,name:n,from:y0+'-06-01',to:(y0+1)+'-05-31'}];D.cy=1}if(!D.cy||!D.years.find(y=>y.id==D.cy))D.cy=D.years[D.years.length-1].id;if(!D.cyh||!D.years.find(y=>y.id==D.cyh))D.cyh=D.cy;if(!D.exwin)D.exwin={};['half','annual','say','hhalf','hannual','hsay'].forEach(k=>{if(!D.exwin[k])D.exwin[k]={};if(typeof D.exwin[k].open!=='boolean')D.exwin[k].open=false});if(!D.saccess)D.saccess={};['sh_half','sh_annual','sh_say','h_half','h_annual','h_say'].forEach(k=>{if(typeof D.saccess[k]!=='boolean')D.saccess[k]=false});if(!D.monthOpen)D.monthOpen={};MONTHS.forEach(m=>{if(typeof D.monthOpen[m]!=='boolean')D.monthOpen[m]=false});if(!D.attEditOpen)D.attEditOpen={};if(!D.hplan)D.hplan={};if(!D.hdone)D.hdone={};if(!D.mgmt)D.mgmt=[];if(!D.ctls)D.ctls=[];if(!D.req)D.req=[];if(!D.exn)D.exn=[];if(!D.perm)D.perm={grp:{},ppl:{}};if(!D.board)D.board=[{id:'board',name:'വിദ്യാഭ്യാസ ബോർഡ്'}];[...D.students,...D.staff].forEach(x=>{if(x.docUrl===undefined)x.docUrl=((x.docs||[]).find(d=>/^https:\/\/\S+$/.test(d.url))||{}).url||''})};mig();
 const U={pg:[],user:null,tab:0,cls:null,sub:null,m:defM(),ex:'annual',role:'board',pe:null,pa:null,po:null,cs:0,sk:'all',sq:''};
 let save=()=>{try{divSync();if(U.vy&&U.live){const y=D.years.find(z=>z.id==U.vy),cur={};Object.keys(U.live).forEach(x=>{cur[x]=capYear(x);(y.snaps=y.snaps||{})[x]=cur[x]});Object.keys(U.live).forEach(x=>putYear(U.live[x],x));localStorage.setItem(KEY,JSON.stringify(D));Object.keys(cur).forEach(x=>putYear(cur[x],x))}else localStorage.setItem(KEY,JSON.stringify(D));return true}catch(e){
 if(D.log&&D.log.length>500){D.log.length=500;try{divSync();if(!U.vy){localStorage.setItem(KEY,JSON.stringify(D));return true}}catch(x){}}
@@ -5202,16 +5202,16 @@ const accs=h=>'<div class="sbks">'+h+'</div>';
 const sgItem=(k,title,body)=>{const on=U.sacc==k;return `<div class="sbk${on?' on':''}"><button class="tile sbkh" data-a="sacc" data-x="${k}" aria-expanded="${on}"><div><b>${title}</b></div><span class="chev">›</span></button>${on?`<div class="cxbody">${body}</div>`:''}</div>`};
 const idCmp=(a,b)=>String(a.id).localeCompare(String(b.id),undefined,{numeric:true});
 const pplSet=g=>{const isSt=g=='Staff',f1=U.sgf=='inst'?'inst':'all';if(f1=='inst'&&!D.inst.some(z=>z.id==U.sgi))U.sgi=D.inst[0]?.id;const ii=f1=='inst'?U.sgi:null;
-let sels=pick('sgf','Show',[['all','All'],['inst','Institution']]);if(f1=='inst')sels+=pick('sgi','Institution',D.inst.map(z=>[z.id,iname(z.id)]));
+const _sgs=U.sgst||'active';let sels=pick('sgf','Show',[['all','All'],['inst','Institution']])+pick('sgst','Status',[['active','Active'],['inactive','Dismissed / TC'],['all','All']]);if(f1=='inst')sels+=pick('sgi','Institution',D.inst.map(z=>[z.id,iname(z.id)]));
 let list=(isSt?D.staff:D.students).filter(x=>!ii||x.inst==ii);
 if(!isSt&&ii){const z=D.inst.find(q=>q.id==ii);if(!['','hifz','shariat'].includes(U.sgs))U.sgs='';sels+=pick('sgs','Section',[['','All'],['hifz','Hifz'],['shariat','Shareeath']]);
  if(U.sgs=='hifz'){const ml=muh(ii);if(!ml.some(q=>q.id==U.sgm))U.sgm='';sels+=pick('sgm','Ustad',[['','All'],...ml.map(q=>[q.id,q.name])]);list=list.filter(x=>isH(x)&&(!U.sgm||x.teacher==U.sgm))}
  else if(U.sgs=='shariat'){const cl=[...(z?.cls||[])].sort((a,b)=>a-b);if(!cl.some(q=>q==U.sgc))U.sgc='';sels+=pick('sgc','Class',[['','All'],...cl.map(q=>[q,'ക്ലാസ് '+q])]);list=list.filter(x=>!isH(x)&&(!U.sgc||x.cls==+U.sgc))}}
 list=[...list].sort(idCmp);
 const stt=x=>D.blocked[x.id]?'<span class="bad">Deactive</span>':x.status=='active'?'<span class="ok">Active</span>':'<span class="bad">'+esc(stl(x.status))+'</span>';
-const rows=list.map((x,n)=>isSt?[n+1,esc(x.id),esc(x.name),esc(kname(x.kind)),...(ii?[]:[esc(iname(x.inst))]),stt(x)]:[n+1,esc(x.id),esc(x.name),ageOf(x.dob||fdv(x,'dob'))||'—',isH(x)?'ഹിഫ്ള് ('+((x.past||[]).length+1)+'-ാം വർഷം)':'ശരീഅത്ത് ('+x.cls+')',...(ii?[]:[esc(iname(x.inst))]),stt(x)]);
+const _viewList=list.filter(x=>_sgs==='all'?true:(_sgs==='active'?x.status==='active':x.status!=='active'));const rows=_viewList.map((x,n)=>isSt?[n+1,esc(x.id),esc(x.name),esc(kname(x.kind)),...(ii?[]:[esc(iname(x.inst))]),stt(x)]:[n+1,esc(x.id),esc(x.name),ageOf(x.dob||fdv(x,'dob'))||'—',isH(x)?'ഹിഫ്ള് ('+((x.past||[]).length+1)+'-ാം വർഷം)':'ശരീഅത്ത് ('+x.cls+')',...(ii?[]:[esc(iname(x.inst))]),stt(x)]);
 const head=isSt?['#','ID','പേര്','തസ്തിക',...(ii?[]:['സ്ഥാപനം']),'സ്റ്റാറ്റസ്']:['#','ID','പേര്','വയസ്സ്','വിഭാഗം',...(ii?[]:['സ്ഥാപനം']),'സ്റ്റാറ്റസ്'];
-const lst=card(g,`<div class="arsel">${sels}</div><div class="mut">${list.length} എണ്ണം · ID ക്രമത്തിൽ</div>`+(list.length?`<div class="sc stg2">${table(head,rows)}</div>`:'<div class="mut">ആരുമില്ല.</div>'));
+const lst=card(g,`<div class="arsel">${sels}</div><div class="mut">${list.filter(x=>_sgs==='all'?true:(_sgs==='active'?x.status==='active':x.status!=='active')).length} എണ്ണം · ID ക്രമത്തിൽ</div>`+(_viewList.length?`<div class="sc stg2">${table(head,rows)}</div>`:'<div class="mut">ആരുമില്ല.</div>'));
 const aiOk=D.inst.some(z=>z.id==U.sgai);if(!aiOk)U.sgai=ii||D.inst[0]?.id;
 const addF=pick('sgai','Institution',D.inst.map(z=>[z.id,iname(z.id)]))+(U.sgai?addCard(isSt?'f':'s',U.sgai,false):'');
 const cand=list.filter(x=>x.status=='active');if(!cand.some(x=>x.id==U.sgp))U.sgp=cand[0]?.id;const cur=cand.find(x=>x.id==U.sgp);
@@ -5617,7 +5617,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:345,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V345_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:346,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V346_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -7060,14 +7060,15 @@ function openBackupModal(){
       '<div class="bak-acts">'+
         '<button type="button" class="bak-btn pri" data-a="backup"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download Backup</button>'+
         '<button type="button" class="bak-btn sec" data-a="restorePick"><svg viewBox="0 0 24 24"><path d="M12 15V3m0 0l-4 4m4-4l4 4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Restore Backup</button>'+
+        '<button type="button" class="bak-btn sec" data-a="gdrivebk"><svg viewBox="0 0 24 24"><path d="M12 16V4m0 0l-4 4m4-4l4 4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Backup to Drive Now</button>'+
         '<button type="button" class="bak-btn sec" data-a="fbsync"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6"/></svg>Sync Cloud Accounts</button>'+
       '</div>'+
-      '<div class="lp-note">Save downloaded backup files safely to Google Drive.</div>'+
+      '<div class="lp-note" id="gdriveBkStatus">Daily auto-backup keeps last 14 days in Google Drive.</div>'+
     '</div>';
   const close=()=>{ov.classList.remove('on');setTimeout(()=>ov.remove(),180)};
   ov.addEventListener('click',e=>{
     if(e.target.closest('.lp-bd')||e.target.closest('.lp-x')){e.preventDefault();e.stopPropagation();close();return}
-    if(e.target.closest('[data-a="backup"],[data-a="restorePick"],[data-a="fbsync"]')){setTimeout(()=>ov.remove(),0)}
+    if(e.target.closest('[data-a="backup"],[data-a="restorePick"],[data-a="fbsync"],[data-a="gdrivebk"]')){setTimeout(()=>ov.remove(),0)}
   });
   const onEsc=e=>{if(e.key==='Escape'){document.removeEventListener('keydown',onEsc);close()}};
   document.addEventListener('keydown',onEsc);
@@ -7078,7 +7079,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v345-firebase-bridge">
+<script id="v346-firebase-bridge">
 (function(){
 'use strict';
 
@@ -10534,8 +10535,141 @@ window.render=render=function(){
   try{_renderOrphanBanner();}catch(_){}
   return r;
 };
+// ===== SAFE ONE-TIME SCRUBBER: REMOVE LEGACY TEST/DUMMY DATA ONLY (NEVER TOUCHES REAL DATA!) =====
+const LEGACY_TEST_STAFF_IDS=new Set(['headA','t1','t2','tc1','headB','t3','headC','t4','o1','o2','o3','o4']);
+function _isLegacyTestStaff(x){
+  if(!x)return false;
+  const nm=String(x.name||'').trim();
+  const ph=String(x.phone||'').trim();
+  const ad=String(x.addr||'').trim();
+  const ql=String(x.qual||'').trim();
+  const id=String(x.id||'').trim();
+  if(nm==='ടീച്ചർ 1'&&(ph==='90000 00099'||ad==='മാതൃകാ വിലാസം'||ql==='മാതൃകാ യോഗ്യത'||id==='tc1'||id==='1200601'))return true;
+  if(LEGACY_TEST_STAFF_IDS.has(id)&&(/^90000\s?000\d\d$/.test(ph)||/^മാതൃകാ /.test(ad)||/^മാതൃകാ /.test(ql)))return true;
+  if(/^(സദർ മുദരിസ് [ABC]|അധ്യാപകൻ [1-4]|ഓഫീസ് സെക്രട്ടറി|ക്യാൻ്റീൻ ജീവനക്കാരൻ|വാർഡൻ|ഡ്രൈവർ)$/.test(nm)&&(/^മാതൃകാ /.test(ad)||/^90000\s?000\d\d$/.test(ph)))return true;
+  return false;
+}
+function _isLegacyTestStudent(x){
+  if(!x)return false;
+  const nm=String(x.name||'').trim();
+  const pl=String(x.place||'').trim();
+  const ad=String(x.addr||'').trim();
+  const id=String(x.id||'').trim();
+  return (/^മാതൃകാ /.test(pl)||/^മാതൃകാ /.test(ad))&&(/^S00\d+$/.test(id)||/^വിദ്യാർത്ഥി \d+$/.test(nm));
+}
+function _isLegacyTestInst(z){
+  if(!z)return false;
+  return ['A','B','C'].includes(String(z.id||''))&&/^മാതൃകാ സ്ഥലം /.test(String(z.place||''))&&/@example\.com$/i.test(String(z.email||''));
+}
+function purgeLegacyTestData(){
+  let removedStaffIds=new Set();
+  let removedCount=0;
+  const beforeStf=(D.staff||[]).length;
+  D.staff=(D.staff||[]).filter(x=>{
+    if(_isLegacyTestStaff(x)){removedStaffIds.add(x.id);return false;}
+    return true;
+  });
+  removedCount+=(beforeStf-D.staff.length);
+  const beforeStu=(D.students||[]).length;
+  D.students=(D.students||[]).filter(x=>!_isLegacyTestStudent(x));
+  removedCount+=(beforeStu-D.students.length);
+  const beforeInst=(D.inst||[]).length;
+  D.inst=(D.inst||[]).filter(z=>!_isLegacyTestInst(z));
+  removedCount+=(beforeInst-D.inst.length);
+  if(removedStaffIds.size){
+    Object.keys(D.assign||{}).forEach(k=>{if(removedStaffIds.has(D.assign[k]))delete D.assign[k];});
+    Object.keys(D.ct||{}).forEach(k=>{if(removedStaffIds.has(D.ct[k]))delete D.ct[k];});
+    (D.students||[]).forEach(s=>{if(removedStaffIds.has(s.teacher))s.teacher='';});
+  }
+  return removedCount;
+}
+window.purgeLegacyTestData=purgeLegacyTestData;
+
+// Run scrubber automatically on local startup AND after cloud load for Controller!
+try{const _rc=purgeLegacyTestData();if(_rc>0){save();}}catch(_){}
+
+// ===== DAILY AUTOMATIC GOOGLE DRIVE BACKUP (KEEPS LAST 14 DAYS, AUTO-DELETES OLDER!) =====
+const GDRIVE_BK_KEY='irf_last_gdrive_bk';
+let _gdriveBkRunning=false;
+function _todayIstDateStr(){
+  try{
+    const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+    const g=t=>(parts.find(p=>p.type===t)||{}).value||'';
+    if(g('year')&&g('month')&&g('day'))return g('year')+'-'+g('month')+'-'+g('day');
+  }catch(_){}
+  return new Date().toISOString().slice(0,10);
+}
+async function runDailyDriveBackup(force){
+  if(_gdriveBkRunning||!GDRIVE_UPLOAD_URL||!U.user||U.user.type!=='ctl')return null;
+  const todayStr=_todayIstDateStr();
+  let last='';
+  try{last=localStorage.getItem(GDRIVE_BK_KEY)||'';}catch(_){}
+  if(!force&&last===todayStr)return {skipped:true,date:last};
+  _gdriveBkRunning=true;
+  try{
+    if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
+    const payload={app:'Edu-Board',version:346,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const jsonStr=JSON.stringify(payload);
+    const j=await postToDrive({
+      secret:GDRIVE_SECRET,
+      action:'dailyBackup',
+      date:todayStr,
+      json:jsonStr
+    });
+    if(!j||!j.ok)throw new Error((j&&j.error)||'Backup failed');
+    try{localStorage.setItem(GDRIVE_BK_KEY,todayStr);}catch(_){}
+    const delMsg=j.deletedOld?(' ('+j.deletedOld+' പഴയ ഫയൽ നീക്കി)'):'';
+    if(force)say('✓ Google Drive ബാക്കപ്പ് സേവ് ചെയ്തു: '+todayStr+delMsg);
+    return j;
+  }catch(e){
+    console.warn('Daily Drive backup failed:',e);
+    if(force)say('Google Drive ബാക്കപ്പ് പരാജയപ്പെട്ടു: '+(e&&e.message?e.message:'പരിശോധിക്കുക'));
+    return {ok:false,error:String(e&&e.message||e)};
+  }finally{
+    _gdriveBkRunning=false;
+  }
+}
+window.runDailyDriveBackup=runDailyDriveBackup;
+if(typeof A==='object'&&A){
+  A.gdrivebk=()=>{if(!canCtl())return;runDailyDriveBackup(true);};
+}
+// Refresh last-backup status line whenever Backup modal opens
+document.addEventListener('click',function(){
+  setTimeout(()=>{
+    const el=document.getElementById('gdriveBkStatus');
+    if(!el)return;
+    let last='';try{last=localStorage.getItem(GDRIVE_BK_KEY)||'';}catch(_){}
+    el.textContent=last
+      ?'Last Drive backup: '+last+' · Auto-keeps last 14 days.'
+      :'Daily auto-backup keeps last 14 days in Google Drive.';
+  },80);
+});
+// Silently run purge + daily Drive backup once per day after Controller logs in / restores session!
+setTimeout(()=>{
+  if(U.user&&U.user.type==='ctl'){
+    const removed=purgeLegacyTestData();
+    if(removed>0){save();try{if(typeof saveToFirestoreNow==='function')saveToFirestoreNow();}catch(_){}render();}
+    runDailyDriveBackup(false);
+  }
+},4500);
+// Also hook login() / session restore so backup triggers whenever Controller logs in cleanly
+const _v346OrigLoad=loadFromFirestore;
+loadFromFirestore=async function(...args){
+  const ok=await _v346OrigLoad.apply(this,args);
+  try{
+    if(ok&&activeRoleDoc&&activeRoleDoc.role==='ctl'){
+      const removed=purgeLegacyTestData();
+      if(removed>0){
+        save();
+        if(typeof saveToFirestoreNow==='function')setTimeout(()=>saveToFirestoreNow(),800);
+      }
+      setTimeout(()=>runDailyDriveBackup(false),4000);
+    }
+  }catch(_){}
+  return ok;
+};
 window.irfCloud={
-  version:345,
+  version:346,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -10546,7 +10680,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v345-splash-script">
+<script id="v346-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
