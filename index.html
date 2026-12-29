@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v343-splash-style">
+<style id="v344-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v343-upload-style">
+<style id="v344-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v343-crop-style">
+<style id="v344-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v343-polish-style">
+<style id="v344-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v343-slots-style">
+<style id="v344-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .dslot{
   border:1px solid #c9daf5;border-radius:13px;padding:10px 12px;background:#f8fbff;
@@ -753,7 +753,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v343-com2-style">
+<style id="v344-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -809,7 +809,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v343-addr-lock-style">
+<style id="v344-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -838,7 +838,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v343-qdet-style">
+<style id="v344-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4788,8 +4788,49 @@ async function paginate(B){try{await document.fonts.ready}catch(_){}const m=docu
 await new Promise(r=>setTimeout(r,60));const hs=[...m.children].map(c=>c.getBoundingClientRect().height);m.remove();
 const pages=[[]];let cur=0;B.forEach((b,i)=>{if(cur+hs[i]>AVAIL&&pages[pages.length-1].length){pages.push([]);cur=0}pages[pages.length-1].push(b);cur+=hs[i]});
 return pages.map((p,i)=>`<div class="pg"><div class="frame"></div><div class="cnt">${p.join('')}</div><div class="pn">${i+1}</div></div>`)}
-async function rasterize(h){const d=document.createElement('div');d.innerHTML=h;const xml=new XMLSerializer().serializeToString(d.firstChild);const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${PW}" height="${PH}"><style>${SHEETCSS}.stu-list table th:last-child,.stu-list table td:last-child{text-align:right}.hfgroup{min-height:76px!important;justify-content:center!important;gap:6px!important}.hfgroup b{font-size:25px!important}.hfgroup span{text-align:left}
-</style><foreignObject x="0" y="0" width="${PW}" height="${PH}">${xml}</foreignObject></svg>`;const img=new Image();await new Promise((ok,no)=>{img.onload=ok;img.onerror=()=>no(new Error('svg'));img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)});const c=document.createElement('canvas');c.width=PW*2;c.height=PH*2;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.92)}
+window.__irfPhotoCache=window.__irfPhotoCache||{};
+function _driveFileId(u){const m=String(u||'').match(/(?:[?&]id=|\/d\/)([A-Za-z0-9_-]{15,})/);return m?m[1]:'';}
+function _blobToDataUrl(b){return new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(String(fr.result||''));fr.onerror=no;fr.readAsDataURL(b);});}
+function _loadImgDataUrl(u){return new Promise((ok,no)=>{const im=new Image();im.crossOrigin='anonymous';const tm=setTimeout(()=>no(new Error('timeout')),6500);im.onload=()=>{clearTimeout(tm);try{const w=im.naturalWidth||im.width,h=im.naturalHeight||im.height;if(!w||!h)return no(new Error('empty'));const sc=Math.min(1,480/Math.max(w,h)),cv=document.createElement('canvas');cv.width=Math.max(1,Math.round(w*sc));cv.height=Math.max(1,Math.round(h*sc));const ctx=cv.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,cv.width,cv.height);ctx.drawImage(im,0,0,cv.width,cv.height);ok(cv.toDataURL('image/jpeg',.92));}catch(e){no(e);}};im.onerror=()=>{clearTimeout(tm);no(new Error('img'));};im.src=u;});}
+async function _imgUrlToDataUrl(src){
+  const u=String(src||'').trim();
+  if(!u||u.startsWith('data:'))return u;
+  if(window.__irfPhotoCache[u])return window.__irfPhotoCache[u];
+  const gid=_driveFileId(u);
+  const cands=[];
+  if(gid)cands.push('https://lh3.googleusercontent.com/d/'+gid+'=w480');
+  cands.push(u);
+  if(gid){cands.push('https://drive.google.com/uc?export=view&id='+gid);cands.push('https://drive.google.com/thumbnail?id='+gid+'&sz=w600');}
+  for(const cu of [...new Set(cands)]){
+    try{
+      const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),6000);
+      const r=await fetch(cu,{mode:'cors',credentials:'omit',signal:ac.signal});
+      clearTimeout(tm);
+      if(r.ok){const bl=await r.blob();if(bl&&bl.size>100&&/^image\//i.test(bl.type)){const du=await _blobToDataUrl(bl);if(du.startsWith('data:image/')){window.__irfPhotoCache[u]=du;return du;}}}
+    }catch(_){}
+    try{
+      const du=await _loadImgDataUrl(cu);
+      if(du&&du.startsWith('data:image/')){window.__irfPhotoCache[u]=du;return du;}
+    }catch(_){}
+  }
+  return '';
+}
+async function _inlineImgsForPdf(root){
+  const imgs=[...root.querySelectorAll('img')];
+  let anyBlocked=false;
+  for(const im of imgs){
+    const s=String(im.getAttribute('src')||'').trim();
+    if(!s||s.startsWith('data:'))continue;
+    if(/^https?:\/\//i.test(s)){
+      const du=await _imgUrlToDataUrl(s);
+      if(du){im.setAttribute('src',du);}
+      else{anyBlocked=true;}
+    }
+  }
+  return anyBlocked;
+}
+async function rasterize(h){const d=document.createElement('div');d.innerHTML=h;const _blocked=await _inlineImgsForPdf(d);if(_blocked)throw new Error('ext-img-blocked');const xml=new XMLSerializer().serializeToString(d.firstChild);const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${PW}" height="${PH}"><style>${SHEETCSS}.stu-list table th:last-child,.stu-list table td:last-child{text-align:right}.hfgroup{min-height:76px!important;justify-content:center!important;gap:6px!important}.hfgroup b{font-size:25px!important}.hfgroup span{text-align:left}
+</style><foreignObject x="0" y="0" width="${PW}" height="${PH}">${xml}</foreignObject></svg>`;const img=new Image();await new Promise((ok,no)=>{img.onload=ok;img.onerror=()=>no(new Error('svg'));img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)});try{if(img.decode)await img.decode()}catch(_){}const c=document.createElement('canvas');c.width=PW*2;c.height=PH*2;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.92)}
 function makePdf(jpgs){const enc=new TextEncoder(),parts=[],offs=[];let len=0;const put=b=>{if(typeof b=='string')b=enc.encode(b);parts.push(b);len+=b.length};const obj=(n,fn)=>{offs[n]=len;put(n+' 0 obj\n');fn();put('\nendobj\n')};
 const N=jpgs.length,W=595.28,H=841.89;put('%PDF-1.4\n');
 obj(1,()=>put('<< /Type /Catalog /Pages 2 0 R >>'));obj(2,()=>put('<< /Type /Pages /Count '+N+' /Kids ['+jpgs.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] >>'));
@@ -5576,7 +5617,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:343,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V343_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:344,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V344_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -7037,7 +7078,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v343-firebase-bridge">
+<script id="v344-firebase-bridge">
 (function(){
 'use strict';
 
@@ -8279,7 +8320,7 @@ window.setPhoto=setPhoto=function(inpEl){
         });
         const j=await resp.json();
         if(!j||!j.ok||!j.url)throw new Error(j&&j.error||'Upload failed');
-        const old=x.photo;x.photo=j.url;
+        const old=x.photo;if(typeof dataUrl==='string'&&dataUrl.startsWith('data:')){window.__irfPhotoCache=window.__irfPhotoCache||{};window.__irfPhotoCache[j.url]=dataUrl;}x.photo=j.url;
         log(x.inst+' ഫോട്ടോ, '+x.id,old?'ഫോട്ടോ':null,old?'മാറ്റി (Drive)':'ചേർത്തു (Drive)');
         save();render();say('ഫോട്ടോ Google Drive-ൽ സേവ് ചെയ്തു.');
       }catch(e){
@@ -8583,6 +8624,7 @@ async function uploadCroppedPhotoForPerson(x,dataUrl){
       data:dataUrl
     });
     if(j&&j.url){
+      window.__irfPhotoCache=window.__irfPhotoCache||{};window.__irfPhotoCache[j.url]=dataUrl;
       x.photo=j.url;
       save();
       render();
@@ -10413,7 +10455,7 @@ window.render=render=function(){
 };
 window._draftCaptureNow=()=>{const k=_activeDraftKey();if(k)_captureFormDraft(k);};
 window.irfCloud={
-  version:343,
+  version:344,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -10424,7 +10466,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v343-splash-script">
+<script id="v344-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
