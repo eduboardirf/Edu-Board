@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v346-splash-style">
+<style id="v347-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v346-upload-style">
+<style id="v347-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v346-crop-style">
+<style id="v347-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v346-polish-style">
+<style id="v347-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v346-slots-style">
+<style id="v347-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .dslot{
   border:1px solid #c9daf5;border-radius:13px;padding:10px 12px;background:#f8fbff;
@@ -753,7 +753,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v346-com2-style">
+<style id="v347-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -809,7 +809,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v346-addr-lock-style">
+<style id="v347-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -838,7 +838,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v346-qdet-style">
+<style id="v347-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4056,12 +4056,28 @@ function personQualLabels(x){
 }
 function hasDocForType(x,label){
   const docs=Array.isArray(x&&x.docs)?x.docs:[];
-  const low=String(label||'').toLowerCase();
-  if(docs.some(d=>{
-    const dt=String((d&&d.type)||'').toLowerCase(),dn=String((d&&d.name)||'').toLowerCase();
-    return dt===low||dn.includes(low);
-  }))return true;
-  return false;
+  if(!docs.length)return false;
+  const low=String(label||'').trim().toLowerCase();
+  if(!low)return false;
+  // Build clean synonym/keyword set so "സനദ്", "സനദ് സർട്ടിഫിക്കറ്റ്", "ബിരുദം", "Degree", etc. ALL match!
+  const alts=[low];
+  if(low.includes('സനദ്'))alts.push('sanad','സനദ്');
+  if(low.includes('ഹിഫ്ള്'))alts.push('hifz','ഹിഫ്ള്');
+  if(low.includes('തഖസ്സുസ്'))alts.push('thq','തഖസ്സുസ്','thakhassus');
+  if(low.includes('ബിരുദാനന്തര')||low==='pg')alts.push('pg','ബിരുദാനന്തര','post graduate');
+  else if(low.includes('ബിരുദം')||low.includes('degree'))alts.push('ബിരുദം','degree','deg');
+  if(low.includes('ബി.എഡ്')||low.includes('എം.എഡ്'))alts.push('b.ed','m.ed','bed','ബി.എഡ്','എം.എഡ്');
+  if(low.includes('നെറ്റ്')||low.includes('സെറ്റ്'))alts.push('net','set','jrf','നെറ്റ്','സെറ്റ്');
+  if(low.includes('ആധാർ'))alts.push('aadhaar','aadhar','ആധാർ');
+  if(low.includes('ബർത്ത്'))alts.push('birth','ബർത്ത്');
+  if(low.includes('മത യോഗ്യത'))alts.push('മത യോഗ്യത','orq','മറ്റ് യോഗ്യത');
+  if(low.includes('ഭൗതിക യോഗ്യത'))alts.push('ഭൗതിക യോഗ്യത','owq','മറ്റ് യോഗ്യത');
+  return docs.some(d=>{
+    if(!d||!d.url)return false;
+    const dt=String(d.type||'').trim().toLowerCase();
+    const dn=String(d.name||'').trim().toLowerCase();
+    return alts.some(a=>dt===a||dt.includes(a)||dn.includes(a));
+  });
 }
 function personIncompleteReasons(x){
   if(!x||x.mg)return [];
@@ -4750,8 +4766,8 @@ const fi=(k,l,x,t='text')=>`<label>${l}<input data-fd="${k}" type="${t}" value="
 const ft=(k,l,x)=>`<label>${l}<textarea data-fd="${k}" rows="3" autocapitalize="characters">${esc(fdv(x,k))}</textarea></label>`;
 const qr=(l,c)=>`<div class="qrow"><b>${l}</b><div class="qin">${c}</div></div>`;
 const qhas=(x,p,ks)=>!!(fdv(x,p+'_on')||ks.some(k=>fdv(x,p+'_'+k)));
-const qtk=(p,l,body,x,ks)=>{const on=qhas(x,p,ks);return `<div class="qrow qtk"><label class="qck"><input type="checkbox" class="qchk" data-fd="${p}_on"${on?' checked':''}> <b>${l}</b></label><div class="qdet qin"${on?'':' hidden'}>${body}<div class="qwarn">സർട്ടിഫിക്കറ്റ്: അപ്ലോഡ് ചെയ്തിട്ടില്ല</div></div></div>`};
-const qMiss=x=>{const o=[];RQ.forEach(([k,l])=>{if(qhas(x,'rq_'+k,['i','y','n']))o.push(k=='orq'&&fdv(x,'rq_orq_n')?fdv(x,'rq_orq_n'):l)});WQ.forEach(([k,l])=>{if(qhas(x,'wq_'+k,['s','u','y']))o.push(k=='owq'&&fdv(x,'wq_owq_s')?fdv(x,'wq_owq_s'):l)});return o};
+const qtk=(p,l,body,x,ks)=>{const on=qhas(x,p,ks);const _noReq=(p==='wq_sslc'||p==='wq_plus2');const _ok=!_noReq&&typeof hasDocForType==='function'&&hasDocForType(x,l);const _msg=_noReq?'':(_ok?'<div style="color:#15803d;font-size:12px;margin-top:4px;font-weight:600">✓ സർട്ടിഫിക്കറ്റ് അപ്‌ലോഡ് ചെയ്തിട്ടുണ്ട്</div>':'<div class="qwarn">സർട്ടിഫിക്കറ്റ്: അപ്ലോഡ് ചെയ്തിട്ടില്ല</div>');return `<div class="qrow qtk"><label class="qck"><input type="checkbox" class="qchk" data-fd="${p}_on"${on?' checked':''}> <b>${l}</b></label><div class="qdet qin"${on?'':' hidden'}>${body}${_msg}</div></div>`};
+const qMiss=x=>{const o=[];RQ.forEach(([k,l])=>{if(!qhas(x,'rq_'+k,['i','y','n']))return;const lbl=(k=='orq'&&fdv(x,'rq_orq_n'))?fdv(x,'rq_orq_n'):l;if(typeof hasDocForType==='function'&&(hasDocForType(x,lbl)||hasDocForType(x,l)||(k==='orq'&&hasDocForType(x,'മത യോഗ്യത (മറ്റുള്ളവ)'))))return;o.push(lbl)});WQ.forEach(([k,l])=>{if(k==='sslc'||k==='plus2')return;if(!qhas(x,'wq_'+k,['s','u','y']))return;const lbl=(k=='owq'&&fdv(x,'wq_owq_s'))?fdv(x,'wq_owq_s'):l;if(typeof hasDocForType==='function'&&(hasDocForType(x,lbl)||hasDocForType(x,l)||(k==='owq'&&hasDocForType(x,'ഭൗതിക യോഗ്യത (മറ്റുള്ളവ)'))))return;o.push(lbl)});return o};
 const qErr=o=>{for(const [k,l] of RQ){if(!o['rq_'+k+'_on'])continue;if(k=='orq'&&!o.rq_orq_n)return 'മറ്റ് മതപര യോഗ്യതയുടെ പേര് ചേർക്കുക.';if(!o['rq_'+k+'_i'])return l+': സ്ഥാപനത്തിൻ്റെ പേര് ചേർക്കുക.';if(!/^\d{4}$/.test(o['rq_'+k+'_y']||''))return l+': പാസ്സായ വർഷം (4 അക്കം) ചേർക്കുക.'}
 for(const [k,l] of WQ){if(!o['wq_'+k+'_on'])continue;if(k=='owq'&&!o.wq_owq_s)return 'മറ്റ് ഭൗതിക യോഗ്യതയുടെ പേര് ചേർക്കുക.';if(!o['wq_'+k+'_u'])return l+': സ്ഥാപനം / യൂണിവേഴ്സിറ്റി / ബോർഡ് ചേർക്കുക.';if(!/^\d{4}$/.test(o['wq_'+k+'_y']||''))return l+': പാസ്സായ വർഷം (4 അക്കം) ചേർക്കുക.'}
 return ''};
@@ -5617,7 +5633,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:346,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V346_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:347,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V347_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -7079,7 +7095,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v346-firebase-bridge">
+<script id="v347-firebase-bridge">
 (function(){
 'use strict';
 
@@ -8370,13 +8386,19 @@ function inferFormTarget(id){
   if(id==='du'||id==='fdu'||id==='mdu'){
     const pid=(U.pe||U.es||U.ef||'');
     const p=pid?person(pid):null;
-    if(p)return {folderPath:personDriveFolder(p),docType:'Document',personName:p.name||p.id};
+    if(p)return {folderPath:personDriveFolder(p),docType:'Document',personName:p.name||p.id,personId:p.id};
   }
   if(id==='pdu'){
+    const pid=(U.pe||U.es||'');
+    const p=pid?person(pid):null;
+    if(p)return {folderPath:personDriveFolder(p),docType:'Document',personName:p.name||p.id,personId:p.id};
     const nm=(V('pn')||'New Student').trim()||'New Student';
     return {folderPath:['Institutions',iFolder,'Student',nm],docType:'Document',personName:nm};
   }
   if(id==='pl'){
+    const pid=(U.pe||U.ef||'');
+    const p=pid?person(pid):null;
+    if(p)return {folderPath:personDriveFolder(p),docType:'Document',personName:p.name||p.id,personId:p.id};
     const nm=(V('pn')||'New Staff').trim()||'New Staff';
     return {folderPath:['Institutions',iFolder,'Staff',nm],docType:'Document',personName:nm};
   }
@@ -8523,6 +8545,7 @@ document.addEventListener('change',async function(ev){
       folderPath:meta.folderPath,
       docType,
       personName:meta.personName,
+      personId:meta.personId||'',
       autoName:meta.autoName||'',
       name:file.name,
       mime:file.type||'application/octet-stream',
@@ -10608,7 +10631,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:346,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:347,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -10669,7 +10692,7 @@ loadFromFirestore=async function(...args){
   return ok;
 };
 window.irfCloud={
-  version:346,
+  version:347,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -10680,7 +10703,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v346-splash-script">
+<script id="v347-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
