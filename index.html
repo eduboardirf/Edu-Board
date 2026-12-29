@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v333-splash-style">
+<style id="v334-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v333-upload-style">
+<style id="v334-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v333-crop-style">
+<style id="v334-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v333-polish-style">
+<style id="v334-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v333-slots-style">
+<style id="v334-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .dslot{
   border:1px solid #c9daf5;border-radius:13px;padding:10px 12px;background:#f8fbff;
@@ -753,7 +753,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v333-com2-style">
+<style id="v334-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -808,6 +808,35 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .com2-save{background:#1553b8;color:#fff}
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
+</style>
+<style id="v334-addr-lock-style">
+.saddr-box{
+  width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
+  padding:10px 12px;background:#f8fbff;margin:4px 0;
+  display:flex;flex-direction:column;gap:8px;
+}
+.saddr-tt{font:700 12.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#1553b8}
+.saddr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.saddr-grid label{
+  display:flex;flex-direction:column;gap:3px;
+  font:600 12px/1.25 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#1e293b;
+}
+.saddr-grid input{
+  width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid #c3d4f0;border-radius:9px;
+  background:#fff;font:500 13px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f172a;
+}
+.saddr-pinst{font-size:11px;font-weight:600;margin-top:2px;min-height:14px}
+/* Dimmed Save / Add button until ALL mandatory items are completed */
+button.v334-locked, #app button.v334-locked, #com2Ov button.v334-locked{
+  opacity:.38 !important;
+  filter:grayscale(.55) !important;
+  cursor:not-allowed !important;
+  box-shadow:none !important;
+  transform:none !important;
+}
+button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
+  transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
+}
 </style>
 </head><body>
 <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAChMSURBVHhe1ZsHVBXZmrbL1Obu2912t1kQFDBra5tza5swguSccxBQkiIgiAQVQRQDIAoqKmYxgjlHDKAiJhQEQXI85/lX1fH23GHmzpp0Z+b/XLXgcGpX7e/dX3z3VhD+B4Vc/aHyd86z5UW+hvIifwd54UpX6fq0yomSYBN5caCm/Mvqkc3H/X8rTffnWtU9MUqseWZ7rzbXvbQhbyUURkJJDHzeDJ9ioTgOSsUrBoqjkL8Ppj7fu6r+tWeOrMAzTV683L35c/9PS821iSsqb8y9WXXPtInXgVQ838zDyzs4eiiB2K0J+IXE4+i/DcsV2zFaFo+hezzmXltx8N2M35rNbNi0lYOpW7l7IY7SJxvgfTCNL91oyLN/Kv/ovK75+/7PSOWVyfuqbuvUkR/Iy1vbSUzYibXXJsYvDaH3FF9aD3RDUHNGUHZEUHJC6L8MQW0ZQj/x724I/RwR+toiqNrRaoATXUYvZ6zWGizco9i2JZYnl6KRvw6iNseGppcmp5u//39NqrLGpDU9MKDmRTTpB3Zh7BqDynR/WmvYISiZIqiY0UbdGuWpXnQc6sx000gMlyfw04TVaGiuxX1tKt0m+dNu6DJ6TvSk54RlKE1ehtJEZ4S+Zgh9TGjRXxzvg5FTFAf2xFGWHQrPLWh8qpXVfD7/Y1J+vH9w0y3NurrnUexITGaiTiiCsjlCNz3aaljw7VBb6eo0xJb2g+wI27KHgXP8MfLaQdCWo6jPW0vb4b4YeG7jx3F+CKpOjNFeg4lXHNoO65hpEkxbdUvFc4bY0KKvMcJPWrTqb8l0/bUk7oin4tFqmh4uQXZ/zvbm8/uHSnXGsHu88uLksVQm6IQhKJsh9NJj1IIVqP/ujqBshNDXhE6DrWk/0BpB2ZS+07xQneGDgUc8wXHp9J+7Fh33bdzNfsTghWEMnh+IxiwfHAK24x4cT2zSQcl6WvU3R+gqPtsbfacwfhxuhdBTV/pulsk6Th6IQ3bfkvqL4/Obz/MfIk1XptWWPY7DxncHrdVtEPoY0HGQJZ0HW2C1PIrRi3z4baEfmhahTNYNYNAsL7zDd5N65DTX797hzOUbnMi8Tu/fg/hNZyPBW05w6PQljp69zN6jZ/GNSObslVskph2jxxgHFtqEE7Z5H/MtQ9m6O53p+itpqWJEp0HmCL106TTEHq/AeD5e9af23Biaz/e/TYrSlAN5pMOtrBSGaQYh9NSjRV9DOg40p626KYKSAb+MsmVVZAIxiYeoq/5I8oGTqM/wZFNiOmZeMYzSCqXnZF86j1pBp9GraDN8JYKKB5p2m3BcnYjKDH/6TPXGKyyZvpPciIzfy/3HOXz88BLX1VvwXpdIt9H2krWJ7/xuqCXt1E0QuuowzTCc2xkbacqaRMmxIZuaz/+/JJ/SVDeSY8nBg/v4YaQbQm892qgaMd8yiFkmq+kzwYkBM5cxZNYyrty4zv7jp3FcuZmA9QnY+8XiEhiP0NUEQc0JQc0dQcMbYeBKhIEBCGr+fDtmNd0mrUJQEbODI4KKFWs2pWCxPIaeIx1wDojHdXU8s00C+XawFTpO61Ge5Mw3aia01zCl51hbhN669J3qzdH9W2m8OIPio4P/e+JCUVq/KF7YkbhnP201bBCU9Ok8WGF+vUZbMW6RJ26Bcdy+e50eY+3p+psd7QdY0GGgJbMtQug/0xdBzQFhgBtdpwQyUieCBU4xWPjF4RS8Fec18Ziv2MgCu3AmGoTSe/oqWg9y49tf3RCULWitZomgZMw36ua0VTPFwCWKior3eARvk2JBvylO+K7bQdv+hghKevwwwomU5HgaLs7i46GBW5rr8x8WHhuze99+2qhZ00bVkD7j7SULEH1xa/Ih4ncfxG/dNtwCNrHAOhShj5Ei8PWxQOhjwyDNAFx817J7xxquHw3kzeUgvmSH0/AmDj7thi8HpZ+1+bEU3VtL9vk1HNsbiu+atUzUXU3bQY4Ifcxp3d8S1anuGLptYLFlCEcyLhCbsA8zjyiGzVmG0E2LDhomtFTWpfMQO1KTt1KXOf2/FhO4NpvTJ1LpONiB1qqiv5ux2CaYSVreOPlHk3XlIttSDjNkljsOvhsZs9gPoZsh3wy0R8sulLRda3h53o/S2yFU5yZR//4sjWXZyKrfQEMZ1L6hofAoNFUhr3lLU/lTGosu0fQuDXl+HOWPw7l4Ihzr5WvpMMiOn0c5oT7Dg/bqppi6ryNu10FOX8jCd208K0K3032UJd8OMkHovoQuI505fWgz5SdH/edAKD824nPu1Xh6T1qO0EePVqpGkr9908+QuKRUzmRm4uQfi/D9Qtqpm9JOXawBDPnDeBWnD6zl842VVD7ZSl3xPWj6AtSBvEZSFpqARp7d2UzSdmeovo4kTTUgq1bc21ROU/kTKEiDV5E8yAxH1z4AoZcxrfqZMUXXjzb9DDFfFkVx8Xt2pB5lpoEvOvbBqE5yQOi2hAGz/HiUEUjBXrWy5vr9m/Jut/LJunvezDRdh9BDi++HmDB6gZfk/z8PN+Hk+Sw27EijjaqBlAUEJRO+HWrH5q1RVD0Kpi4nnobyF5KSyGqQN1Ygb6wCeYNC0cY3vHscxTxzLwRlV/YkLoeKk0C99LW8SRxTCU0iGA3Iat7Dh4OQv45De8NRmuiE8LMeHQdaIPyixSLrEDIuXKL/BCvMl4Xjv24rPw8zRfhlMYts1lGaZcGr5N4nm+v5d6UpcwZh62MReujRtr8+vmFbMHQOxT98B6mHT5J66DAjNd1p3c8EoZcRg/9w427mBsiPoqH4pkIR0awlxSuRy74q3vSRincpHD64il91Img9OpoRi8MQ+nrg4e/Nx0dRUCtaQ90/A0ICgwaaKnLgbSxvboUzQ3+5ZA2dBltKadFzzTbOXcrCyDWM4A07GDrTSVo8obc+kesjqTg1/t/nCm+SlF49Ph3AL2NcaK2ih9B7Kd1HWeG6ahN7049yNjOLcQs9mWnkj/CTPlN1vCh8GAVvdyKr/SiZsLyhXDHxplqF4hTRWLiXk4d80XIKQfg1no7TUjh69Q319TUYeO1C6LGc7pP9iFrvzadH66D2sqS0XI5kPSKYootIoL5PpfrZWgwd/aQF6DDQQnLD+RaB+Kzdwqh57gg/L2Ca7gra9dOn13gXHh1349Uu5ZfN9f0X0pg1G0v31Qi/aKM83gZLzwg6qBvxw1BTHj++wZiFKxB66CL8os/v+l6U50QhL0hTrJI4uYa/XfV6qDzFtVPeLLJYhjAoFGHkVszDbpL36imU3ZKUFOXAmXuoa0YhdFtGjwlubIywoyYnCOqfKayhsfqrNVRIrtT08QQNOSEYO66QQGivYca3g80YPNOV3+Z7Mt98Fa6rNtJnrDVC16XYunlTfW7qv20FrxKU8m4ddOK7YdYIPbUxcQkldmcqnkExjJ7vicZ0Z9r0N5Zq+2GzXSjODkdWsF/yVXmjuOoVyP6qvPwLda/W4+VtjaBkg6Dqg7H/YR7llUDVY0ozjWkoz0cu/qsvlZRsbKxj58GrKE8PQPjekhEzTLh+QA++nPkKgmgJ4lUuxZemwgyqswOYZeCG0MdYEY966LB19yEOn8qgx2/W/DjURArcP4yw4VqqCS939f/7VlCdMRF7VzeELtqM0nTH0TcSLds1eIfGMUPfR6r7v1Gz4PuhljzMDIaCJMWEJJP/uvJiJJfXUftyHdqmpgidzRmrE86t7Ndf3QEe7xxN2cMN0u81n+7y9tQsqotEa1BIdU01q6MPIfS0pKOaMae3z4Pyq38DwldLEOPCu/28u+aP6iQ7WqmK7bM+Ju7rCYvZRY9R5vyu503bfgYIvQyxd3Hgy9+LBTnxvY4/T19Cr7E2CL10+HGYGWMXLWdn6iGu37iEyiQnWvU3RehtRmyMH7xdj6yuWDEZ0ewbKkH21ee/ZBDsr4fwrRm6LltoavoaBIGKolyurBaofLlX+lxf8Ybih9HUlb+RPssk1xHTJBy/cJuWytYojTbgfZbNn3//WxDkYlp9Fc3xFB9aqZrSVt2MX0ZaceHyFRZbB/ONqgGdB4hWYIzSRDuepGvzfFe/E831F/J29a+JXmNKSxVTbL0j6TLCAuGH+Zw4fYq1m5IQui9FUDJjmq4HdblBNJY9kBSWVl9KV6I2n6DqJtWPV9B1lDkq0/ypq68Rp/xnJqgufc15X4E3J7UUY/5GGqo/ImusQS5rBLkiJYbFH0H43oz4CAOoSIK6V9LzkDdK7xaDbmPlK+TP/LFwckf4xYAhc1xZHrqNlEPHpczVrr8hHQeYSK67McSCvL1DaprrLxSmj0FTz5I2/U3Rtg1kxZpYqbCw8FyPuUcErVTFAsSSs4dWwsdUaYLSBMRIL2+gJieBh4es2Rxhh7GdA8JPhqzbniEpIZPVI5M1IpcrVvBO4iIuBwhUZPsgr8lFVvOG2vdpVL85LN0jAiCOARmlZZ/pONiFAVPNCVltyrldltQ+WA1VIhDiq8Uiq5GmgiM8OePJD8Os+EbdQuImNifu48atq1L98k0/A1qpmLDA0I4Pxyf9czfI3tx9V/Z+TZQnKOr9zgMM+XWOK5t27KH/VAc8grfStr8VM/XdaXgRQlNl3tc8XyWlupIr3sQE6tJttANCFzM6DHVHeYo3py7e+xMA0QKklUVOXWUx95Pm8zDuL7w9OoDCS3OofLlJepZcLpPuVQAgjqllrvUGfhnridBDzPnmmFg78PakCbLP4vNlUlCU1X2GF2twWuaK0MsUtSnOGLhESiAMmO5EXOJelMbb03OMNff3z+fJzr7JfwLwZJvS0/2xprRRM5NqaW2bAPpPscfOOwpdx7VSihF9P3mbJ3zc/XX1ReShOjuazYG6CH1saatmyebdGRR/LqGhvor6+mrkkvJ1XwFQAPFXeffyJpnn99EkVnoSNLKv1iLepxgna6yjvq6C2toKrt97xnSDIIROuswzdKXorDmy2iKp2hStQF50gmuH3egwwALhZx1sVkRz6OQpnP03MGKOG23VTPhGw4rUTfo8TeiX+ycAT3do1AX4i2ytseQrYtoYOMMRA6cQUg+mI3TVp9cER95c90VWdlfxQlktsooXPNxnQM/xLrRVNuHq7UdfVRMrObH2r0cmrqqoiJgqRSCkzwoQjt8sxjwqh1rRMKTVFu9XgCYT874IgphVpOcpAqxMVsds01CELqZsDDKjIXerArzGSpqqXlP1YAXTtOwlmk5szSdq+9Ja1YhWKkaKNl7ZAt8V5uQkDWz4E4D8vaMxsnFB6G1I54GmtFMzRnWyIz5hW/hN7AG6GbHE3IWmV+HI6j4pfF+ccl4KMcHGktl7R+7/OhHRNaoVCjTVIWsoR9ZUg6zhi6Sc+Bm5qEw9S1deYqj5WfZniimy4c+KT6wlZI1Vf14SaFIhJDZScl7m5/ONiiVTlzhRcslVEYzF2kDMQm/iCAkUF9NcqhBb9TOh8yAL6eo0yEIK5FrG1uTv/9olPov9yTRv/ySmaTtKZGangeIAM8lcxBpbDH6i+YetdVf072I5+lfzf7QBT3eRpLTh9qMchRlKE/5atTV8kT7L6oqQNZRJ4MnqiyVlj2Rm88MfiUxxvsBwkzTksipoLEFW/1lxvwiEmGabaiXwFABUf+0mGxivt5Ze4x3JPWKBvLbwz79TdIqzqc60HWBN58HiZSk1TeIl8pYtVMwZq2nLi7TJPIzrbic829zFO/fALIbNsqe1qjGdBphIzIuYT9tpmEuoiYOO7PGCstMK/5eaE6i8H46LkwWCmgt5+eIqiiteiay+7KvixcjrS5DVfpD6BFnNW2gsoqaqCA3NUP4yOZppDkcRVFcSu0es9sqQ1RR8vff9V9AK/6m8lgouRTut7bSZrmMceHzABFnNh69xoAFZ2T1eXHCj93h72g+0of0AS9pqmEtUvfh7GzVz1KfZk713Ftlx3UOFp1u6r3+UNh/VybZSsfDdIBPGztLH0UmHX341o8MASzoMsubGyRVQcVMy0abqAgUA99bh4miBoO7Ki1diWhKtQyyKviCreSeVuLLqV8hqC5BV5SGveQPyzzj6xyF00UfTMZE9GY9pO9SbToNsuJf9GJreIat6haw6X3qGrLZQ8RzR9b4WQBIAzlvpPtaJh/sMkdUUSqCL8xKJlZI7K/h1jiOtVK35aYQF1nYGmFlo8+MQY6mS7TnWjpt7FvF4S6/tQs623tvvpCyi1zgb2vQz4duBxiSGTKbp1mSWmujToq8lXX614emFFVCTQ+2nm1S+2iMBUH4nDGcJAHde5OVJAIgTllatvhhZxTOFEpU5yKpeIq96AfJiDF2iEL5bgvXKFLKfv6bTMFdaqRhz8/YNkL1BVv4YWWUussoXyEXwRDDF1RctSoo/jWi7bKf7OBce7DWA+jLqSx9QnB0juUJVdgDTtUXqzooBU015d+p3nuwZjsoYXYla6zLSnsxEbXK2K+0Xcnf2Tb6xezE9RlvTXt2E1v3MWbJkJsFeMxgwWR+hryVdR1ryPNML6vP5kneMwpu+XwFYi4uTJYKGBy/yXopR4euqv1YoUPMW2ZeHCiAqniKrei61xnfu3aW1ihHdxnsy2ShCqt4W2qwDSpFXPkNWno3sy4M/x0gWVP0aef3nP7mBJc7xdB/nxP0UA2iooLowi/wLjiCroy5nDfP07RCULfl+qDm25nOwMJrBd0PMaT/Aih9G2HE2UV8sidOFF0kqu67vXkSP0VYSx/7tIFM6aJgi9LXgu8GmUlX186+W5FzwhIoHlDyKp+CKt6Rc+b0onB3METSWfQWgEho+QeNn5PWfkFUoFGkqvYWs4olkBdR/gKYKRmj60FbdHI2ZHgg/abP3yDmxU5BcRVb+CFnZbZrKbksgUFcAYpCUfVFwiSIATnH0GOfEvRTRBT5S9DCW/Cxfaj7dp+FlJPP0bSUdvh1iKe0ttlSz4S9Dreg4yIrvR9hxJsGAVynqh4QXCcpb7u7VRGmcpRT5xTQo7rp0GmRGBw0zaZIicg9Oe0LVQ95ccOfFgak0lGXz5d4GnOxNEdRdeP5SpMBqpYqspOg1ta+PUfvmCA1FFxUKVTxW+HVdiWQ9fmHb6Dp4IWpTTOg/0Zj3H8RiqFJhPV8eSVdT6W1qC05R+TyVmsJbFJcUfa0HGljiGEuP8c7cSzWSLOPlGVsepU6n8v1lanLCmLLYGkHVks5DrKXgJyr+7RBrOgy0klwgK9mA16mDDwl5ScqhT/bPQH2y2AcY007NCKHnUolO6qBhLIEhpsJzaW5Qf4eip4e5v3s2tcUPpDTo6myB0N+BV/kiAHUYum/iyqXTVF61peyqM1UPA6l/tZ2m4nPIxdjwlRfcuCEEMxs9HFf5Y2m7lOcvRfeQK4Js+QMaCg5Q9SyK0pvLKTpnQnXOdlwDE9h35Lw0folDtJQGH6fb0FD2jNwzy8k+5kpT9RtK7ngzdIY1rdWs+UbNTNpN6jjQkrbqFrQfaEX3sfbc2qfL6xSNRCEvScUt78AURs0yp0UfA5TG22C9YqNEeu45eExqLYUehmyPtoOq05TkpvP26ho+XPOjKW8Lnl7OCKoOlH/5xJakg8wxX0djbgxFF6youBdAbe56Gt5spfHdNupfJ9JUnispEBjow9yF09C3Nmae5hSe5YoANNJQdIaG9ztpeBdPXV4M1U8jKLvtQ/llG65lHmLQLE8a6ivRddtG7wlOvL0SKLXTz07Y8PZmDI3FV3mR5UHXUZa0VDJhsu5K9h49x4lzWQz6w5OWyqZSf/P8yBLepaqtFd7vUdN6d3A0s7VEPl2f0Qs8WLMpmRkGvkzX86HPeDuE7kY4ulhB6W6Knh3mRowKrzJsoPQ0K/x8aDcygPuPn9JrjA03zu+m5roNtXfcaHoWgPxVOPIP25B/Po6s6CDV2cFQcR+rFVsRfpxLa3VrqVrLyc2VCJb6dzuQl2UgK9pN0+soGp+vofa+F18umsLzCBZZBrE6KgH3iAy6j3fny4s9fHqcxMX1fcg+7gqV1zid6kQrFVPaa1gQFb+PGUaBaFquwcJrvaTLGE0HCk5o8iGlr41UDb7ZOwxbG0PpMEJHDUM0TVeyen0SyQdPoGkRhNBNn99mW1D1dDVNNW/JObOKF2dXQFEabkE7cAg5jI1XOAZOYVCUwfMLwTy8nMSjm2m8zTlO4+dzUJ8BZXtoyN+GLDdSOgbzjZpYm9swwyiE8qdx1OVtgpIUaDgJFWcpeHGU+zcOcCNzt3RkpvB2JDnZV1AaZ0VS+kXGGcZS8jyND7cjeXTUmfJPz6FkN0EBdgg9FcWc6bL1bN1zlP3HL6BtF4rwizFLzRwoOjnzn1rivF0an6NWatFCxVQCwD0ghpt3bpB6+ATGruESCdphgAm3jrtAzU3e3k3kSbohpVet2H00iz2Hz9Gy+ywmLnJDfZojrUXmSMlMOvrSYfxGNPSPYh6YwfGMk9S93Yfs+QbIi8XSPYSWfa14dDkRXoTBh0SePz1HcMJ1xtud5bvJMYpjNL3NFYsz0Iyp2p60UVqAkdMa0s4/5VlWME/T5vHgiDO1n5/R+DyYaUtsJAD6T3PDLzKJn0fZMkHbl37TXKQtu6BVdhQcnlD7JwBv9mhcPhs/j++HmtGi51K0bQJZGb6dsZoe/GHox88jxDhgxCp/W/gUz5cPdzkbocGdHaOprchHzz6IIZMt0bULwnVlDAGRO/GP2IVr8C70vZIYY7SNjqNWInSzYNDslWScSIHXm7h4JAoHn0h4G03h4xRsfLYgaKxAGLaWAUsTWeKagEtQMgEb97I2NoXVkYnYLo9ioflK1CaYcethDsV3w8hY3YnnV+Kg+ga3TiyTspdIkvpHJrLnyGlOXcgkODqZDoMsaTfIllOJVnw4+Ou9PwH4kDZ4zetDUxn5h9j366My0Y6pOj6ExSRz/OxFpuv7I/TQp/8kc4pvukPlQyqLn/H2chA1Rbc5df4yacdOExG3B9dVMRi7RqDvFIH5ing8Ig4TnnSRbQcuE514DB37dfw8xBzv1eHUv0mn8l0GdzJ3oTHFheF/eLI6+gDbD15lY+p1vDccw8JnB0vtI9CyDcHEdR1ewXHEJ6eTfuIcL/JyqMzZSVHOCcWW2ocNuHqIFaA5Ql9jpuuvIjrhCGcuXuMP40Cpqx38hzPvzxryIW1Q1J8AiFJ0+DccHQyllriThgFRW/cQsimJWUY+/DZ/GS1VRGbVmOh19lAQS0VVGeev3MAvOBJT17XMM/Zlnok/880DmGuyivFavihN9qDNEA8EZXGr2x6lSctw8IslITUdI+d1xG5L5NXLmyy2CiJyczIRW/YzQWcNLQaKYzykCrPbOHdGL/RlvkUw2rZr0LIKZL6pP9o2Qdh7rWH7noO8/lCKrOIqLy6voMtwM1qqWEgbtbPNw1CZ4sYMo9UMn+uF0MMCO1c3KrM0/yUz/Gbv4FeHY7XoNMiU9mqGdFTXQ3WSLUNmOmLhEcGAGSL3boTSGCM+PYnl/YtzPH76kBcvn/Lw0S0uXr1C2rEMtqccYXPSIbbtSWf/0TOcuXidU5k3iE0+iY5jJJ01dBG6zsHEMYjEvYdJTT9BWEwSSqNNEbrMYeR8H1ZtPMDhczc5f/UORzIy2ZlymJgd+4hLTGP3gWPS7tSDh7fJz88l/3UeOU+uIys5hK2LE0JvC4kCHz7Ph9MXL3H64hUC1ici9DWl/WAHju1y5+ORCW+b6y8UHR4aXHhyNtOlAKJDrzGWLDD3J373AU6cPUcHNX3aqxtLVmDjaAP5q6TmSCxPxU6tobqQ8rIP5L16zvmLV9i0Mw0rr/XSfsK0pcux8Ihk+54jXLx2i+S0E4yd7ciw6daYOAbSY4guXkFbOH/5JkczsvAJ3cZsAx8mLV6Grv0agtYncOTUWZ7lPKa8rJDG2k9QXyKV3MjLoWQHp1LErTxTWqqaMWqhH78bBjF0jicGzmvpNEg8ZGHOpKUr+HLdhpJjw//1A5fvD/zasGWdBa1UDWnTdyn9J9ly/mImPw4wwM57Azr2axX0eB8DkjY7wetQmqryoeGzdNWXi2TpZwVtLe4MU0tddRHXb93Bd+12Bk+34/sBS/lDz4e96RnEJezHdlk4pzMv4RW0ld6jjOk23AA9+2AOHDvDpyJxr0Ds/8VniVcTdWU5Ch6wQQSgQkrFb69703ecKUIfM/pNcUXXKZKkA6dZE53CmMW+dBklHruxZsvmNZRdmNvYXO8/5X3aoN0FpxYyeZE9Qnct1KfaM3GJJ2PmOnPu4iVM3NbRfaQYKA3orGFIVpoLvI6Uyk+xEyx7d417BxZT8+kqTRJJIW6J/60Cldy8ew8DhxBadZvFTN3lBETs5Jve81Abb8r23Ycp//Lx6waIWDI3QFOl1Fo3VOWTd3UFD097IxfJD3FT5NMxKp+sYuoiK4kJFnrpM3K+N+u27Ef4YTEBUUn0GOeC0MuEsdqrKbvnR/GJsfua6/3PpDB9RGNKjJ0UB4Sei/h1jjOTtLzYtf8I9r7RTFzsRp+xIg1mwC/DDLl+xBXebqCxQixlm3hyxpebu2bz4rw75a+PUvryKLXFN6WG5a/Epnjf85e5/KHrRUclTXampINcwTKJNDcNpcjriyh+tovqT3fJy/Ig+4QjmdsmU1Gcq4j4n45Qm7OaRYaiy5rRcYAFuk7hOK2KJyg6hcS0DOZbhdJpgCWt+tuRkhxL1aUFsub6/gspODBoU/mZWZjaOiN0W0xr5SWoTLRl175DfD9Qj6T9x7D2Wsf34lGU3kZ0GWLImX0e8CaMxs83JWrq4TF3bidM5O6uyXx4lMyDtAW8uxlO4YP1ij3AJpHUEHeTKqn6InaBonXU0FjxkrK8dF5lLeflBS+enLAn/0oIF2PUuLxjJh+fZylc4lMKX54EoaknLoRI51ugNs2N4+eySD54kjUbkxi9yI+/DFeU8TpOG5A99ab42MhtzfX9V6Vgr9rHRwdNpQ5R6LWYn4YZ0WWwIVt3peEWEMvv+v4ERO6grao+Qk9D2vUzYFOkC/LnK6WVKX5+jLsHLHiQbseTY5ZcjhtN/tUIsg/pkL1vHqU5yRK9/fjpE/akn6e88jOy2vfknrTibtJUXmb6k51uxv3UeTw6Ys/tAzY8y4qi/vMtKN1KztVAqTQXlRfzfbsBltKW3gLLtVLTsynhIH2nuCP0NKLPVF+eXo6hMnN6SXM9/64U7NVYUH54KPu2uNJRXZ8WvRehNtmaoKjtCG2n4x++nU0J+9A0X8mA6SKbbIzQXQ8dM2vyLi+H0gRpX7/i4x2yT3mTmxnGvX06ZEaP4M6eJTw/bk592RPmWkUi/KDDmawrVDxP5GGqJjcS53M5ZjiPTy4n53wA+bd3Qf1HqL0AH9aTEL+cn4YZI/Q0kZooa59YKde3Fo/U/qyLre9mzL2ipVTYWs2OlD0J8EiXwvTBes31/DfldaJSTN2ZiYSG+CL01qadqjZC9wX8OtuJzMtXGP6HKxrTXaR833eiSDaIuzF6dB1hTHiYK58fB0J5Msie0PDlMa9vxlOQfYSCu/HUljyioa5QMtXJi7zIfnIPWX0Jn56k8u5BKvl391KUc1SxEVp9Bgo3ceNMAJqGDgg9DKS+oMcYO1ooG+EcsI3YpCO0VDFGZYoLLVSMaakqUvom+IXtgLxlFJ8cldhcv3+XvE7sea38jCZu3gEIPRbTpq8WYxa4MdvIF+E7TSYs8ebYmbP8oedNz9GW9JsqTsBU4g/6TTQlNMSFnKuiW2yDxtNQfwPqnkLNC+Q1r6Rjcp/FDo4iZNV5UPsKym/Bl5NQvJ3K3GDOHfZF39pJQdT8pE87DTO6DLNggdVa6fyx8NNiYhKPSvzFdIMAhTX2MMTcazPy3AC+nB37oLle/yEp2N3rZel5Pew9giQQWitr0VJJm7Z9tdm1/zCWnlHSNnpsYhr2vpukXkI6qdHdAOEnPb4bZMg8PUuio1y4keFP4YMg6l5FIH8bCQUboDAa3qyjKS+UqqeBvL7mQ8Z+T/wC3PhtrnhM3hDhZwPpGP7IBb6MXujNJB1/ieU5nHGW/cfOMUFrBabuUbToayJZiJ5LLLU566m5OOVDc33+w/I0Xqnfh1SlwtJMI9x8QhF6adFWRYvvBhqgZb2abqMsMXYL4/SF88wSG45eeihPdGT1hmRpsq1EcxQV+EWP1qoG9B5tzJSFFuiaWWHtaI29sy1WDjYsNbdjwnwruv9mJh3ElsZ0NaC1qgnjlvgw3yIUHccI7j3KZvOudIbPWcZimxCsVmziN/Hc0i9LpaBn5rGZqmcbqbv2R+nDLSrDm+vzn5JnW5QHFe5T/VBzWZ+wiAgp6rfovRChx0LUpzowZKYzKQePSi4hmqSR2wYOnjjL6EXeUlDyDdtOr7GO/GWoJd8PF9laUUljhZLdxXRqLlHjom9/P8wGtenujNBcgaHren43WIXJsg3S4WnxfPA0/QDi9xyRtuylI7LKYibSk3avvEO20/RqPXXXZn5+HKc8qrke/yW5F6esWrhP5ans6gIO7Imh32SxTphPW9WltO67lJkGfvQeY0Wrnlok7D0iZQpBWZctyemYL4uQqjLXgDhM3SMYs9CTgTPcsPSKRs8pjO8Gm7PUIYJ+UxzxC9/GrrRjjJ7vRfyeoyxfu1Nip3qMtiU28RATtZZLAbDraAfp9KrQXYefR7mQsCsFCkKovjr9za2N3Yc1n/9/m7xL7n2aK1N5eiECPbsQWvTWolWfRbRUWkLbfrr8NNyEyC3J6DqGMlJzGUn7jjJm/jIS9h4idFOytKIDf3ckcksqNt4x9BptzQ9DzTh2+ixLRa7gV0t2ph5F+H4+obEpmC1bz5bkw9j5RDPXNEjat+gywkaKNaK/zzQM4cHVFPjgQemZcVeaz/cfIvmJvdaWHx1A7d1lJCVsZchMF8kaWistopOaDq37ajFkhhNj57sSFpNAyMYdTFzkSWzCfuaarJROoIlF1VKxueqyiH6TbYlNSpOqTDHQimCIQBi5hOOyKpZvNQwZpekhnQ1u0VeMDTr0Hu/Opi2JyN9vg1wT3h36Nab5PP+hcnPttzPfJPZ4xuWZvLseTmhENOpTxEPK8xF6zKeV0mLaqmrTSV2Xn4cZIXSdzxQtT7yCY1EeZ8HIuW6sj09mms5y5pr4MXKOI4GR8dJ3OnaBqE6yp5O6AX8ZbELb/mIWWILQTZuuvznitTqWd4+SoXQVX6788fruZuXFzef3PyYPozqveZ3Yp5prS8i/vI5NMdFM1vKiXT/xNOk8hJ4LpawhEiEiKOLVvp8YN7T4cYgBPww24LuB+nRW15H6DhEwodcSvlHVoUUfbYRfFkqn1QfP9CRwXSz593dAaQDVt+c1vjk0dEPz+fyvyaOodttexnetk2XN4MvN5WQcCMdrVRDjFjjz/WCRThNXcCFC94UIvRbRqs9iWvZeTMs+S2jRa5HUeUrfdRV/LpZK8CEzHLBZFkh62iaqX0XDZw9qbs+WFRwbmtr8/f9n5GG4sO7JhnbvCvcoUZs5mw9ZNlxJ9yAx3hvfVZ7oWzoyfYniGOygqSYMnGrK8JnmTF5giba5Ex4+Xmzd7MeV4wGU3POGPCt4MpcvmaMKCw6p/ff+Z6h/tNwIEnbfCGn95tHGHyncp075qUmUntPk04WlFJzT4/0FUz5csqTwkjmlVwwpv7iE2qyZ1Jwdzfs0dZ4n9SzI3fnz3ubP/f9Wjnu1ST3k/ePbw8s7l5zwaVdy2q9dyemVHUpO+nUoOeLTueSQd5f3R7y/PdZ83D9S/h+KX/AhV3M5/wAAAABJRU5ErkJggg==">
@@ -3565,7 +3594,7 @@ body:not(.lgn-bg) #app[data-stk] .attw > .aseg.tabseg {
 </style>
 
 <header><div class="w"><div class="ht"><h1>ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്</h1><div id="whoami"></div></div><div class="row" style="gap:6px;align-items:center;flex:none"><span id="fbPill" class="cloud-pill" hidden><i></i><span>Cloud</span></span><div id="who" class="row"></div></div></div></header>
-<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 333 -->
+<!-- IRFANIYA EDUCATIONAL BOARD APP · VERSION 334 -->
 <main class="w" id="app"></main>
 <div id="msg" role="status" hidden></div><input id="backupFile" type="file" accept="application/json,.json" hidden>
 <script>
@@ -4491,6 +4520,21 @@ function docTypesFor(id){
   if(id==='fdu'||id==='pl')return STF_DOC_TYPES;
   return GEN_DOC_TYPES;
 }
+function structAddrBox(hidId,title){
+  const p=esc(hidId);
+  return `<div class="saddr-box" data-saddr="${p}">`
+    +`<div class="saddr-tt">${esc(title||'സ്ഥിരം മേൽവിലാസം')} *</div>`
+    +`<input type="hidden" id="${p}" value="">`
+    +`<div class="saddr-grid">`
+      +`<label>വീട്ടുപേര് *<input type="text" id="${p}_house" data-sasync="${p}"></label>`
+      +`<label>സ്ഥലം *<input type="text" id="${p}_place" data-sasync="${p}"></label>`
+      +`<label>പിൻകോഡ് (6 അക്കം) *<input type="tel" id="${p}_pin" maxlength="6" inputmode="numeric" data-sapin="${p}" data-sasync="${p}"><span id="${p}_pinst" class="saddr-pinst"></span></label>`
+      +`<label>പോസ്റ്റ് ഓഫീസ് *<input type="text" id="${p}_post" data-sasync="${p}"></label>`
+      +`<label>ജില്ല *<input type="text" id="${p}_dist" data-sasync="${p}"></label>`
+      +`<label>സംസ്ഥാനം *<input type="text" id="${p}_state" data-sasync="${p}"></label>`
+    +`</div></div>`;
+}
+window.structAddrBox=structAddrBox;
 function docUploadBox(id,label,val){
   const v=String(val||'');
   const isCirc=(id==='cu');
@@ -4842,7 +4886,7 @@ const staffEditBase=(f,own,h)=>`<div class="form">${inp('fn','പേര്',f.na
 const acctCard=(id,title,o)=>{const c=cred(id)||{},isP=!stu(id)&&!sf(id);const st=D.blocked[id]?'<span class="bad">തടഞ്ഞു</span>':'അനുവദിച്ചു';let r='';if(sf(id))r=row('ലോഗിൻ','ID + ജനനത്തീയതി')+row('ലോഗിൻ ID',esc(id));else if(isP){r=row(id=='ctl'||D.ctls.some(q=>q.id==id)?'ലോഗിൻ ID':'ഇമെയിൽ (യൂസർ നെയിം)',esc(c.user||id));if(c.main)r+=row('പാസ്‌വേഡ്','ആദ്യ പാസ്‌വേഡ് (1234)');else r+=row('പാസ്‌വേഡ്',D.pins[id]==null?'ഇതുവരെ മാറ്റിയിട്ടില്ല (ആദ്യ പാസ്‌വേഡ് = ഫോൺ നമ്പർ)':'ഉപയോക്താവ് സ്വയം സെറ്റ് ചെയ്തു')}else r=row('ലോഗിൻ ID',esc(id));if(o.block)r+=row('അവസ്ഥ',st);return card(title,`<dl>${r}</dl>`+(o.reset&&c&&!c.main?`<div>${btn('pwreset','Reset Password',id,'g')}</div>`:'')+(o.block?`<div>${btn('block',D.blocked[id]?'Allow':'Block',id,'g')}</div>`:'')+(stu(id)?'<div class="mut">വിദ്യാർത്ഥി ലോഗിൻ: ID + ജനനത്തീയതി.</div>':''))};
 const acctBlock=x=>!canCtl()?'':acctCard(x.id,'അക്കൗണ്ട്',{block:x.role!='office'});
 const addBar=(i,k)=>!canCtl()?'':U.pa==k?addCard(k,i,true):card(`<span class="hd"><span>${esc(iname(i))}: ${k=='s'?'വിദ്യാർത്ഥികൾ':'സ്റ്റാഫ്'}</span><button class="sm" data-a="padd" data-x="${k}">+ Add</button></span>`,'<div class="mut">പുതിയ '+(k=='s'?'അഡ്മിഷൻ':'നിയമനം')+' ചേർക്കാൻ + Add അമർത്തുക.</div>');
-const addCard=(kind,i,cx)=>{const isS=kind=='s',cl=D.inst.find(x=>x.id==i).cls,mo=muh(i).map(x=>[x.id,x.name]);return card(isS?'പുതിയ അഡ്മിഷൻ':'പുതിയ നിയമനം',`<div class="row"><div class="pphoto-box"><div class="pphoto-prev" id="pphoto_prev"><span>ഫോട്ടോ</span></div><div class="pphoto-meta"><b>പാസ്‌പോർട്ട് സൈസ് ഫോട്ടോ <span style="color:#b91c1c">*</span></b><input type="hidden" id="pphoto" value=""><input type="file" id="pphoto_file" accept="image/*" hidden><div class="pphoto-btns"><label for="pphoto_file" class="pphoto-pick">ഫോട്ടോ അപ്‌ലോഡ്</label><button type="button" class="pphoto-clr" id="pphoto_clr" hidden>നീക്കം</button></div><small style="color:#64748b;font-size:11px">ഗ്രിഡ് ലൈനിൽ മുഖം കൃത്യമാക്കി OK കൊടുക്കുക</small></div></div>${inp('pn','പേര്')}${isS?sel('ps','വിഭാഗം',STREAMS)+`<div data-for="shariat" hidden>${sel('pc','ക്ലാസ് (അഡ്മിഷൻ നൽകുന്ന ക്ലാസ്)',cl.map(z=>[z,z]))}${hasDiv(i)?sel('pdv','ഡിവിഷൻ (ക്ലാസ് തിരിച്ചിട്ടുണ്ടെങ്കിൽ മാത്രം)',[['A','A'],['B','B']]):''}</div><div data-for="hifz">${sel('pt','അധ്യാപകൻ (മുഹഫിള്)',mo)}</div><div class="pair" data-for="hifz"><span>മുമ്പ് ഹിഫ്ളായത്</span><div>${inp('pj','ജുസ്അ്','0','number','n')}${inp('pjp','പേജ്','0','number','n')}</div></div>`+inp('pd','അഡ്മിഷൻ തീയതി',isoToday(),'date')+inp('pdob','ജനനത്തീയതി','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')+inp('padm','സ്ഥാപനത്തിലെ അഡ്മിഷൻ നമ്പർ')+inp('pl2','സ്ഥലം')+inp('pf','പിതാവ്')+inp('pm','മാതാവ്')+inp('pp','രക്ഷിതാവ്')+inp('ph','ഫോൺ','','tel')+inp('pa','മേൽവിലാസം')+`<div id="v331_stu_slots" class="dslots-wrap"></div>`:sel('pr','തസ്തിക',kindsFor(i))+sel('ptime','ജോലി സമയം (മുദരിസ് / ടീച്ചർ)',[['full','Full Time'],['part','Part Time']])+inp('pdob','ജനനത്തീയതി (ലോഗിൻ പാസ്‌വേഡ്) *','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')+inp('ph','ഫോൺ','','tel')+inp('pa','വിലാസം')+inp('pq','യോഗ്യത')+inp('psd','ചേർന്ന തീയതി',isoToday(),'date')+`<div id="v331_stf_slots" class="dslots-wrap"></div>`}${btn('add','Add',kind)}${cx?btn('pacancel','Cancel','','g'):''}</div>`)};
+const addCard=(kind,i,cx)=>{const isS=kind=='s',cl=D.inst.find(x=>x.id==i).cls,mo=muh(i).map(x=>[x.id,x.name]);return card(isS?'പുതിയ അഡ്മിഷൻ':'പുതിയ നിയമനം',`<div class="row"><div class="pphoto-box"><div class="pphoto-prev" id="pphoto_prev"><span>ഫോട്ടോ</span></div><div class="pphoto-meta"><b>പാസ്‌പോർട്ട് സൈസ് ഫോട്ടോ <span style="color:#b91c1c">*</span></b><input type="hidden" id="pphoto" value=""><input type="file" id="pphoto_file" accept="image/*" hidden><div class="pphoto-btns"><label for="pphoto_file" class="pphoto-pick">ഫോട്ടോ അപ്‌ലോഡ്</label><button type="button" class="pphoto-clr" id="pphoto_clr" hidden>നീക്കം</button></div><small style="color:#64748b;font-size:11px">ഗ്രിഡ് ലൈനിൽ മുഖം കൃത്യമാക്കി OK കൊടുക്കുക</small></div></div>${inp('pn','പേര്')}${isS?sel('ps','വിഭാഗം',STREAMS)+`<div data-for="shariat" hidden>${sel('pc','ക്ലാസ് (അഡ്മിഷൻ നൽകുന്ന ക്ലാസ്)',cl.map(z=>[z,z]))}${hasDiv(i)?sel('pdv','ഡിവിഷൻ (ക്ലാസ് തിരിച്ചിട്ടുണ്ടെങ്കിൽ മാത്രം)',[['A','A'],['B','B']]):''}</div><div data-for="hifz">${sel('pt','അധ്യാപകൻ (മുഹഫിള്)',mo)}</div><div class="pair" data-for="hifz"><span>മുമ്പ് ഹിഫ്ളായത്</span><div>${inp('pj','ജുസ്അ്','0','number','n')}${inp('pjp','പേജ്','0','number','n')}</div></div>`+inp('pd','അഡ്മിഷൻ തീയതി',isoToday(),'date')+inp('pdob','ജനനത്തീയതി','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')+inp('padm','സ്ഥാപനത്തിലെ അഡ്മിഷൻ നമ്പർ')+inp('pl2','സ്ഥലം')+inp('pf','പിതാവ്')+inp('pm','മാതാവ്')+inp('pp','രക്ഷിതാവ്')+inp('ph','ഫോൺ','','tel')+structAddrBox('pa','മേൽവിലാസം')+`<div id="v331_stu_slots" class="dslots-wrap"></div>`:sel('pr','തസ്തിക',kindsFor(i))+sel('ptime','ജോലി സമയം (മുദരിസ് / ടീച്ചർ)',[['full','Full Time'],['part','Part Time']])+inp('pdob','ജനനത്തീയതി (ലോഗിൻ പാസ്‌വേഡ്) *','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')+inp('ph','ഫോൺ','','tel')+structAddrBox('pa','സ്ഥിരം മേൽവിലാസം')+inp('pq','യോഗ്യത')+inp('psd','ചേർന്ന തീയതി',isoToday(),'date')+`<div id="v331_stf_slots" class="dslots-wrap"></div>`}${btn('add','Add',kind)}${cx?btn('pacancel','Cancel','','g'):''}</div>`)};
 const moveErr=(p,k,tc,to)=>{if(tc){if(!to||to==p.inst)return 'മാറുന്ന സ്ഥാപനം തിരഞ്ഞെടുക്കുക.';const z=D.inst.find(x=>x.id==to);if(!z)return 'സ്ഥാപനം കണ്ടെത്തിയില്ല.';if(k=='s'&&!isH(p)&&!z.cls.includes(p.cls)&&!(pubOf(p)&&yearPass(p)&&z.cls.includes(p.cls+1)))return 'ആ സ്ഥാപനത്തിൽ ഈ കുട്ടിക്കുള്ള ക്ലാസ് ഇല്ല.';
 if(k!='s'&&p.kind=='head'&&hasHead(to,p.id))return 'ആ സ്ഥാപനത്തിൽ ഇപ്പോൾ ഒരു സദർ മുദരിസ് ഉണ്ട്. ഒരാൾ മാത്രമേ പാടുള്ളൂ.'}return ''};
 function moveP(p,k,tc,r,to,st){const e=moveErr(p,k,tc,to);if(e)return e;const i=p.inst,a=tc?'ടിസി':(STL[st]||'Dismissed');D.moves.unshift({d:today(),n:p.name,k:k=='s'?'വിദ്യാർത്ഥി':'സ്റ്റാഫ്',a,i:iname(i)+(tc?' → '+iname(to):''),r});log(i+' '+a+', '+p.name,iname(i),tc?iname(to):a);if(k!='s'){if(!p.prev)p.prev=[];if(tc){p.prev.push({inst:i,from:p.jin||p.joined,to:isoToday()});p.jin=isoToday();p.out=null}else p.out=isoToday()}if(tc){p.inst=to;p.status='active'}else p.status=st||'dismissed';if(k=='s'){if(tc&&isH(p))p.teacher=''}else{D.students.forEach(z=>{if(z.teacher==p.id)z.teacher=''});Object.keys(D.ct).forEach(z=>{if(D.ct[z]==p.id)delete D.ct[z]});Object.keys(D.assign).forEach(z=>{if(D.assign[z]==p.id)delete D.assign[z]})}return ''}
@@ -4990,7 +5034,7 @@ if(U[sk+'s']=='t'){if(!D.inst.some(z=>z.id==U[sk+'i']))U[sk+'i']=D.inst[0]?.id;h
 h+=pick(sk+'p','വ്യക്തി (കൃത്യമായി തിരഞ്ഞെടുക്കുക)',[['','— തിരഞ്ഞെടുക്കുക —'],...l]);const q=pplSrc(U[sk+'s'],U[sk+'i'],U[sk+'p']);
 if(!q)return h+'<div class="mut">വ്യക്തിയെ തിരഞ്ഞെടുത്താൽ ബാക്കി വിവരങ്ങൾ വരും.</div>';
 h+=`<div class="note"><b>${esc(q.name)}</b>${q.dob?'<br>ജനനത്തീയതി: '+esc(dmy(q.dob)):''}${q.phone||q.mobile?'<br>ഫോൺ: '+esc(q.phone||q.mobile):''}${q.addr?'<br>'+esc(q.addr):''}<br>ഈ വിവരങ്ങൾ അതേപടി എടുക്കും.</div>`+inp(k+'e','ഇമെയിൽ ID (ലോഗിൻ ID)',q.email||'','email')+inp(mid,'മൊബൈൽ നമ്പർ (ആദ്യ പാസ്‌വേഡ്)',q.mobile||q.phone||'','tel');return `<div class="form">${h}${btn(act,'+ Add')}</div>`}
-return `<div class="form">${h}${inp(k+'n','പേര്')}${inp(k+'e','ഇമെയിൽ ID (ലോഗിൻ ID)','','email')}${inp(mid,'മൊബൈൽ നമ്പർ (ആദ്യ പാസ്‌വേഡ്)','','tel')}${inp(k+'_dob','ജനനത്തീയതി','','date')}${inp(k+'_ad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')}${inp(k+'_a','വിലാസം')}${inp(k+'_j','ചേർന്ന തീയതി',isoToday(),'date')}${docUploadBox(k+'_u','രേഖകളും സർട്ടിഫിക്കറ്റുകളും അപ്‌ലോഡ്','')}${btn(act,'+ Add')}</div>`};
+return `<div class="form">${h}${inp(k+'n','പേര്')}${inp(k+'e','ഇമെയിൽ ID (ലോഗിൻ ID)','','email')}${inp(mid,'മൊബൈൽ നമ്പർ (ആദ്യ പാസ്‌വേഡ്)','','tel')}${inp(k+'_dob','ജനനത്തീയതി','','date')}${inp(k+'_ad','ആധാർ നമ്പർ (12 അക്കം, നിർബന്ധം)','','tel')}${structAddrBox(k+'_a','സ്ഥിരം മേൽവിലാസം')}${inp(k+'_j','ചേർന്ന തീയതി',isoToday(),'date')}${docUploadBox(k+'_u','രേഖകളും സർട്ടിഫിക്കറ്റുകളും അപ്‌ലോഡ്','')}${btn(act,'+ Add')}</div>`};
 function pplRead(k,mid,ask){const sk='pp_'+k+'_';const yes=ask&&U[sk+'x']=='y';let o;const e=V(k+'e').trim().toLowerCase(),m=V(mid).trim();
 if(yes){const q=pplSrc(U[sk+'s'],U[sk+'i'],U[sk+'p']);if(!q)return{err:'വ്യക്തിയെ തിരഞ്ഞെടുക്കുക.'};o={name:q.name,dob:q.dob||'',addr:q.addr||'',joined:q.joined||'',docUrl:q.docUrl||'',fd:{aadhaar:aadOf(q)||''},link:{t:U[sk+'s'],id:q.id,inst:U[sk+'s']=='t'?q.inst:''}};o.skip=q.id}
 else{const n=V(k+'n').trim();if(!n)return{err:'പേര് ചേർക്കുക.'};const dob=V(k+'_dob'),ad=V(k+'_ad').replace(/\s/g,''),u=V(k+'_u');if(!dob)return{err:'ജനനത്തീയതി ചേർക്കുക.'};let er=aadAdd('t',ad)||aadAdd('s',ad);if(!er&&[...D.mufs,...D.ctls,...D.board].some(z=>aadOf(z)==ad))er='ഈ ആധാർ നമ്പർ ഇതിനകം രജിസ്റ്റർ ചെയ്തിട്ടുണ്ട്.';if(er)return{err:er};o={name:n,dob,addr:V(k+'_a'),joined:V(k+'_j')||isoToday(),docUrl:u,fd:{aadhaar:ad}}}
@@ -5422,7 +5466,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:333,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V333_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:334,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V334_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -6883,7 +6927,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v333-firebase-bridge">
+<script id="v334-firebase-bridge">
 (function(){
 'use strict';
 
@@ -9177,7 +9221,7 @@ function openComForm2Modal(roleKey){
     };
     box.innerHTML=mk('ആധാർ',aadFiles,'aad',true,hasExistingAad)+mk('ബർത്ത് സർട്ടിഫിക്കറ്റ്',bcFiles,'bc',false,hasDocForType(cur,'ബർത്ത് സർട്ടിഫിക്കറ്റ്'));
   };
-  drawDocs();
+  drawDocs();setTimeout(updateSaveBtnStates,30);
 
   document.getElementById('c2_phfile').onchange=function(){
     const f=this.files&&this.files[0];this.value='';if(!f)return;
@@ -9198,12 +9242,12 @@ function openComForm2Modal(roleKey){
       if(/^image\//.test(f.type||'')){
         openDocCropper(f,url=>{
           arr.push({dataUrl:url,name:f.name.replace(/\.[^.]+$/,'')+'.jpg',mime:'image/jpeg',size:fmtSize(Math.round(url.length*3/4)),isImg:true,label:key==='aad'?'ആധാർ':'ബർത്ത് സർട്ടിഫിക്കറ്റ്'});
-          drawDocs();step(i+1);
+          drawDocs();setTimeout(updateSaveBtnStates,30);step(i+1);
         });
       }else{
         readAsDataUrl(f).then(url=>{
           arr.push({dataUrl:url,name:f.name,mime:f.type||'application/octet-stream',size:fmtSize(f.size),isImg:false,label:key==='aad'?'ആധാർ':'ബർത്ത് സർട്ടിഫിക്കറ്റ്'});
-          drawDocs();step(i+1);
+          drawDocs();setTimeout(updateSaveBtnStates,30);step(i+1);
         });
       }
     };
@@ -9379,6 +9423,163 @@ document.addEventListener('input',function(ev){
     }
   }
 });
+// ===== STRUCTURED ADDRESS SYNC + PIN AUTO-FILL + LIVE SAVE-BUTTON UNLOCK =====
+function _syncStructAddr(prefix){
+  const g=s=>((document.getElementById(prefix+'_'+s)||{}).value||'').trim();
+  const h=g('house'),pl=g('place'),po=g('post'),pi=g('pin'),di=g('dist'),st=g('state');
+  const hid=document.getElementById(prefix);
+  if(hid){
+    const parts=[h,pl,po?(po+' PO'):'',di,st,pi?('PIN '+pi):''].filter(Boolean);
+    hid.value=parts.join(', ');
+  }
+  const pl2=document.getElementById('pl2');
+  if(prefix==='pa'&&pl2&&pl)pl2.value=pl;
+}
+function _readStructAddr(prefix){
+  const g=s=>((document.getElementById(prefix+'_'+s)||{}).value||'').trim();
+  return {
+    pa_house:g('house'),
+    pa_place:g('place'),
+    pa_pin:g('pin').replace(/\D/g,''),
+    pa_post:g('post'),
+    pa_dist:g('dist'),
+    pa_state:g('state')
+  };
+}
+function _structAddrComplete(prefix){
+  if(!document.getElementById(prefix+'_house'))return true;
+  const a=_readStructAddr(prefix);
+  return !!(a.pa_house&&a.pa_place&&a.pa_pin.length===6&&a.pa_post&&a.pa_dist&&a.pa_state);
+}
+
+let _saPinTimer=0;
+document.addEventListener('input',function(ev){
+  const el=ev.target;if(!el)return;
+  if(el.matches&&el.matches('[data-sasync]')){
+    _syncStructAddr(el.getAttribute('data-sasync'));
+  }
+  if(el.matches&&el.matches('[data-sapin]')){
+    const prefix=el.getAttribute('data-sapin');
+    const clean=String(el.value||'').replace(/\D/g,'').slice(0,6);
+    if(el.value!==clean)el.value=clean;
+    const stEl=document.getElementById(prefix+'_pinst');
+    if(clean.length<6){
+      if(stEl){stEl.style.color='#b91c1c';stEl.textContent=clean.length?clean.length+' / 6 അക്കം':'6 അക്കം നിർബന്ധം';}
+      updateSaveBtnStates();return;
+    }
+    if(stEl){stEl.style.color='#15803d';stEl.textContent='6 / 6 ✓';}
+    clearTimeout(_saPinTimer);
+    _saPinTimer=setTimeout(async()=>{
+      await lookupGenericPin(
+        clean,
+        document.getElementById(prefix+'_post'),
+        document.getElementById(prefix+'_dist'),
+        document.getElementById(prefix+'_state'),
+        stEl
+      );
+      _syncStructAddr(prefix);
+      updateSaveBtnStates();
+    },220);
+  }
+  updateSaveBtnStates();
+});
+document.addEventListener('change',()=>setTimeout(updateSaveBtnStates,30));
+document.addEventListener('click',()=>setTimeout(updateSaveBtnStates,60));
+
+function _setLocked(btn,locked,hint){
+  if(!btn)return;
+  btn.disabled=!!locked;
+  btn.classList.toggle('v334-locked',!!locked);
+  if(locked&&hint)btn.title=hint;
+  else if(!locked)btn.removeAttribute('title');
+}
+
+function updateSaveBtnStates(){
+  const gv=id=>((document.getElementById(id)||{}).value||'').trim();
+
+  // 1. Add / Edit Institution Save button
+  const iBtn=document.querySelector('button[data-a="iadd"],button[data-a="isave"]');
+  if(iBtn){
+    const isAdd=iBtn.getAttribute('data-a')==='iadd';
+    const o=readInst();
+    const fieldsOk=!checkInstMandatory(Object.assign({},o))
+      &&mailOk(String(o.email||'').trim())
+      &&phOk(o.phone)
+      &&/^[A-Za-z0-9_-]+$/.test(String(o.reg||'').trim())
+      &&o.types.length>0
+      &&(!o.types.includes('shariat')||o.cls.length>0);
+    const comOk=!isAdd||['pres','sec','tres'].every(k=>_v332ComPending[k]&&_v332ComPending[k].complete);
+    _setLocked(iBtn,!(fieldsOk&&comOk),'എല്ലാ നിർബന്ധിത വിവരങ്ങളും മൂന്ന് ഭാരവാഹികളുടെ ഫോം 2-ഉം പൂരിപ്പിക്കുക.');
+  }
+
+  // 2. Committee Form 2 Modal Save button
+  const c2Btn=document.getElementById('c2Save');
+  if(c2Btn){
+    const phImg=document.querySelector('#c2_phprev img');
+    const ad=gv('c2_aad').replace(/\D/g,'');
+    const pin=gv('c2_pa_pin').replace(/\D/g,'');
+    const hasAadDoc=!!(document.querySelector('#c2_docs .dslot.req .dslot-tag.ok'));
+    const ok=!!(phImg&&gv('c2_name')&&phOk(gv('c2_phone'))&&gv('c2_joined')&&gv('c2_dob')
+      &&gv('c2_father')&&gv('c2_marital')&&ad.length===12
+      &&gv('c2_pa_house')&&gv('c2_pa_place')&&pin.length===6&&gv('c2_pa_post')&&gv('c2_pa_dist')&&gv('c2_pa_state')
+      &&gv('c2_ids')&&gv('c2_relEdu')&&gv('c2_worldEdu')&&hasAadDoc);
+    _setLocked(c2Btn,!ok,'എല്ലാ നിർബന്ധിത വിവരങ്ങളും ഫോട്ടോയും ആധാർ രേഖയും പൂരിപ്പിക്കുക.');
+  }
+
+  // 3. Student / Staff Add button
+  const addBtn=document.querySelector('button[data-a="add"]');
+  if(addBtn&&(document.getElementById('v331_stu_slots')||document.getElementById('v331_stf_slots'))){
+    const isStu=!!document.getElementById('v331_stu_slots');
+    const hasPhoto=!!gv('pphoto');
+    const ad=gv('pad').replace(/\D/g,'');
+    const addrOk=_structAddrComplete('pa');
+    const hasAadDoc=(_v331State.files[_slotKey('ആധാർ')]||[]).length>0;
+    let ok=false;
+    if(isStu){
+      const hasBc=(_v331State.files[_slotKey('ബർത്ത് സർട്ടിഫിക്കറ്റ്')]||[]).length>0;
+      const isHifz=gv('ps')==='hifz';
+      ok=!!(hasPhoto&&gv('pn')&&gv('pd')&&gv('pdob')&&ad.length===12&&gv('padm')
+        &&gv('pf')&&gv('pm')&&gv('pp')&&phOk(gv('ph'))&&addrOk&&hasAadDoc&&hasBc
+        &&(!isHifz||gv('pt')));
+    }else{
+      const roleEl=document.getElementById('pr');
+      const isTchRole=!roleEl||isTeacherKind(roleEl.value);
+      const qualsOk=!isTchRole||_currentQualsSelected().every(q=>(_v331State.files[_slotKey(q.label)]||[]).length>0);
+      ok=!!(hasPhoto&&gv('pn')&&gv('pdob')&&ad.length===12&&phOk(gv('ph'))&&gv('pq')&&gv('psd')
+        &&addrOk&&hasAadDoc&&qualsOk);
+    }
+    _setLocked(addBtn,!ok,'എല്ലാ നിർബന്ധിത വിവരങ്ങളും ഫോട്ടോയും രേഖകളും പൂരിപ്പിക്കുക.');
+  }
+}
+window.updateSaveBtnStates=updateSaveBtnStates;
+
+// Hook render() so Save button states always stay accurate immediately after rendering
+const _v334OrigRender=render;
+window.render=render=function(){
+  const r=_v334OrigRender.apply(this,arguments);
+  try{updateSaveBtnStates()}catch(_){}
+  return r;
+};
+
+// Also copy structured address into new Student/Staff fd{} AND enforce structured address in A.add!
+if(typeof A==='object'&&A&&typeof A.add==='function'){
+  const _v334Add=A.add;
+  A.add=async function(...args){
+    if(document.getElementById('pa_house')){
+      _syncStructAddr('pa');
+      if(!_structAddrComplete('pa'))return say('മേൽവിലാസത്തിലെ എല്ലാ വിവരങ്ങളും (6 അക്ക പിൻകോഡ് ഉൾപ്പെടെ) നിർബന്ധമായി പൂരിപ്പിക്കുക.');
+    }
+    const addrObj=document.getElementById('pa_house')?_readStructAddr('pa'):null;
+    const bStu=new Set((D.students||[]).map(z=>z.id));
+    const bStf=new Set((D.staff||[]).map(z=>z.id));
+    const res=await _v334Add.apply(this,args);
+    if(addrObj){
+      const newP=(D.students||[]).find(z=>z&&!bStu.has(z.id))||(D.staff||[]).find(z=>z&&!bStf.has(z.id));
+      if(newP){newP.fd=Object.assign({},newP.fd||{},addrObj);save();}
+    }
+    return res;
+  };
+}
 // Re-check pill visibility after render()
 const _origRender=render;
 window.render=render=function(){
@@ -9452,7 +9653,7 @@ if(fbReady&&fbAuth){
   });
 }
 window.irfCloud={
-  version:333,
+  version:334,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -9463,7 +9664,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v333-splash-script">
+<script id="v334-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
