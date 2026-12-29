@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v339-splash-style">
+<style id="v340-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v339-upload-style">
+<style id="v340-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v339-crop-style">
+<style id="v340-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v339-polish-style">
+<style id="v340-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v339-slots-style">
+<style id="v340-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .dslot{
   border:1px solid #c9daf5;border-radius:13px;padding:10px 12px;background:#f8fbff;
@@ -753,7 +753,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v339-com2-style">
+<style id="v340-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -809,7 +809,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v339-addr-lock-style">
+<style id="v340-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -838,7 +838,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v339-qdet-style">
+<style id="v340-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -3947,7 +3947,7 @@ const sumPT=l=>l.reduce((a,x)=>({p:a.p+x.p,t:a.t+(x.t??x.p)}),{p:0,t:0}),pc=a=>a
 const catt=s=>Object.values((s.stream=='hifz'?s.hatt:s.att)||{});
 const pct=l=>pc(sumPT(l.flatMap(catt)));
 const passRate=l=>{const x=D.pub.annual?'annual':'half';const e=l.filter(s=>s.marks[x].length);return e.length?Math.round(e.filter(s=>passed(s.marks[x],s,x)).length/e.length*100)+'%':'—'};
-const totals=()=>card('സ്ഥാപനങ്ങളുടെ താരതമ്യം',table(['സ്ഥാപനം','കുട്ടികൾ','സ്റ്റാഫ്','ഹാജർ','വിജയം'],D.inst.map(i=>{const s=act(D.students).filter(x=>x.inst==i.id);return[i.name,s.length,act(D.staff).filter(x=>x.inst==i.id).length,pct(s),passRate(s)]})));
+const totals=()=>card('സ്ഥാപനങ്ങളുടെ താരതമ്യം',table(['സ്ഥാപനം','കുട്ടികൾ','സ്റ്റാഫ്','ഹാജർ','വിജയം'],D.inst.map(i=>{const s=act(D.students).filter(x=>x.inst==i.id);return[esc(iname(i.id)),s.length,act(D.staff).filter(x=>x.inst==i.id).length,pct(s),passRate(s)]})));
 function permTab(){return permTab0()+pubCard()+stuSw()}
 const history=()=>(boss()?movesCard():'')+card('തിരുത്തൽ ചരിത്രം',`<div class="fit hist-tb">${table(['സമയം','ആര്','എന്ത്','പഴയത്','പുതിയത്'],D.log.filter(l=>['board','ctl'].includes(U.user.type)||l.what.startsWith(U.user.inst+' ')).slice(0,60).map(l=>[l.at,esc(l.by),esc(l.what),esc(l.old),esc(l.nw)]))}</div>`);
 const isH=x=>x.stream=='hifz';
@@ -4194,11 +4194,11 @@ if(p.cls!=null)h+='<div id="cdet">'+card('ശരീഅത്ത്, ക്ലാ
 return h}
 const meProfile=()=>{const u=U.user,T={ctl:'കൺട്രോളർ',board:'വിദ്യാഭ്യാസ ബോർഡ്',inst:'സ്ഥാപനം',exam:'മുഫത്തിഷ്'};return card(esc(u.name),`<div class="phbox"><div class="phcol"><div class="ph none">ഫോട്ടോ ഇല്ല</div></div><div class="phmain">${pl('ലോഗിൻ',T[u.type]||esc(u.type))+(U.user.type=='ctl'?pl('ID',esc(uid())):'')+(u.type=='inst'?pl('സ്ഥാപനം',esc(iname(u.inst))):'')}</div></div>`)};
 function page(){const p=U.pg[U.pg.length-1];return `<div id="pg"><div${p.p=='pastp'?' class="pastbar"':''}>${btn('pback','← Back','','g')}${p.p=='pastp'?(x=>pastSel(x,x.past||[],pastCur(x)))(stu(p.id)):''}</div>`+(p.p=='me'?meProfile():p.p=='notif'?notif():p.p=='ivisit'?instVisit():p.p=='hist'?history():p.p=='srch'?srchPage():p.p=='sett'?settPage():p.p=='csum'?ctlSummary():p.p=='iinfo'?cInst():p.p=='itile'?instTilePage():p.p=='ctile'?dash(true):p.p=='tadm'?tadmPage():p.p=='staff1'?staffProfile(p.id):p.p=='mem1'?memProfile(p.id):p.p=='stud1'?studentProfile(p.id):p.p=='year'?yearPage(p):p.p=='pastp'?(x=>isH(x)?pastTabs(x):pastTabsS(x))(stu(p.id)):p.p=='studs'?streamPage(p):addBar(p.inst,'f')+card(esc(iname(p.inst))+': സ്റ്റാഫ്',staffTable(act(D.staff).filter(x=>x.inst==p.inst))))+'</div>'}
-function instBox(i,k){if(k=='i'){const z=D.inst.find(x=>x.id==i)||{},h=act(D.staff).find(x=>x.inst==i&&x.kind=='head');return `<div class="box"><div class="bx"><span>സ്ഥാപനം</span><b class="inm">${esc(z.name||'')}</b>${z.place?`<div>${esc(z.place)}</div>`:''}${z.phone?`<div>${esc(z.phone)}</div>`:''}<div>സദർ മുദരിസ്: <b>${h?esc(h.name):'—'}</b></div></div><button class="g sm" data-a="idet" data-x="${i}" aria-label="${esc(z.name||'')} Details">Details</button></div>`}const st=k=='f',l=act(st?D.staff:D.students).filter(x=>x.inst==i),title=st?'സ്റ്റാഫ്':'കുട്ടികൾ';
+function instBox(i,k){if(k=='i'){const z=D.inst.find(x=>x.id==i)||{},h=act(D.staff).find(x=>x.inst==i&&x.kind=='head');return `<div class="box"><div class="bx"><span>സ്ഥാപനം</span><b class="inm">${esc(iname(i))}</b>${z.place?`<div>${esc(z.place)}</div>`:''}${z.phone?`<div>${esc(z.phone)}</div>`:''}<div>സദർ മുദരിസ്: <b>${h?esc(h.name):'—'}</b></div></div><button class="g sm" data-a="idet" data-x="${i}" aria-label="${esc(iname(i))} Details">Details</button></div>`}const st=k=='f',l=act(st?D.staff:D.students).filter(x=>x.inst==i),title=st?'സ്റ്റാഫ്':'കുട്ടികൾ';
 const parts=st?(U.user.type=='inst'?[['അധ്യാപകർ',x=>['head','mudarris','teacher','muhaffil'].includes(x.kind)],['മറ്റ് ജീവനക്കാർ',x=>OTHER.includes(x.kind)]]:[['മുദരിസ്',x=>['head','mudarris','teacher'].includes(x.kind)],['മുഹഫിള്',x=>x.kind=='muhaffil'],['മറ്റ് ജീവനക്കാർ',x=>OTHER.includes(x.kind)]]):[['ഹിഫ്ള്',x=>x.stream=='hifz'],['ശരീഅത്ത്',x=>x.stream=='shariat']];
 const pf=parts.filter(([n])=>n=='മുഹഫിള്'?hasH(i):n=='ഹിഫ്ള്'?hasH(i):n=='ശരീഅത്ത്'?hasS(i):true);return `<div class="box"><div class="bx"><span>${title}</span><b class="big">${l.length}</b>${pf.map(([n,fn])=>`<div>${n}: <b>${l.filter(fn).length}</b></div>`).join('')}</div><button class="g sm" data-a="dsec" data-x="${i}|${k}" aria-label="${esc(iname(i))} ${title} Details">Details</button></div>`}
 function matrix(k){const H=k=='hifz',all=act(D.students).filter(s=>s.stream==k),cl=H?[]:[...new Set(D.inst.flatMap(i=>i.cls))].sort((a,b)=>b-a);
-const row=(i)=>{const l=all.filter(s=>s.inst==i.id);return`<tr><th class="c1" scope="row">${esc(i.name)}</th><td class="c2"><b>${l.length}</b></td>${cl.map(c=>`<td>${i.cls.includes(c)?l.filter(s=>s.cls==c).length:'—'}</td>`).join('')}<td class="cd"><button class="g sm" data-a="mx" data-x="${i.id}|${k}" aria-label="${esc(i.name)} Details">Details</button></td></tr>`};
+const row=(i)=>{const l=all.filter(s=>s.inst==i.id);return`<tr><th class="c1" scope="row">${esc(iname(i.id))}</th><td class="c2"><b>${l.length}</b></td>${cl.map(c=>`<td>${i.cls.includes(c)?l.filter(s=>s.cls==c).length:'—'}</td>`).join('')}<td class="cd"><button class="g sm" data-a="mx" data-x="${i.id}|${k}" aria-label="${esc(iname(i.id))} Details">Details</button></td></tr>`};
 return`<div class="sc mx"><table><tr><th class="c1">സ്ഥാപനം</th><th class="c2">ആകെ</th>${cl.map(c=>`<th><small>ക്ലാസ്</small><br>${c}</th>`).join('')}<th class="cd"></th></tr>${D.inst.map(row).join('')}<tr class="sum"><th class="c1" scope="row">ആകെ</th><td class="c2">${all.length}</td>${cl.map(c=>`<td>${all.filter(s=>s.cls==c).length}</td>`).join('')}<td class="cd"></td></tr></table></div>`+(H?'':'<div class="mut">— : ആ സ്ഥാപനത്തിൽ ആ ക്ലാസ് ഇല്ല. കൂടുതൽ ക്ലാസുകൾ കാണാൻ പട്ടിക വശത്തേക്ക് നീക്കുക.</div>')}
 const sylKt=(i,c,nm,m)=>{const sb=subs(i,c).find(x=>x.name==nm||x.bname==nm);if(!sb)return '';const k=kAt(i,c,sb.id,m);return k?k.kitab:''};
 const instSyl=(cl0,names,onlyA)=>{const i=U.user.inst,cl=cl0||(D.inst.find(x=>x.id==i)?.cls||[]).slice().sort((a,b)=>a-b),on=!!(U.cx&&U.cx.isyl),k=uid()+'s',nw=D.syl.filter(x=>x.id>(D.seen[k]||0)).length;
@@ -4220,7 +4220,7 @@ else{const sh=l.filter(x=>!isH(x)),hh=l.filter(isH);if(t[0]=='hifz'){const group
 else if(all&&U.tile=='inst'){b=card('സ്ഥാപനങ്ങൾ',D.inst.map(i=>{const o=U.open==i.id;return`<div class="ib"><button class="acc" id="acc${i.id}" data-a="open" data-x="${i.id}" aria-expanded="${o}"><span class="acc-lbl"><span>${esc(iname(i.id))}</span>${instIncomplete(i)?incBadgeHtml(instIncompleteReasons(i)):''}</span><span class="ar" aria-hidden="true">${o?'▾':'▸'}</span></button>${o?'<div class="accx">'+instBox(i.id,'i')+instBox(i.id,'f')+instBox(i.id,'s')+'</div>':''}</div>`}).join(''))}
 else if(t&&all&&['shariat','hifz'].includes(t[0])){b=card(t[1]+': സ്ഥാപനം തിരിച്ച്',matrix(t[0]))}
 else if(t&&all){const extra=t[0]=='others'?OTHER:[];
-b=card(t[1]+': സ്ഥാപനം തിരിച്ച്',table(['സ്ഥാപനം',...extra.map(kname),'എണ്ണം',''],D.inst.map(i=>{const l=rowsOf(t,i.id);return[esc(i.name),...extra.map(k=>l.filter(x=>x.kind==k).length),l.length,btn('dinst','Details',i.id,'g')]}).concat([['<b>ആകെ</b>',...extra.map(k=>rowsOf(t,null).filter(x=>x.kind==k).length),'<b>'+rowsOf(t,null).length+'</b>','']])));
+b=card(t[1]+': സ്ഥാപനം തിരിച്ച്',table(['സ്ഥാപനം',...extra.map(kname),'എണ്ണം',''],D.inst.map(i=>{const l=rowsOf(t,i.id);return[esc(iname(i.id)),...extra.map(k=>l.filter(x=>x.kind==k).length),l.length,btn('dinst','Details',i.id,'g')]}).concat([['<b>ആകെ</b>',...extra.map(k=>rowsOf(t,null).filter(x=>x.kind==k).length),'<b>'+rowsOf(t,null).length+'</b>','']])));
 if(D.inst.some(i=>i.id==U.di))b+='<div id="det">'+card(esc(iname(U.di))+': '+t[1],names(t,rowsOf(t,U.di)))+'</div>'}
 else if(t){const l=rowsOf(t,own);b=card(t[1],(t[0]=='others'?table(['തസ്തിക','എണ്ണം'],OTHER.map(k=>[kname(k),l.filter(x=>x.kind==k).length])):'')+names(t,l))}
 if(b&&(detailOnly||lim))h+='<div id="tdet">'+b+'</div>';
@@ -4277,11 +4277,11 @@ function ctlSummary(){
  const dif=A.got-A.need,pct=A.need?Math.floor(A.got*100/A.need):null;
  const tile=(v,l,c)=>`<div class="stat" style="flex:1;min-width:100px"><b class="${c||''}">${v}</b><small>${l}</small></div>`;
  const ln=r=>{if(!r.n)return '<span class="mut">—</span>';const d=r.got-r.need,p=[];if(r.miss)p.push(`<b class="sm-r">${r.miss}</b>`);else p.push('<span class="sm-ok">✓</span>');return p.join('')};
- const tb=table(['സ്ഥാപനം','മിസ്സായ ക്ലാസ്','മിനിറ്റ്','%'],rows.map(({i,r})=>{const d=r.got-r.need,p=r.need?Math.floor(r.got*100/r.need):null;return [esc(i.name),r.n?(r.miss?`<b class="sm-r">${r.miss}</b>`:'<span class="sm-ok">✓</span>'):'<span class="sm-na">—</span>',r.need?`<b class="${d<0?'sm-r':'sm-g'}">${d>0?'+':d<0?'−':''}${Math.abs(d)}</b>`:'<span class="sm-na">—</span>',p==null?'<span class="sm-na">—</span>':`<b class="${p<100?'sm-r':'sm-g'}">${p}%</b>`]}));
+ const tb=table(['സ്ഥാപനം','മിസ്സായ ക്ലാസ്','മിനിറ്റ്','%'],rows.map(({i,r})=>{const d=r.got-r.need,p=r.need?Math.floor(r.got*100/r.need):null;return [esc(iname(i.id)),r.n?(r.miss?`<b class="sm-r">${r.miss}</b>`:'<span class="sm-ok">✓</span>'):'<span class="sm-na">—</span>',r.need?`<b class="${d<0?'sm-r':'sm-g'}">${d>0?'+':d<0?'−':''}${Math.abs(d)}</b>`:'<span class="sm-na">—</span>',p==null?'<span class="sm-na">—</span>':`<b class="${p<100?'sm-r':'sm-g'}">${p}%</b>`]}));
  const top=card('Summary · എല്ലാ സ്ഥാപനങ്ങളും',`<div class="mut">${I.length} സ്ഥാപനങ്ങൾ · ${A.t} അധ്യാപകർ (${A.n} പേരുടെ വിവരം ലഭ്യമാണ്)</div><div style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0">${tile(A.miss,'മിസ്സായ ക്ലാസുകൾ',A.miss?'sm-r':'sm-g')}${tile(A.need?((dif>0?'+':dif<0?'−':'')+Math.abs(dif)):'—','മിനിറ്റ് '+(dif<0?'കുറവ്':'കൂടുതൽ'),dif<0?'sm-r':'sm-g')}${tile(pct==null?'—':pct+'%','ക്ലാസ് ശതമാനം',pct!=null&&pct<100?'sm-r':'sm-g')}</div>${tb}`);
  if(!I.length)return top;
  if(!I.some(i=>i.id==U.csi))U.csi=I[0].id;U.cx=U.cx||{};const on=!!U.cx['csum-i'];
- const body=on?`<div class="cxbody">${pick('csi','സ്ഥാപനം',I.map(i=>[i.id,i.name]))}${asInst(U.csi,iSummary)}</div>`:'';
+ const body=on?`<div class="cxbody">${pick('csi','സ്ഥാപനം',I.map(i=>[i.id,iname(i.id)]))}${asInst(U.csi,iSummary)}</div>`:'';
  const acc=`<div class="sbks"><div class="sbk${on?' on':''}"><button class="tile sbkh" data-a="cx" data-x="csum-i" aria-expanded="${on}"><div><b>സ്ഥാപനം തിരിച്ചുള്ള സമ്മറി</b><div class="mut">${esc(iname(U.csi))}</div></div><span class="chev">›</span></button>${body}</div></div>`;
  return top+acc}
 /* institution: one closed card per ustad, totals visible while closed */
@@ -4431,7 +4431,7 @@ return card(title,`<div class="row">${pick('m','മാസം',YM().map(z=>[z,z])
 function csInst(){const il=D.inst;if(!il.length)return card('Institution','<div class="mut">സ്ഥാപനങ്ങളില്ല.</div>');
 if(!il.some(z=>z.id==U.csi))U.csi=il[0].id;const i=U.csi,m=U.m,ts=[hasH(i)&&['h','ഹിഫ്ള്'],hasS(i)&&['s','ശരീഅത്ത്']].filter(Boolean);
 if(!ts.some(t=>t[0]==U.cst))U.cst=ts[0]?.[0];const k=U.cst;
-let h=`<div class="row" style="margin-bottom:14px">${pick('csi','Institution',il.map(z=>[z.id,z.name]))}${pick('m','മാസം',YM().map(z=>[z,z]))}</div><nav class="tabs" style="margin-bottom:16px">${ts.map(([t,l])=>btn('cstab',l,t,t==k?'':'g')).join('')}</nav>`;
+let h=`<div class="row" style="margin-bottom:14px">${pick('csi','Institution',il.map(z=>[z.id,iname(z.id)]))}${pick('m','മാസം',YM().map(z=>[z,z]))}</div><nav class="tabs" style="margin-bottom:16px">${ts.map(([t,l])=>btn('cstab',l,t,t==k?'':'g')).join('')}</nav>`;
 if(!k)return card('Institution',h+'<div class="mut">ഈ സ്ഥാപനത്തിന് വിഭാഗങ്ങളില്ല.</div>');
 const hw=hwDays(i,k,m),own=D.hwi?.[i+'|'+k+'|'+m]!=null;
 h+=`<div class="ccs"><b>Hostel</b>`+(canCtl()?`<div class="row">${inp('ihw','പ്രവൃത്തി ദിവസം',hw??'','number','n')}</div>`+btn('ihw','Save'):`<div class="hwd"><span>പ്രവൃത്തി ദിവസം</span><b>${hw??'—'}</b></div>`)+`<div class="mut">${own?'ഈ സ്ഥാപനത്തിന് പ്രത്യേകം നിശ്ചയിച്ച എണ്ണം.':'എല്ലാ സ്ഥാപനത്തിനും പബ്ലിഷ് ചെയ്ത എണ്ണം.'}</div></div>`;
@@ -4992,7 +4992,7 @@ const G=[];
 if(!own&&(all||k=='inst')){const l=D.inst.filter(z=>hit([z.name,z.short,z.place,z.post,z.panch,z.district,z.state,z.pin,z.address,'inst'+z.id],q));G.push(['സ്ഥാപനം',l,r=>table(['പേര്','സ്ഥലം','ജില്ല',''],r.map(z=>[esc(iname(z.id)),esc(z.place)||'—',esc(z.district)||'—',btn('sinst','Details',z.id,'g sm')]))])}
 if(all||k=='staff'){const l=D.staff.filter(x=>(!own||x.inst==own)&&hit([...pvals(x),kname(x.kind)],q));G.push(['സ്റ്റാഫ്',l,r=>table(['പേര്','തസ്തിക','സ്ഥാപനം','നില',''],r.map(x=>[esc(x.name),kname(x.kind),esc(iname(x.inst)),esc(stl(x.status)),sbtn(x)]))])}
 if(all||k=='stu'){const l=D.students.filter(x=>(!own||x.inst==own)&&hit([...pvals(x)],q));G.push(['വിദ്യാർത്ഥി',l,r=>table([...(canCtl()?['ID']:[]),'പേര്','സ്ഥലം','സ്ഥാപനം','വിഭാഗം','നില',''],r.map(x=>[...(canCtl()?[esc(x.id)]:[]),esc(x.name),esc(x.place)||'—',esc(iname(x.inst)),sname(x.stream),esc(stl(x.status)),pbtn(x)]))])}
-if(!own&&(all||k=='com')){const l=[];D.inst.forEach(z=>COM.forEach(([c,cl])=>{const m=z.com?.[c];if(m&&(m.n||m.p)&&hit([m.n,m.p,cl,z.name],q))l.push({z,cl,m})}));G.push(['കമ്മിറ്റി ഭാരവാഹികൾ',l,r=>table(['പേര്','സ്ഥാനം','ഫോൺ','സ്ഥാപനം',''],r.map(o=>[esc(o.m.n)||'—',esc(o.cl),esc(o.m.p)||'—',esc(o.z.name),btn('sinst','Details',o.z.id,'g sm')]))])}
+if(!own&&(all||k=='com')){const l=[];D.inst.forEach(z=>COM.forEach(([c,cl])=>{const m=z.com?.[c];if(m&&(m.n||m.p)&&hit([m.n,m.p,cl,z.name],q))l.push({z,cl,m})}));G.push(['കമ്മിറ്റി ഭാരവാഹികൾ',l,r=>table(['പേര്','സ്ഥാനം','ഫോൺ','സ്ഥാപനം',''],r.map(o=>[esc(o.m.n)||'—',esc(o.cl),esc(o.m.p)||'—',esc(iname(o.z.id)),btn('sinst','Details',o.z.id,'g sm')]))])}
 const tot=G.reduce((n,g)=>n+g[1].length,0);if(!tot)return '<div class="mut">ഒന്നും കണ്ടെത്തിയില്ല.</div>';
 return '<div class="mut">'+tot+' ഫലം'+(G.some(g=>g[1].length>M)?' · ഓരോ വിഭാഗത്തിലും ആദ്യത്തെ '+M+' മാത്രം; ചുരുക്കാൻ കൂടുതൽ ടൈപ്പ് ചെയ്യുക അല്ലെങ്കിൽ മുകളിലെ ലിസ്റ്റിൽ നിന്ന് വിഭാഗം തിരഞ്ഞെടുക്കുക':'')+'</div>'+G.filter(g=>g[1].length).map(g=>(all?'<h3 class="mut" style="margin:10px 0 4px"><b>'+g[0]+' ('+g[1].length+')</b></h3>':'')+'<div class="fit">'+g[2](g[1].slice(0,M))+'</div>').join('')}
 const srchOn=()=>!!(U.sq&&U.sq.trim())||(U.sk&&U.sk!='all');
@@ -5014,7 +5014,7 @@ if(!cl){pl=m=>+hwDays(null,hf?'h':'s',m)||null;held=(i,m)=>{let mx=0;act(D.stude
 else if(hf){pl=m=>+D.hsched?.[m]||null;held=(i,m)=>{const v=muh(i).map(t=>D.hdone[hplanKey(t.id,hk,m)]?.held).filter(x=>x!=null).map(Number);return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):null}}
 else{const ks=(D.mand[c]||[]).map((n,k)=>'m'+k);pl=m=>ks.reduce((a,sid)=>a+(+D.csched?.[c+'|'+sid+'|'+m]||0),0)||null;held=(i,m)=>{let t=0,f=0;ks.forEach(sid=>{const x=D.ses[skey(i,c,sid,m)];if(x&&x.held!=null){t+=+x.held;f=1}});return f?t:null}}
 const ps=ms.map(pl),PT=ps.reduce((a,x)=>a+(x||0),0),rl=cl&&!hf?il.filter(q=>(q.cls||[]).includes(c)):il;
-const rows=rl.map((q,n)=>{let H=0;const cs=ms.map(m=>{const h=held(q.id,m);if(h==null)return'—';H+=h;return String(h)});return`<tr><td class="f1"><div class="nw"><span class="sn">${n+1}</span><div class="nm">${esc(q.name)}</div></div></td>${cs.map(x=>`<td>${x}</td>`).join('')}<td class="f2">${H}</td><td class="f3">${PT?Math.min(100,Math.round(H/PT*100))+'%':'—'}</td></tr>`}).join('');
+const rows=rl.map((q,n)=>{let H=0;const cs=ms.map(m=>{const h=held(q.id,m);if(h==null)return'—';H+=h;return String(h)});return`<tr><td class="f1"><div class="nw"><span class="sn">${n+1}</span><div class="nm">${esc(iname(q.id))}</div></div></td>${cs.map(x=>`<td>${x}</td>`).join('')}<td class="f2">${H}</td><td class="f3">${PT?Math.min(100,Math.round(H/PT*100))+'%':'—'}</td></tr>`}).join('');
 return card('Institute',sels+(rl.length?`<div class="mut">${rl.length} സ്ഥാപനങ്ങൾ · മാസത്തിന് താഴെ ബ്രാക്കറ്റിൽ നടക്കേണ്ടത് · കളങ്ങളിൽ നടന്നത്</div><div class="sc"><table class="artb"><tr><th class="f1">സ്ഥാപനം</th>${ms.map((m,k)=>`<th><span class="rot">${esc(m)} (${ps[k]??'—'})</span></th>`).join('')}<th class="f2"><span class="rot">ആകെ (${PT||'—'})</span></th><th class="f3"><span class="rot">%</span></th></tr>${rows}</table></div>`:'<div class="mut">സ്ഥാപനങ്ങളില്ല.</div>'))}
 function arMonthly(){
 if(U.arv=='Institute')return arInst();
@@ -5022,7 +5022,7 @@ const v=ARV.includes(U.arv)?U.arv:ARV[0],hf=/Hifz/.test(v),cl=/^Class/.test(v),m
 const il=D.inst.filter(q=>hf?hasH(q.id):hasS(q.id));
 if(!il.length)return card(v,'<div class="mut">ഈ വിഭാഗത്തിൽ സ്ഥാപനങ്ങളില്ല.</div>');
 if(!il.some(q=>q.id==U.arvi))U.arvi=il[0].id;
-const i=U.arvi,z=il.find(q=>q.id==i);let sels=pick('arvi','Institution',il.map(q=>[q.id,q.name])),kids,tid,c,sub,hk;
+const i=U.arvi,z=il.find(q=>q.id==i);let sels=pick('arvi','Institution',il.map(q=>[q.id,iname(q.id)])),kids,tid,c,sub,hk;
 if(hf){const ml=muh(i);if(!ml.some(q=>q.id==U.arvt))U.arvt=ml[0]?.id;tid=U.arvt;sels+=pick('arvt','Muhaffil',ml.map(q=>[q.id,q.name]));kids=act(D.students).filter(q=>isH(q)&&q.inst==i&&q.teacher==tid);
  if(cl){if(!HCLASS.some(q=>q[0]==U.arvh))U.arvh='new';hk=U.arvh;sels+=pick('arvh','സബഖ്',HCLASS)}}
 else{const cs=[...(z.cls||[])].sort((a,b)=>b-a);if(!cs.some(q=>q==U.arvc))U.arvc=cs[0];c=+U.arvc;sels+=pick('arvc','Class',cs.map(q=>[q,'ക്ലാസ് '+q]));kids=act(D.students).filter(q=>!isH(q)&&q.inst==i&&q.cls==c);
@@ -5050,13 +5050,13 @@ const rows=[];let T={n:0,en:0,sum:0,ps:0};
 il.forEach(q=>{const all=act(D.students).filter(x=>x.inst==q.id&&(hf?isH(x):(!isH(x)&&(cF==null||x.cls==cF)))),kids=e=='say'?all.filter(x=>hf?hSayElig(x):shSayElig(x)):all;let n=kids.length,en=0,sum=0,ps=0;
  kids.forEach(x=>{const r=mkRes(x,e,hf);if(!r)return;en++;sum+=r.pc;if(r.ok)ps++});
  T.n+=n;T.en+=en;T.sum+=sum;T.ps+=ps;
- rows.push([esc(q.name),en+'/'+n,en?Math.round(sum/en)+'%':'—',en?Math.round(ps/en*100)+'%':'—',mkSent(q.id,e,hf)?'<span class="ok">Submitted</span>':'<span class="bad">Pending</span>'])});
+ rows.push([esc(iname(q.id)),en+'/'+n,en?Math.round(sum/en)+'%':'—',en?Math.round(ps/en*100)+'%':'—',mkSent(q.id,e,hf)?'<span class="ok">Submitted</span>':'<span class="bad">Pending</span>'])});
 rows.push(['<b>ആകെ</b>','<b>'+T.en+'/'+T.n+'</b>','<b>'+(T.en?Math.round(T.sum/T.en)+'%':'—')+'</b>','<b>'+(T.en?Math.round(T.ps/T.en*100)+'%':'—')+'</b>','']);
 return card('Institute',`<div class="arsel">${pick('mis','Stream',S2)}${pick('mie','Exam',K2)}${sel}</div>`+table(['സ്ഥാപനം','Entered','Avg','Pass','Status'],rows)+'<div class="mut">Entered = മാർക്ക് രേഖപ്പെടുത്തിയ കുട്ടികൾ / ആകെ കുട്ടികൾ. Avg, Pass എന്നിവ മാർക്ക് പൂർണ്ണമായി രേഖപ്പെടുത്തിയവരുടെ മാത്രം കണക്കാണ്.'+(hf?' ഹിഫ്ള്: 100-ൽ, പാസ് മാർക്ക് '+HPASS+'.':'')+'</div>')}
 const mkRes=(x,e,hf)=>{if(hf){const m=x.hm?.[e];return m==null?null:{t:+m,mx:100,pc:+m,ok:+m>=HPASS}}const m=x.marks?.[e],K=KS(x);if(!m||!K.length||!K.every(k=>m[k]!=null))return null;const mx=exTot(x,e);if(!mx)return null;const t=K.reduce((a,k)=>a+m[k],0);return{t,mx,pc:t/mx*100,ok:passed(m,x,e)}};
 function mDetail(v){const hf=v.startsWith('Hifz'),e=v.includes('Half')?'half':v.includes('Say')?'say':'annual',il=D.inst.filter(q=>hf?hasH(q.id):hasS(q.id));
 if(!il.length)return card(v,'<div class="mut">സ്ഥാപനങ്ങളില്ല.</div>');
-if(!il.some(q=>q.id==U.mdi))U.mdi=il[0].id;const i=U.mdi,z=D.inst.find(q=>q.id==i);let sel=pick('mdi','Institution',il.map(q=>[q.id,q.name])),kids,head,fn;
+if(!il.some(q=>q.id==U.mdi))U.mdi=il[0].id;const i=U.mdi,z=D.inst.find(q=>q.id==i);let sel=pick('mdi','Institution',il.map(q=>[q.id,iname(q.id)])),kids,head,fn;
 if(hf){const ml=muh(i);if(U.mdh!='all'&&!ml.some(t=>t.id==U.mdh))U.mdh='all';sel+=pick('mdh','Muhaffil',[['all','All'],...ml.map(t=>[t.id,t.name])]);
  const all=act(D.students).filter(x=>isH(x)&&x.inst==i&&(U.mdh=='all'||x.teacher==U.mdh));kids=e=='say'?all.filter(x=>hSayElig(x)||x.hm?.say!=null):all;
  head=['വിദ്യാർത്ഥി','<span class="rot">ഹിഫ്ള് പരീക്ഷ (100)</span>','<span class="rot">Total</span>','<span class="rot">%</span>','<span class="rot">Result</span>'];
@@ -5071,7 +5071,7 @@ function cPublic(){const il=D.inst.filter(q=>hasS(q.id)&&(q.cls||[]).some(c=>PEC
 const top=card('Public Exam (ക്ലാസ് 2, 4, 6)','<div class="mut">ഫലം: '+(pb?'<b class="ok">തുറന്നിരിക്കുന്നു</b>':'<b class="bad">തുറന്നിട്ടില്ല</b>')+'</div>'+(canCtl()?btn('pub',pb?'Unpublish Result':'Publish Result','public',pb?'g':'')+'<div class="mut">ബട്ടൺ അമർത്തിയാൽ മാത്രമേ കുട്ടികൾക്കും സ്ഥാപനങ്ങൾക്കും ഫലവും റാങ്കും കാണൂ.</div>':''));
 if(!il.length)return top+card('Public Exam','<div class="mut">2, 4, 6 ക്ലാസ്സുകളുള്ള സ്ഥാപനങ്ങളില്ല.</div>');
 if(!il.some(q=>q.id==U.mpi))U.mpi=il[0].id;const i=U.mpi,z=D.inst.find(q=>q.id==i),cs=z.cls.filter(c=>PEC.includes(c)).sort((a,b)=>a-b);if(!cs.some(c=>c==U.mpc))U.mpc=cs[0];const c=+U.mpc,o={cls:c},K=KS(o);
-const sel=pick('mpi','Institution',il.map(q=>[q.id,q.name]))+pick('mpc','Class',cs.map(q=>[q,'ക്ലാസ് '+q]));
+const sel=pick('mpi','Institution',il.map(q=>[q.id,iname(q.id)]))+pick('mpc','Class',cs.map(q=>[q,'ക്ലാസ് '+q]));
 const kids=peAll(c).filter(x=>x.inst==i).sort((a,b)=>String(a.name).localeCompare(String(b.name))),gr=peGR(c),ir=peIR({cls:c,inst:i}),n=peAll(c).filter(x=>peTot(x)!=null).length;
 if(!K.length)return top+card('Public Exam',`<div class="arsel">${sel}</div><div class="mut">ഈ ക്ലാസിന് പരീക്ഷയുള്ള വിഷയങ്ങൾ സെറ്റ് ചെയ്തിട്ടില്ല.</div>`);
 const rk=x=>{const g=gr[x.id],r=ir[x.id];return r?[r<=3?'<b>'+RN3[r-1]+'</b>':r,g?'<b>'+g+'</b>':'']:['','']};
@@ -5085,7 +5085,7 @@ const admOK=i=>!!(D.admperm&&D.admperm[i]);
 const isTch=()=>!!U.user&&['teacher','head'].includes(U.user.type);
 const admPermCard=()=>{if(!D.inst.length)return card('അഡ്മിഷൻ','<div class="mut">സ്ഥാപനം ഇല്ല.</div>');
 if(U.admi!='all'&&!D.inst.some(z=>z.id==U.admi))U.admi='all';const op=D.inst.filter(z=>admOK(z.id));
-return card('അഡ്മിഷൻ',`<div class="mut">സ്ഥാപനം തിരഞ്ഞെടുത്ത് അനുമതി നൽകിയാൽ, Close ചെയ്യുന്നതുവരെ അവിടത്തെ അധ്യാപകരുടെ ഹോം പേജിൽ New Student Admission കാണും.</div><div class="row">${pick('admi','സ്ഥാപനം',[['all','എല്ലാ സ്ഥാപനങ്ങളും'],...D.inst.map(z=>[z.id,iname(z.id)])])}</div><div class="row">${btn('admopen','അധ്യാപകർക്ക് അനുമതി നൽകുക')}</div>`+(op.length?`<div class="mut" style="margin-top:8px">അനുമതി തുറന്നിരിക്കുന്ന സ്ഥാപനങ്ങൾ (${op.length}/${D.inst.length})</div>`+table(['സ്ഥാപനം',''],op.map(z=>[esc(z.name),btn('admclose','Close',z.id,'g sm')]))+(op.length>1?`<div class="row">${btn('admclose','എല്ലാം Close ചെയ്യുക','all','g')}</div>`:''):'<div class="mut" style="margin-top:8px">ഇപ്പോൾ ഒരു സ്ഥാപനത്തിനും അനുമതി തുറന്നിട്ടില്ല.</div>'))};
+return card('അഡ്മിഷൻ',`<div class="mut">സ്ഥാപനം തിരഞ്ഞെടുത്ത് അനുമതി നൽകിയാൽ, Close ചെയ്യുന്നതുവരെ അവിടത്തെ അധ്യാപകരുടെ ഹോം പേജിൽ New Student Admission കാണും.</div><div class="row">${pick('admi','സ്ഥാപനം',[['all','എല്ലാ സ്ഥാപനങ്ങളും'],...D.inst.map(z=>[z.id,iname(z.id)])])}</div><div class="row">${btn('admopen','അധ്യാപകർക്ക് അനുമതി നൽകുക')}</div>`+(op.length?`<div class="mut" style="margin-top:8px">അനുമതി തുറന്നിരിക്കുന്ന സ്ഥാപനങ്ങൾ (${op.length}/${D.inst.length})</div>`+table(['സ്ഥാപനം',''],op.map(z=>[esc(iname(z.id)),btn('admclose','Close',z.id,'g sm')]))+(op.length>1?`<div class="row">${btn('admclose','എല്ലാം Close ചെയ്യുക','all','g')}</div>`:''):'<div class="mut" style="margin-top:8px">ഇപ്പോൾ ഒരു സ്ഥാപനത്തിനും അനുമതി തുറന്നിട്ടില്ല.</div>'))};
 const tadmPage=()=>{const u=U.user;if(!isTch()||!admOK(u.inst)||U.vy)return card('New Student Admission','<div class="note">അഡ്മിഷൻ അനുമതി ഇപ്പോൾ അടച്ചിരിക്കുന്നു.</div>');
 const mine0=D.students.filter(z=>z.addedBy==u.id&&z.inst==u.inst).reverse();
 return addCard('s',u.inst,false).replace('<option value="'+u.id+'"','<option selected value="'+u.id+'"')+(mine0.length?card('ഞാൻ ചേർത്ത വിദ്യാർത്ഥികൾ ('+mine0.length+')',table(['ID','പേര്','ക്ലാസ്'],mine0.map(z=>[esc(z.id),esc(z.name),isH(z)?'ഹിഫ്ള്':esc(z.cls)]))):'')};
@@ -5216,7 +5216,7 @@ const body=tAtt();
 const lock=D.monthOpen?.[U.m]?'':`<div class="note"><b>${esc(U.m)} മാസം ഇപ്പോൾ അടഞ്ഞിരിക്കുന്നു.</b><br>ഹാജർ ടൈപ്പ് ചെയ്യാൻ കൺട്രോളർ ഈ മാസം തുറക്കണം (കൺട്രോളർ ലോഗിൻ → Report → Attendance → മാസ അപ്ഡേറ്റ് അനുമതി).</div>`;const mn=U.cx?.attMain=='view'?'view':'submit',main=`<div class="aseg tabseg">${[['submit','Submit'],['view','View']].map(([k,l])=>`<button class="${k==mn?'on':''}" data-a="attmain" data-x="${k}">${l}</button>`).join('')}</div>`;return `<div class="attw">`+main+(mn=='view'?attView():mpick+lock+bar+attSendCard(YS)+body)+`</div>`};
 const exam=()=>{const me=(D.mufs||[]).find(m=>m.id==U.user.id),z=D.inst.find(q=>q.id==(me&&me.insts||[])[0]);if(!z)return card('പരിശോധനാ റിപ്പോർട്ട്','<div class="mut">കൺട്രോളർ ഇതുവരെ സ്ഥാപനം അനുവദിച്ചിട്ടില്ല.</div>');
 const kids=act(D.students).filter(q=>q.inst==z.id),done=D.rep.filter(r=>r.inst?r.inst==z.id:kids.some(q=>q.name==r.n));
-return card('പരിശോധനാ റിപ്പോർട്ട്: '+esc(z.name),`<div class="row">${sel('es','വിദ്യാർത്ഥി',kids.map(q=>[q.id,q.name+(isH(q)?' (ഹിഫ്ള്)':' (ക്ലാസ് '+q.cls+')')]))}${inp('eg','ഗ്രേഡ്')}${inp('et','അഭിപ്രായം')}${btn('rep','Submit')}</div>`)+card('Submit ചെയ്തവ',table(['കുട്ടി','ഗ്രേഡ്','അഭിപ്രായം'],done.map(r=>[esc(r.n),esc(r.g),esc(r.t)])))};
+return card('പരിശോധനാ റിപ്പോർട്ട്: '+esc(iname(z.id)),`<div class="row">${sel('es','വിദ്യാർത്ഥി',kids.map(q=>[q.id,q.name+(isH(q)?' (ഹിഫ്ള്)':' (ക്ലാസ് '+q.cls+')')]))}${inp('eg','ഗ്രേഡ്')}${inp('et','അഭിപ്രായം')}${btn('rep','Submit')}</div>`)+card('Submit ചെയ്തവ',table(['കുട്ടി','ഗ്രേഡ്','അഭിപ്രായം'],done.map(r=>[esc(r.n),esc(r.g),esc(r.t)])))};
 function result(){const x=stu(U.user.id);if(!studentAccessOpen(x))return card('വിദ്യാർത്ഥി പ്രവേശനം അടച്ചിരിക്കുന്നു','<div class="note">കൺട്രോളർ പരീക്ഷാ ലോഗിൻ അടച്ചിരിക്കുന്നു. ഇപ്പോൾ ഫലം കാണാൻ കഴിയില്ല.</div>');if(isH(x)){const access=e=>D.saccess[stuAccessKey(x,e)];return card(esc(x.name),(x.photo?photo(x):'')+`<div>${U.user.type=='ctl'?'ID '+x.id+' · ':''}ഹിഫ്ള് · ${iname(x.inst)}</div>${x.status!='active'?`<div>${esc(x.status)}</div>`:''}`+hprog(x))+attCards(x)+Object.entries(HEX).map(([e,t])=>access(e)&&D.pub['h'+e]&&x.hm[e]!=null?card('ഹിഫ്ള് '+t+' ഫലം',`<h2 class="${x.hm[e]>=HPASS?'':'bad'}">${hres(x.hm[e])}</h2>`):'').join('')+(['half','annual','say'].some(e=>access(e)&&D.pub['h'+e]&&x.hm[e]!=null)?'':'<div class="note">ഇപ്പോൾ തുറന്നിട്ടുള്ള പരീക്ഷയുടെ ഫലം Publish ചെയ്തിട്ടില്ല, അല്ലെങ്കിൽ മാർക്ക് ലഭ്യമല്ല.</div>')}
 
 const s=x,old=!Object.keys(s.marks.half).length&&!Object.keys(s.marks.annual).length&&!Object.keys(s.marks.say||{}).length&&s.past.find(r=>r.stream!='hifz'&&r.marks),m=old?old.marks:s.marks;
@@ -5321,7 +5321,7 @@ function mVisit(){const me=D.mufs.find(m=>m.id==U.user.id)||{insts:[]},il=D.inst
 if(!il.length)return card('Visit','<div class="mut">കൺട്രോളർ ഇതുവരെ സ്ഥാപനം അനുവദിച്ചിട്ടില്ല.</div>');
 if(!il.some(z=>z.id==U.vi))U.vi=il[0].id;if(U.vn!='1'&&U.vn!='2')U.vn='1';const cy=curYear().name,i=U.vi,ys=[...new Set([cy,...Object.values(D.visits).filter(v=>v.inst==i).map(v=>v.year)])];if(!ys.includes(U.vsy))U.vsy=cy;
 const y=U.vsy,v=D.visits[vk(i,y,U.vn)],mine=v&&v.by==uid();
-let h=card('Visit',`<div class="row">${pick('vi','സ്ഥാപനം',il.map(z=>[z.id,z.name]))}${ys.length>1?pick('vsy','വർഷം',ys.map(q=>[q,q])):''}${pick('vn','വിസിറ്റ്',[['1','First Visit'],['2','Second Visit']])}</div>`);
+let h=card('Visit',`<div class="row">${pick('vi','സ്ഥാപനം',il.map(z=>[z.id,iname(z.id)]))}${ys.length>1?pick('vsy','വർഷം',ys.map(q=>[q,q])):''}${pick('vn','വിസിറ്റ്',[['1','First Visit'],['2','Second Visit']])}</div>`);
 if(!v){return h+(y==cy?card(vName(U.vn)+' · '+y,'<div class="mut">ഈ വിസിറ്റ് ഇതുവരെ തുടങ്ങിയിട്ടില്ല. തുടങ്ങിയാൽ വിസിറ്റ് താങ്കളുടെ പേരിൽ രേഖപ്പെടുത്തും. സ്ഥാപനത്തിലെ വിവരങ്ങൾ (എണ്ണം, പേര് തുടങ്ങിയവ) ആപ്പിൽ നിന്ന് തനിയെ വരും; ആവശ്യമെങ്കിൽ തിരുത്താം.</div>'+btn('vstart','Start Visit')):card(vName(U.vn)+' · '+y,'<div class="mut">ഈ വിസിറ്റ് നടന്നിട്ടില്ല.</div>'))+visList(i)}
 if(v.st=='sub')return h+visMeta(v,false)+visAcc(v,false)+visList(i)+card('പ്രിൻ്റ്','<div class="mut">ഫോമിന്റെ പ്രിൻ്റ് എടുത്ത് സ്ഥാപനത്തിൽ സൂക്ഷിക്കാം.</div>'+btn('vpv','Print Preview',vk(i,y,U.vn)));
 if(!mine&&!(D.mufs.find(q=>q.id==v.by)?.insts||[]).includes(i))return h+card(vName(U.vn)+' · '+y,'<div class="note">'+esc(v.byName)+' തുടങ്ങിയ വിസിറ്റ് Submit ചെയ്തിട്ടില്ല. അദ്ദേഹത്തിന് ഇപ്പോൾ ഈ സ്ഥാപനം അനുവദിച്ചിട്ടില്ല.</div>'+btn('vtake','ഈ വിസിറ്റ് ഏറ്റെടുക്കുക'))+visList(i);
@@ -5334,7 +5334,7 @@ let v=l.find(x=>vk(x.inst,x.year,x.n)==U.ivs);if(!v){v=l[0];U.ivs=vk(v.inst,v.ye
 return card('Visit റിപ്പോർട്ടുകൾ',pick('ivs','വിസിറ്റ്',l.map(x=>[vk(x.inst,x.year,x.n),x.year+' · '+vName(x.n)+(x.date?' · '+dmy(x.date):'')])))+visMeta(v,false)+visAcc(v,false)+card('പ്രിൻ്റ്','<div class="mut">ഫോമിന്റെ പ്രിൻ്റ് എടുത്ത് സൂക്ഷിക്കാം.</div>'+btn('vpv','Print Preview',vk(v.inst,v.year,v.n)))}
 const visPermCard=()=>{const ms=D.mufs||[];if(!ms.length||!D.inst.length)return card('Visit Permission','<div class="mut">'+(ms.length?'സ്ഥാപനം ഇല്ല.':'മുഫത്തിഷ് ഇല്ല.')+'</div>');
 if(!ms.some(m=>m.id==U.vpm))U.vpm=ms[0].id;if(!D.inst.some(z=>z.id==U.vpi))U.vpi=D.inst[0].id;
-return card('Visit Permission',`<div class="mut">മുഫത്തിഷിനെയും സ്ഥാപനത്തെയും തിരഞ്ഞെടുത്ത് Assign അമർത്തുക. Remove ചെയ്യുന്നതുവരെ അദ്ദേഹത്തിന്റെ ലോഗിനിൽ ആ സ്ഥാപനം മാത്രം കാണും.</div><div class="row">${pick('vpm','മുഫത്തിഷ്',ms.map(m=>[m.id,m.name]))}${pick('vpi','സ്ഥാപനം',D.inst.map(z=>[z.id,iname(z.id)]))}</div><div class="row">${btn('vpset','Assign')}</div>`+table(['മുഫത്തിഷ്','സ്ഥാപനം',''],ms.map(m=>{const z=D.inst.find(q=>q.id==(m.insts||[])[0]);return[esc(m.name),z?'<b>'+esc(z.name)+'</b>':'<span class="mut">—</span>',z?btn('vpdel','Remove',m.id,'g sm'):'']})))};
+return card('Visit Permission',`<div class="mut">മുഫത്തിഷിനെയും സ്ഥാപനത്തെയും തിരഞ്ഞെടുത്ത് Assign അമർത്തുക. Remove ചെയ്യുന്നതുവരെ അദ്ദേഹത്തിന്റെ ലോഗിനിൽ ആ സ്ഥാപനം മാത്രം കാണും.</div><div class="row">${pick('vpm','മുഫത്തിഷ്',ms.map(m=>[m.id,m.name]))}${pick('vpi','സ്ഥാപനം',D.inst.map(z=>[z.id,iname(z.id)]))}</div><div class="row">${btn('vpset','Assign')}</div>`+table(['മുഫത്തിഷ്','സ്ഥാപനം',''],ms.map(m=>{const z=D.inst.find(q=>q.id==(m.insts||[])[0]);return[esc(m.name),z?'<b>'+esc(iname(z.id))+'</b>':'<span class="mut">—</span>',z?btn('vpdel','Remove',m.id,'g sm'):'']})))};
 function cVisit(){return cVisit0()}
 function cVisit0(){const cy=curYear().name;if(U.vcn!='1'&&U.vcn!='2')U.vcn='1';
 const st0=card('Visit Status ('+cy+')',table(['സ്ഥാപനം','First Visit','Second Visit'],D.inst.map(z=>[esc(iname(z.id)),...['1','2'].map(n=>{const v=D.visits[vk(z.id,cy,n)];return v?(v.st=='sub'?'<span class="ok">Submitted</span> · '+esc(v.byName):'<span class="bad">Pending</span>'):'—'})])));
@@ -5367,7 +5367,7 @@ if(u.type=='inst')return[['Home',mgmt],...head.slice(1),['സിലബസ്',()
 const PCATS={data:'ഡാറ്റ / ഫോം ചേർക്കൽ',att:'ഹാജർ',marks:'മാർക്ക്',subj:'ക്ലാസ് വിഷയങ്ങൾ തിരഞ്ഞെടുക്കൽ'};
 const PGROUPS=[['inst','സ്ഥാപനം (Institution)',['data','subj','att','marks']],['staff','Staff (സദർ മുദരിസ് + അധ്യാപകർ)',['data','att','marks']],['muf','മുഫത്തിഷ്',['data','att','marks']],['board','ബോർഡ് മെമ്പർ',['data','att','marks']],['stu','വിദ്യാർത്ഥികൾ',['data']]];
 const pPeople=g=>g=='inst'?D.inst.map(z=>['inst'+z.id,iname(z.id),z.id]):g=='staff'?D.staff.map(z=>[z.id,z.name+' · '+iname(z.inst),z.id]):g=='board'?D.board.map(z=>[z.id,z.name,z.id]):g=='stu'?D.students.map(z=>[z.id,z.name+' · '+iname(z.inst),z.id]):[];
-const pName=id=>{const z=D.inst.find(x=>'inst'+x.id==id);return z?z.name:(person(id)||D.board.find(b=>b.id==id)||{}).name||id};
+const pName=id=>{const z=D.inst.find(x=>'inst'+x.id==id);return z?iname(z.id):(person(id)||D.board.find(b=>b.id==id)||{}).name||id};
 const PB_ITEMS=[
   {k:'half',st:'s',ex:'Half-Yearly Exam'},
   {k:'annual',st:'s',ex:'Annual Exam'},
@@ -5433,7 +5433,7 @@ let top=yearBar();setBadge();
 const ybh=yearBar0(),curNav=app.querySelector(':scope>nav.tabs'),curCont=app.querySelector(':scope>.cont'),curYr=app.querySelector(':scope>#yrslot'),sameShell=app.classList.contains('shell')&&curNav&&curCont&&curYr&&U.user===window.__nu&&curNav.querySelectorAll('button').length===l.length;if(sameShell){if(curYr.innerHTML!==ybh)curYr.innerHTML=ybh;const og=app.querySelector(':scope>#gatebar');if(og)og.remove();[...curNav.querySelectorAll('button')].forEach((b,n)=>{const wantCls=n==U.tab?'':'g',wantTxt=tEn(l[n][0])+(n==ci&&k?' ('+k+')':'');b.className=wantCls;b.dataset.x=String(n);if(b.textContent.trim()!==wantTxt){b.textContent=wantTxt;b.classList.remove('hasic')}});curCont.innerHTML=top+body}else{const sls=[...app.querySelectorAll('nav.tabs')].map(n=>n.scrollLeft);app.innerHTML=`<div id="yrslot">${ybh}</div><nav class="tabs">${l.map((t,n)=>btn('tab',tEn(t[0])+(n==ci&&k?' ('+k+')':''),n,n==U.tab?'':'g')).join('')}</nav><div class="cont">${top}${body}</div>`;app.classList.add('shell');app.querySelectorAll('nav.tabs').forEach((n,i)=>{n.scrollLeft=sls[i]||0})}gateUI();if(U.user&&['teacher','head'].includes(U.user.type))$('app').querySelectorAll('button[data-a=ask]').forEach(b=>b.remove());addIcons();postRender();const hk=U.pg.length?'pg':[U.user.type,U.user.id||U.user.inst||'',U.tab].join('|');if(window.__hk!==hk){const was=window.__hk;window.__hk=hk;if(!U.tab&&!U.pg.length&&was!=='pg')riseHome()}}
 function login(id,quick){let u;const z=D.inst.find(i=>'inst'+i.id==id);
 if(D.blocked[id])return say('ഈ അക്കൗണ്ട് തടഞ്ഞിരിക്കുന്നു.');if(quick&&D.pins[id])return say('ഈ അക്കൗണ്ടിൻ്റെ PIN മാറ്റിയിട്ടുണ്ട്. ID-യും PIN-ഉം ടൈപ്പ് ചെയ്യുക.');
-if(id=='ctl')u={type:'ctl',id:'ctl',name:'കൺട്രോളർ',inst:'A'};else if(D.ctls.some(c=>c.id==id)){const c=D.ctls.find(c=>c.id==id);u={type:'ctl',id,name:c.name,inst:'A'}}else if(D.board.some(b=>b.id==id)){const bm=D.board.find(b=>b.id==id);u={type:'board',id,name:bm.name}}else if(z)u={type:'inst',inst:z.id,name:z.name};else if((D.mufs||[]).some(m=>m.id==id))u={type:'exam',id,name:D.mufs.find(m=>m.id==id).name};
+if(id=='ctl')u={type:'ctl',id:'ctl',name:'കൺട്രോളർ',inst:'A'};else if(D.ctls.some(c=>c.id==id)){const c=D.ctls.find(c=>c.id==id);u={type:'ctl',id,name:c.name,inst:'A'}}else if(D.board.some(b=>b.id==id)){const bm=D.board.find(b=>b.id==id);u={type:'board',id,name:bm.name}}else if(z)u={type:'inst',inst:z.id,name:iname(z.id)};else if((D.mufs||[]).some(m=>m.id==id))u={type:'exam',id,name:D.mufs.find(m=>m.id==id).name};
 else if(sf(id)){const s=sf(id);if(s.status!='active')return say('ഈ അക്കൗണ്ട് നിലവിലില്ല.');if(s.role=='office')return say('ഓഫീസ് സ്റ്റാഫിന് ലോഗിൻ ഇല്ല.');u={type:s.role,id,inst:s.inst,name:s.name}}
 else if(stu(id)){if(!studentAccessOpen(stu(id)))return say('ഈ വിദ്യാർത്ഥിയുടെ വിഭാഗത്തിൽ ഇപ്പോൾ ഒരു പരീക്ഷാ ലോഗിനും കൺട്രോളർ തുറന്നിട്ടില്ല.');u={type:'student',id,name:stu(id).name}}
 else return say('ഈ ID കണ്ടെത്തിയില്ല.');
@@ -5558,7 +5558,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:339,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V339_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:340,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V340_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -5592,7 +5592,7 @@ U.yn=null;U.m=ensureM(U.m);save();say('പുതിയ വർഷം തുടങ
 logout:()=>askOK('ലോഗൗട്ട് ചെയ്യണോ?',()=>{viewYear('cur');U.user=null;U.lt='normal';U.pg=[];__lastRootBack=0;window.__hd=0;try{window.history.replaceState({irfLogin:true},'')}catch(e){}render()}),
 iedit:()=>{if(!canEd())return;U.ie=true;U.ia=false;render()},inew:()=>{U.ia=true;U.ie=false;render();go('inew')},icancel:()=>{U.ie=U.ia=false;render();scrollTo(0,0)},
 isave:()=>{if(!canEd())return;if(!boss()&&!scoped())return;const z=D.inst.find(i=>i.id==myInst()),o=readInst();if(!document.getElementById('ic1'))o.cls=[...(z.cls||[])];if(!o.name)return say('സ്ഥാപനത്തിൻ്റെ പേര് വേണം.');if(o.pin&&!/^\d{6}$/.test(String(o.pin).replace(/\s/g,'')))return say('പിൻകോഡ് കൃത്യം 6 അക്കം ആയിരിക്കണം.');if(o.pin)o.pin=String(o.pin).replace(/\s/g,'');if(!mailOk(String(o.email).trim()))return say('ഇമെയിൽ ID നിർബന്ധം (ഇതാണ് ലോഗിൻ യൂസർ നെയിം).');if(!phOk(o.phone))return say('ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം) (ഇതാണ് ആദ്യ പാസ്‌വേഡ്).');if(COM.some(([k])=>o.com[k]?.p&&!phOk(o.com[k].p)))return say('ഭാരവാഹികളുടെ ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');o.email=String(o.email).trim().toLowerCase();if(mailUsed(o.email,'inst'+z.id))return say('ഈ ഇമെയിൽ നേരത്തെ ഉപയോഗത്തിലുണ്ട്.');if(!o.types.length)return say('ശരീഅത്ത് / ഹിഫ്ള് — ഒരു വിഭാഗമെങ്കിലും തിരഞ്ഞെടുക്കുക.');if(o.types.includes('shariat')&&!o.cls.length)return say('ശരീഅത്തിന് കുറഞ്ഞത് ഒരു ക്ലാസ് വേണം.');if(!o.types.includes('shariat')&&act(D.students).some(s=>!isH(s)&&s.inst==z.id))return say('ശരീഅത്ത് വിദ്യാർത്ഥികൾ ഉള്ളതിനാൽ ആ വിഭാഗം നീക്കാൻ കഴിയില്ല.');if(!o.types.includes('hifz')&&act(D.students).some(s=>isH(s)&&s.inst==z.id))return say('ഹിഫ്ള് വിദ്യാർത്ഥികൾ ഉള്ളതിനാൽ ആ വിഭാഗം നീക്കാൻ കഴിയില്ല.');if(act(D.students).some(s=>!isH(s)&&s.inst==z.id&&!o.cls.includes(s.cls)))return say('കുട്ടികളുള്ള ക്ലാസ് നീക്കാൻ കഴിയില്ല.');
-const ch=(l,a,b)=>{if(String(a??'')!==String(b??''))log(z.id+' സ്ഥാപനം തിരുത്തൽ, '+l,a,b)};IF.forEach(([k,l,t])=>ch(l,t=='date'?dmy(z[k]):z[k],t=='date'?dmy(o[k]):o[k]));ch('ക്ലാസുകൾ',z.cls.join(', '),o.cls.join(', '));ch('വിഭാഗങ്ങൾ',(z.types||[]).join(', '),o.types.join(', '));COM.forEach(([k,l])=>ch(l,Object.values(z.com?.[k]||{}).join(', '),Object.values(o.com[k]).join(', ')));Object.assign(z,o);if(U.user.type=='inst')U.user.name=z.name;U.ie=false;save();say('Saved.');render();scrollTo(0,0)},
+const ch=(l,a,b)=>{if(String(a??'')!==String(b??''))log(z.id+' സ്ഥാപനം തിരുത്തൽ, '+l,a,b)};IF.forEach(([k,l,t])=>ch(l,t=='date'?dmy(z[k]):z[k],t=='date'?dmy(o[k]):o[k]));ch('ക്ലാസുകൾ',z.cls.join(', '),o.cls.join(', '));ch('വിഭാഗങ്ങൾ',(z.types||[]).join(', '),o.types.join(', '));COM.forEach(([k,l])=>ch(l,Object.values(z.com?.[k]||{}).join(', '),Object.values(o.com[k]).join(', ')));Object.assign(z,o);if(U.user.type=='inst')U.user.name=iname(z.id);U.ie=false;save();say('Saved.');render();scrollTo(0,0)},
 iadd:()=>{if(!canCtl())return;const o=readInst();if(!o.name)return say('സ്ഥാപനത്തിൻ്റെ പേര് വേണം.');if(o.pin&&!/^\d{6}$/.test(String(o.pin).replace(/\s/g,'')))return say('പിൻകോഡ് കൃത്യം 6 അക്കം ആയിരിക്കണം.');if(o.pin)o.pin=String(o.pin).replace(/\s/g,'');if(!mailOk(String(o.email).trim()))return say('ഇമെയിൽ ID നിർബന്ധം (ഇതാണ് ലോഗിൻ യൂസർ നെയിം).');if(!phOk(o.phone))return say('ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം) (ഇതാണ് ആദ്യ പാസ്‌വേഡ്).');if(COM.some(([k])=>o.com[k]?.p&&!phOk(o.com[k].p)))return say('ഭാരവാഹികളുടെ ഫോൺ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');o.email=String(o.email).trim().toLowerCase();if(mailUsed(o.email))return say('ഈ ഇമെയിൽ നേരത്തെ ഉപയോഗത്തിലുണ്ട്.');if(!o.types.length)return say('ശരീഅത്ത് / ഹിഫ്ള് — ഒരു വിഭാഗമെങ്കിലും തിരഞ്ഞെടുക്കുക.');if(o.types.includes('shariat')&&!o.cls.length)return say('ശരീഅത്തിന് കുറഞ്ഞത് ഒരു ക്ലാസ് വേണം.');o.reg=String(o.reg||'').trim();if(!o.reg)return say('അഫിലിയേഷൻ നമ്പർ നിർബന്ധമാണ് (ഇതാണ് സ്ഥാപനത്തിന്റെ ID).');if(!/^[A-Za-z0-9_-]+$/.test(o.reg))return say('അഫിലിയേഷൻ നമ്പറിൽ അക്ഷരങ്ങളും നമ്പറുകളും മാത്രം ഉപയോഗിക്കുക (ഉദാ: IEB2026001).');if(D.inst.some(i=>String(i.id||'').toLowerCase()==o.reg.toLowerCase()))return say('ഈ അഫിലിയേഷൻ നമ്പർ (ID) നേരത്തെ ഉപയോഗത്തിലുണ്ട്.');const id=o.reg;D.inst.push({id,...o});log(id+' പുതിയ സ്ഥാപനം',null,o.name);U.ci=id;U.ia=false;save();say('ചേർത്തു: ID '+id+' (ലോഗിൻ: ഇമെയിൽ). സദർ മുദരിസിനെ സ്റ്റാഫിൽ ചേർക്കുക.');render();scrollTo(0,0)},
 pin:x=>{if(!canCtl()||(isCtlId(x)&&!isMain()))return;const v=V('ap_'+x);if(stu(x))return say('വിദ്യാർത്ഥികൾക്ക് PIN ഇല്ല; ജനനത്തീയതിയാണ് ഉപയോഗിക്കുന്നത്.');if(!/^\d{4}$/.test(v))return say('4 അക്ക PIN വേണം.');D.pins[x]=v;log('കൺട്രോളർ PIN മാറ്റി',null,x);save();say('PIN മാറ്റി.');render()},
 block:x=>{if(!canCtl()||(isCtlId(x)&&!isMain()))return;if(x=='ctl')return say('കൺട്രോളർ അക്കൗണ്ട് തടയാൻ കഴിയില്ല.');D.blocked[x]=!D.blocked[x];log('കൺട്രോളർ അക്കൗണ്ട് '+x,null,D.blocked[x]?'തടഞ്ഞു':'അനുവദിച്ചു');save();render()},
@@ -5680,7 +5680,7 @@ divmv:x=>{const i=myInst(),c=+U.dvc;if(!i||!divOn(i,c)||!clsEd()||!['A','B'].inc
 vtake:()=>{if(U.user.type!='exam')return;const me=D.mufs.find(m=>m.id==uid()),v=D.visits[vk(U.vi,U.vsy,U.vn)];if(!me||!(me.insts||[]).includes(U.vi)||!v||v.st=='sub')return;if((D.mufs.find(q=>q.id==v.by)?.insts||[]).includes(U.vi))return;log(U.vi+' വിസിറ്റ് ഏറ്റെടുത്തു',v.byName,U.user.name);v.by=uid();v.byName=U.user.name;save();render()}, vstart:()=>{if(U.user.type!='exam')return;const me=D.mufs.find(m=>m.id==uid());if(!me||!(me.insts||[]).includes(U.vi))return;const y=curYear().name,k=vk(U.vi,y,U.vn);if(D.visits[k])return;D.visits[k]={inst:U.vi,year:y,n:+U.vn,by:uid(),byName:U.user.name,date:isoToday(),time:new Date().toTimeString().slice(0,5),others:'',d:visAuto(U.vi),sk:vSKnow(U.vi),cl:vClNow(U.vi),st:'draft'};log(U.vi+' വിസിറ്റ് തുടങ്ങി ('+U.user.name+')',null,vName(U.vn));save();render()},
 vrefresh:()=>{const v=D.visits[U.vedk];if(!v||v.by!=uid()||v.st!='draft')return;const o=visAuto(v.inst),cut=v.date||isoToday(),sy=vSylCalc(v.inst,cut);v.cl=vClNow(v.inst);Object.keys(o).forEach(k=>{if(/^(cl\d+[AB]?_0|st\d_0|sx_|sd5|sh5|hmc|hsc|ix(9|10|11|12|13))$/.test(k))v.d[k]=o[k]});vClNow(v.inst).forEach(c=>{if(sy[c]!=null)v.d['cl'+c+'_3']=String(sy[c])});if(sy.all!=null)v.d.ix6=String(sy.all);save();say('പുതുക്കി ('+(sy.months||'സിലബസ് കണക്കില്ല')+').');render()},vsubask:()=>{const v=D.visits[U.vedk];if(!v||v.by!=uid()||v.st!='draft')return;if(!v.date||!v.time)return say('തീയതിയും സമയവും ചേർക്കുക.');askOK('വിസിറ്റ് റിപ്പോർട്ട് Submit ചെയ്യട്ടെ? Submit ചെയ്താൽ പിന്നെ തിരുത്താൻ കഴിയില്ല.',()=>A.vsubyes(),'Cancel')},vsubno:()=>{U.vcf=false;render()},
 vsubyes:()=>{const v=D.visits[U.vedk];if(!v||v.by!=uid()||v.st!='draft')return;if(!v.date||!v.time)return say('തീയതിയും സമയവും ചേർക്കുക.');v.st='sub';v.subAt=new Date().toISOString();U.vcf=false;log(v.inst+' വിസിറ്റ് Submit ചെയ്തു ('+v.byName+')',null,vName(v.n)+' '+v.year);save();say('Submit ചെയ്തു.');render()},
-vpset:()=>{if(!canCtl())return;const m=D.mufs.find(q=>q.id==U.vpm),z=D.inst.find(q=>q.id==U.vpi);if(!m||!z)return;m.insts=[z.id];log('മുഫത്തിഷ് '+m.name+' · സ്ഥാപനം അനുവദിച്ചു',null,z.name);save();say(m.name+' → '+z.name);render()}, vpdel:x=>{if(!canCtl())return;const m=D.mufs.find(q=>q.id==x);if(!m)return;m.insts=[];log('മുഫത്തിഷ് '+m.name+' · സ്ഥാപന അനുമതി നീക്കി',null,'');save();say('നീക്കി.');render()}, pvx:()=>{const p=$('pv');if(p){if(window.__previewHist&&window.__hd>0){try{window.history.back();return}catch(e){}}if(matchMedia('(prefers-reduced-motion:reduce)').matches){p.remove()}else{p.classList.add('pvout');setTimeout(()=>p.remove(),240)}window.__previewHist=false}},
+vpset:()=>{if(!canCtl())return;const m=D.mufs.find(q=>q.id==U.vpm),z=D.inst.find(q=>q.id==U.vpi);if(!m||!z)return;m.insts=[z.id];log('മുഫത്തിഷ് '+m.name+' · സ്ഥാപനം അനുവദിച്ചു',null,iname(z.id));save();say(m.name+' → '+iname(z.id));render()}, vpdel:x=>{if(!canCtl())return;const m=D.mufs.find(q=>q.id==x);if(!m)return;m.insts=[];log('മുഫത്തിഷ് '+m.name+' · സ്ഥാപന അനുമതി നീക്കി',null,'');save();say('നീക്കി.');render()}, pvx:()=>{const p=$('pv');if(p){if(window.__previewHist&&window.__hd>0){try{window.history.back();return}catch(e){}}if(matchMedia('(prefers-reduced-motion:reduce)').matches){p.remove()}else{p.classList.add('pvout');setTimeout(()=>p.remove(),240)}window.__previewHist=false}},
 saccess:x=>{if(!canCtl()||!D.saccess||!(x in D.saccess))return;D.saccess[x]=!D.saccess[x];const t=STU_EXAMS.find(z=>z[0]==x)?.[1]||x;log('വിദ്യാർത്ഥി ലോഗിൻ: '+t,null,D.saccess[x]?'തുറന്നു':'അടച്ചു');save();say(t+(D.saccess[x]?' ലോഗിൻ തുറന്നു.':' ലോഗിൻ അടച്ചു.'));render()},
 monthsw:x=>{if(!canCtl()||!MONTHS.includes(x))return;D.monthOpen[x]=!D.monthOpen[x];log(x+' മാസ അപ്ഡേറ്റ് അനുമതി',null,D.monthOpen[x]?'തുറന്നു':'അടച്ചു');save();say(x+(D.monthOpen[x]?' മാസ അപ്ഡേറ്റ് തുറന്നു.':' മാസ അപ്ഡേറ്റ് അടച്ചു.'));render()},
 attperm:x=>{if(!canCtl())return;const [i,m,h]=String(x).split('|'),k=sKey(i,m,h=='h'?'h':'s');if(!D.sent?.[k])return say('ആദ്യം സ്ഥാപനം മാസ റിപ്പോർട്ട് Submit ചെയ്യണം.');D.attEditOpen=D.attEditOpen||{};D.attEditOpen[k]=!D.attEditOpen[k];log(i+' · '+m+' ഹാജർ തിരുത്തൽ അനുമതി',D.attEditOpen[k]?'അടച്ചു':'തുറന്നു',D.attEditOpen[k]?'തുറന്നു':'അടച്ചു');save();say(D.attEditOpen[k]?'തിരുത്തൽ അനുമതി നൽകി.':'തിരുത്തൽ അനുമതി പിൻവലിച്ചു.');render()},
@@ -5801,7 +5801,7 @@ let nm='',t='m',autoNm=false;if(!kb)return say('കിതാബിന്റെ �
 if(sid=='new'){nm=kb;t=V('ant')=='o'?'o':'m';if(nm.includes('|'))return say('കിതാബിന്റെ പേരിൽ | വേണ്ട.');if(names.includes(nm))return say('ഈ പേരിൽ വിഷയം ഉണ്ട്.')}else{const cur=subName(c,sid);if(cur==sid)return say('സബക്ക് തിരഞ്ഞെടുക്കുക.');if(sbPh(cur)){if(kb.includes('|'))return say('കിതാബിന്റെ പേരിൽ | വേണ്ട.');if(names.filter(x=>x!=cur).includes(kb))return say('ഈ പേരിൽ വിഷയം ഉണ്ട്.');autoNm=true}}
 if(!(p>0&&p<=2000))return say('പീരീഡ് എണ്ണം ചേർക്കുക.');
 if(sid=='new'){sid=addSubject(c,nm,t);log('കൺട്രോളർ സബക്ക് ചേർത്തു, ക്ലാസ് '+c,null,subName(c,sid)+(t=='m'?' (നിർബന്ധം)':' (ഓപ്ഷണൽ)'))}else if(autoNm){const old=subName(c,sid);renameSub(c,sid,kb);log('കൺട്രോളർ വിഷയം പേര് നൽകി, ക്ലാസ് '+c,old,kb)}
-D.asyl.push({id:++D.seq,cls:c,sid,sb:sOrd(c,sid)+1,kitab:kb,from:V('af'),to:V('at'),p});U.asbSel=sid;save();say(autoNm?'കിതാബിന്റെ പേര് സബക്കിന് നൽകി; വാർഷിക സിലബസ് വരി ചേർത്തു.':'വാർഷിക സിലബസ് വരി ചേർത്തു.');render()},delasyl:x=>{if(!canCtl())return;D.asyl=D.asyl.filter(z=>z.id!=+x);save();render()},admopen:()=>{if(!canCtl())return;const v=U.admi||'all',l=v=='all'?D.inst:D.inst.filter(z=>z.id==v);if(!l.length)return;D.admperm=D.admperm||{};l.forEach(z=>D.admperm[z.id]=true);const nm=v=='all'?'എല്ലാ സ്ഥാപനങ്ങളും':l[0].name;log('അധ്യാപകർക്ക് അഡ്മിഷൻ അനുമതി · '+nm,null,'തുറന്നു');save();say(nm+': അഡ്മിഷൻ അനുമതി തുറന്നു.');render()},
+D.asyl.push({id:++D.seq,cls:c,sid,sb:sOrd(c,sid)+1,kitab:kb,from:V('af'),to:V('at'),p});U.asbSel=sid;save();say(autoNm?'കിതാബിന്റെ പേര് സബക്കിന് നൽകി; വാർഷിക സിലബസ് വരി ചേർത്തു.':'വാർഷിക സിലബസ് വരി ചേർത്തു.');render()},delasyl:x=>{if(!canCtl())return;D.asyl=D.asyl.filter(z=>z.id!=+x);save();render()},admopen:()=>{if(!canCtl())return;const v=U.admi||'all',l=v=='all'?D.inst:D.inst.filter(z=>z.id==v);if(!l.length)return;D.admperm=D.admperm||{};l.forEach(z=>D.admperm[z.id]=true);const nm=v=='all'?'എല്ലാ സ്ഥാപനങ്ങളും':iname(l[0].id);log('അധ്യാപകർക്ക് അഡ്മിഷൻ അനുമതി · '+nm,null,'തുറന്നു');save();say(nm+': അഡ്മിഷൻ അനുമതി തുറന്നു.');render()},
 admclose:x=>{if(!canCtl())return;D.admperm=D.admperm||{};const nm=x=='all'?'എല്ലാ സ്ഥാപനങ്ങളും':iname(x);if(x=='all')D.admperm={};else delete D.admperm[x];log('അധ്യാപകർക്ക് അഡ്മിഷൻ അനുമതി · '+nm,null,'അടച്ചു');save();say(nm+': അഡ്മിഷൻ അനുമതി അടച്ചു.');render()},
 tadm:()=>{if(!isTch()||!admOK(U.user.inst)||U.vy)return;const t=U.pg[U.pg.length-1];t&&t.p=='tadm'||push({p:'tadm'})},
 circ:()=>{if(!V('ct'))return say('വിഷയം ചേർക്കുക.');let cu=String(V('cu')||'').trim();D.circ.unshift({id:++D.seq,t:V('ct'),url:cu});save();U.circAdd=false;render()},
@@ -7019,7 +7019,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v339-firebase-bridge">
+<script id="v340-firebase-bridge">
 (function(){
 'use strict';
 
@@ -7225,7 +7225,7 @@ function buildSaveOps(){
   const allInst=(D.inst||[]).filter(z=>z&&z.id);
   const instIds=new Set(allInst.map(z=>z.id));
   const instNameToId=new Map();
-  allInst.forEach(z=>{if(z.name)instNameToId.set(z.name,z.id)});
+  allInst.forEach(z=>{if(z.name)instNameToId.set(z.name,z.id);if(z.short)instNameToId.set(z.short,z.id)});
 
   const targetInsts=isCtlRole?allInst:(isInstStaffRole?allInst.filter(z=>z.id===myInst):(isExamRole?allInst:[]));
   const seenInst=new Set();
@@ -10395,7 +10395,7 @@ window.render=render=function(){
 };
 window._draftCaptureNow=()=>{const k=_activeDraftKey();if(k)_captureFormDraft(k);};
 window.irfCloud={
-  version:339,
+  version:340,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -10406,7 +10406,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v339-splash-script">
+<script id="v340-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
