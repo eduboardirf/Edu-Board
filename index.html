@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v342-splash-style">
+<style id="v343-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v342-upload-style">
+<style id="v343-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v342-crop-style">
+<style id="v343-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v342-polish-style">
+<style id="v343-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v342-slots-style">
+<style id="v343-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .dslot{
   border:1px solid #c9daf5;border-radius:13px;padding:10px 12px;background:#f8fbff;
@@ -753,7 +753,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v342-com2-style">
+<style id="v343-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -809,7 +809,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v342-addr-lock-style">
+<style id="v343-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -838,7 +838,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v342-qdet-style">
+<style id="v343-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4733,7 +4733,7 @@ n==1&&['email','ഇ-മെയിൽ വിലാസം','Email ID',esc(fdv(x,'em
 n>1&&['relEdu','മത വിദ്യാഭ്യാസം','Religious Education',esc(fdv(x,'relEdu'))],
 n>1&&['worldEdu','ഭൗതിക വിദ്യാഭ്യാസം','Worldly Education',esc(fdv(x,'worldEdu'))],
 ['ids','IDS മേഖല & മെമ്പർഷിപ്പ് നമ്പർ','IDS Mekhala & Membership Number',esc(fdv(x,'ids'))],
-n==2&&['social','സോഷ്യൽ വർക്കിലെ സേവന പരിചയം (മേഖലയും കാലാവധിയും)','Experience in Social Work – Field & Duration',esc(fdv(x,'social'))],
+n==2&&['social','സോഷ്യൽ വർക്കിലെ സേവന പരിചയം<br>(മേഖലയും കാലാവധിയും)','Experience in Social Work – Field & Duration',esc(fdv(x,'social'))],
 n==3&&['prev','മുൻപ് സേവനം അനുഷ്ഠിച്ച സ്ഥാപനങ്ങളുടെ വിവരങ്ങൾ','Details of Previously Worked Institutions',esc(fdv(x,'prev'))]].filter(Boolean)}
 function qTables(x){const g=k=>esc(fdv(x,k));return{
 rel:[['യോഗ്യത','സ്ഥാപനം / കോളേജ്','പാസ്സായ വർഷം'],...RQ.map(([k,l])=>[l+(k=='orq'&&g('rq_orq_n')?': '+g('rq_orq_n'):''),g('rq_'+k+'_i'),g('rq_'+k+'_y')])],
@@ -4779,10 +4779,10 @@ async function sheetPages(x){ensureCss();try{await document.fonts.ready}catch(e)
 const T={1:'സ്റ്റാഫ് വിവര ശേഖരണ ഫോം',2:'മാനേജ്മെൻ്റ് വിവര ശേഖരണ ഫോം',3:'സ്റ്റാഫ് വിവര ശേഖരണ ഫോം'}[n];
 const B=[`<div class="hdr"><div class="badge">FORM-${n}</div><img class="hdr-plogo" src="${APPLOGO}" alt=""/><img class="ar" src="${HDRIMG}"/><div class="ttl">${T}</div></div>`,
 `<div class="top"><div class="tl"><div class="inm">സ്ഥാപനത്തിൻ്റെ പേര് / <b>${esc(z?z.name:'')}</b></div><div class="sec">1. വ്യക്തിഗത വിവരങ്ങൾ</div></div><div class="phs">${x.photo?`<img src="${x.photo}"/>`:'PHOTO'}</div></div>`];
-formRows(x).forEach((r,idx)=>{const bt=idx===0?'':' style="border-top:0"';B.push(`<table class="r"><tr><td class="k"${bt}>${r[1]}</td><td class="v"${bt}>${r[3]||'&#160;'}</td></tr></table>`)});
+formRows(x).forEach((r,idx)=>{const bt=idx===0?'':';border-top:0';B.push(`<table class="r" style="width:100%;border-collapse:collapse;table-layout:fixed;margin:0"><tr><td class="k" style="width:38%;border:1px solid #666;padding:4px 8px;line-height:1.48;vertical-align:top;white-space:normal;overflow-wrap:break-word;word-wrap:break-word;box-sizing:border-box${bt}">${r[1]}</td><td class="v" style="width:62%;border:1px solid #666;padding:4px 8px;line-height:1.48;vertical-align:top;font-weight:700;white-space:pre-wrap;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;box-sizing:border-box${bt}">${r[3]||'&#160;'}</td></tr></table>`)});
 if(n==1){const t=qTables(x),ex=t.exp.slice(1).filter(c=>c.some(Boolean));
 B.push('<div class="sec">2. വിദ്യാഭ്യാസ യോഗ്യതകൾ – മതപരം</div>'+gt(t.rel[0],t.rel.slice(1)),'<div class="sec">ഭൗതികം (SSLC മുതൽ മുകളിലേക്കുള്ള യോഗ്യതകൾ)</div>'+gt(t.wor[0],t.wor.slice(1)),'<div class="sec">3. മുൻകാല പ്രവൃത്തിപരിചയം</div>'+gt(t.exp[0],ex.length?ex:[['','','',''],['','','','']]),'<div class="sec">4. മറ്റ് വിവരങ്ങൾ</div>'+`<div class="ln">അറിയാവുന്ന ഭാഷകൾ: <b>${esc(fdv(x,'lang'))}</b></div><div class="ln">കമ്പ്യൂട്ടർ പരിജ്ഞാനം: <b>${esc(fdv(x,'comp'))}</b></div>`)}
-B.push(`<div class="decl"><i>${DECL}</i><div class="sg">പേര്: <b>${esc(x.name)}</b><br/><br/>ഒപ്പ്:</div><div class="pl">സ്ഥലം:<br/>തീയതി:</div></div>`);
+B.push(`<div class="decl" style="box-sizing:border-box;width:100%;padding:0 18px;margin-top:10px;line-height:1.58;white-space:normal;overflow-wrap:break-word;word-wrap:break-word"><i>${DECL}</i><div class="sg">പേര്: <b>${esc(x.name)}</b><br/><br/>ഒപ്പ്:</div><div class="pl">സ്ഥലം:<br/>തീയതി:</div></div>`);
 return paginate(B)}
 async function paginate(B){try{await document.fonts.ready}catch(_){}const m=document.createElement('div');m.className='msr';m.style.cssText='position:fixed;left:-9999px;top:0;width:'+CW+'px;box-sizing:border-box';m.innerHTML=B.map(b=>`<div>${b}</div>`).join('');document.body.appendChild(m);
 await new Promise(r=>setTimeout(r,60));const hs=[...m.children].map(c=>c.getBoundingClientRect().height);m.remove();
@@ -5576,7 +5576,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:342,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V342_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:343,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V343_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -7037,7 +7037,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v342-firebase-bridge">
+<script id="v343-firebase-bridge">
 (function(){
 'use strict';
 
@@ -10413,7 +10413,7 @@ window.render=render=function(){
 };
 window._draftCaptureNow=()=>{const k=_activeDraftKey();if(k)_captureFormDraft(k);};
 window.irfCloud={
-  version:342,
+  version:343,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -10424,7 +10424,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v342-splash-script">
+<script id="v343-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
