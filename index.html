@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v397-splash-style">
+<style id="v401-splash-style">
 html.irf-splashing,body.irf-splashing{overflow:hidden!important}
 #irfSplash{
   position:fixed;top:0;right:0;bottom:0;left:0;inset:0;z-index:200000!important;overflow:hidden;
@@ -606,7 +606,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v397-upload-style">
+<style id="v401-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -637,7 +637,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v397-crop-style">
+<style id="v401-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -708,7 +708,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v397-polish-style">
+<style id="v401-polish-style">
 .oth-mx{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .oth-mx table{width:100%;border-collapse:collapse;table-layout:auto;margin:0}
 .oth-mx th,.oth-mx td{border-bottom:1px solid #dbe6f6;padding:7px 4px;text-align:center;vertical-align:middle;font-size:12.5px}
@@ -775,7 +775,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v397-slots-style">
+<style id="v401-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
@@ -959,7 +959,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v397-com2-style">
+<style id="v401-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -1015,7 +1015,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v397-addr-lock-style">
+<style id="v401-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -1044,7 +1044,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v397-qdet-style">
+<style id="v401-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -1216,7 +1216,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
 }
 #app .draft-clr:hover,.draft-clr:hover{background:#fef2f2 !important}
 </style>
-<style id="v397-othmx-fix">
+<style id="v401-othmx-fix">
 #app .oth-mx{display:block;width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box}
 #app .oth-mx table{width:100%!important;min-width:0!important;border-collapse:collapse!important;table-layout:fixed!important;margin:0!important}
 #app .oth-mx col.omx-ci{width:28%}
@@ -4949,7 +4949,7 @@ function attSendCard(st){st=st=='h'?'h':'s';const i=U.user.inst;U.cx=U.cx||{};co
 return `<div class="sbk att-send${open?' on':''}"><button class="tile sbkh" data-a="attcx" data-x="${ok}" aria-expanded="${open}"><div><b>Attendance Submit · ${nm}</b><div class="mut">${sent?'ഈ മാസത്തെ റിപ്പോർട്ട് Submit ചെയ്തു':ready?'റിപ്പോർട്ട് Submit ചെയ്യാൻ തയ്യാറാണ്':'ഹാജർ രേഖപ്പെടുത്തൽ പൂർത്തിയാക്കുക'}</div></div><span class="chev">›</span></button><div class="subrow"><button data-a="send" data-x="${st}"${ready&&!sent&&D.monthOpen?.[U.m]?'':' disabled'}>${sent?'Submitted':'Submit'}</button></div>${open?`<div class="cxbody">${st=='s'?attStatus():''}${!ready?`<div class="note">${st=='h'?'ഹിഫ്ള് വിദ്യാർത്ഥികളുടെ ഹാജർ, ക്ലാസ് രേഖകൾ, ഹോസ്റ്റൽ ഹാജർ എന്നിവ പൂർത്തിയാക്കിയിട്ടില്ല.':'എല്ലാ ക്ലാസുകളുടെയും വിഷയങ്ങളുടെയും ഹോസ്റ്റൽ ഹാജറിന്റെയും ആവശ്യമായ രേഖകൾ പൂർത്തിയാക്കിയിട്ടില്ല.'}</div>`:''}${sent?'<div class="mut">ഈ മാസത്തെ '+nm+' റിപ്പോർട്ട് ബോർഡിനും കൺട്രോളർക്കും Submit ചെയ്തു. വീണ്ടും Submit ചെയ്യാനാവില്ല; തിരുത്താൻ കൺട്രോളറുടെ അനുമതി ആവശ്യമാണ്.</div>':'<div class="mut">Submit അമർത്തുമ്പോൾ '+nm+' റിപ്പോർട്ട് ബോർഡിനും കൺട്രോളർക്കും പോകും.</div>'}</div>`:''}</div>`}
 function tAtt(){const i=U.user.inst,sp=hasS(i),hp=hasH(i),seg=attSeg(),YS=seg=='h'?'h':'s';if(!U.m||!YM(YS).includes(U.m))U.m=YM(YS).find(z=>D.monthOpen?.[z])||YM(YS)[0]||defM();U.cx=U.cx||{};const sh=seg=='s';
 let content='';
-if(sh){const z=D.inst.find(x=>x.id==i),classes=[...(z?.cls||[])].sort((a,b)=>b-a);content=classes.map(c=>{const key='att-class-'+c,on=!!U.cx[key],subsList=subs(i,c),students=act(D.students).filter(s=>!isH(s)&&s.inst==i&&s.cls==c);let inner=on?hostelAttForClass(c):'';if(on){inner+=subsList.map(sub=>{const sk='att-sub-'+c+'-'+sub.id,so=!!U.cx[sk],ck=i+'|'+c+'|'+sub.id,kpd=D.kpend?.[ck],kcur=kIdx(i,c,sub.id,U.m),kflag=kpd&&kpd.idx==kcur&&(D.kcur?.[ck]||0)==kpd.idx;if(so)U.sub=c+'|'+sub.id;return `<div class="sbk att-sub${so?' on':''}"><button class="tile sbkh" data-a="attcx" data-x="${sk}" aria-expanded="${so}"><div><b>${esc(kAt(i,c,sub.id,U.m)?.kitab||sub.name)}</b><div class="mut">${kAt(i,c,sub.id,U.m)?esc(sub.name)+' · ':''}${sub.mand?'നിർബന്ധ വിഷയം':sub.ctl?'ഓപ്ഷണൽ വിഷയം':'അധിക വിഷയം'}${kflag?' · <span class="bad">⚠ കിതാബ് തീർന്നിട്ടില്ല</span>':''}</div></div><span class="chev">›</span></button>${so?`<div class="cxbody">${tAttS()}</div>`:''}</div>`}).join('')};return `<div class="sbk${on?' on':''}"><button class="tile sbkh" data-a="attcx" data-x="${key}" aria-expanded="${on}"><div><b>ക്ലാസ് ${c}</b><div class="mut">${students.length} വിദ്യാർത്ഥികൾ · ${subsList.length} വിഷയങ്ങൾ</div></div><span class="chev">›</span></button>${on?`<div class="cxbody">${inner}</div>`:''}</div>`}).join('');content=card('ശരീഅത്ത്',content||'<div class="mut">ക്ലാസുകൾ ലഭ്യമല്ല.</div>')}
+if(sh){const z=D.inst.find(x=>x.id==i),classes=[...(z?.cls||[])].sort((a,b)=>b-a);content=classes.map(c=>{const key='att-class-'+c,on=!!U.cx[key],subsList=subs(i,c),students=act(D.students).filter(s=>!isH(s)&&s.inst==i&&s.cls==c);let inner=on?hostelAttForClass(c):'';if(on){inner+=subsList.map(sub=>{const sk='att-sub-'+c+'-'+sub.id,so=!!U.cx[sk],ck=i+'|'+c+'|'+sub.id,kpd=D.kpend?.[ck],kcur=kIdx(i,c,sub.id,U.m),kflag=kpd&&kpd.idx==kcur&&(D.kcur?.[ck]||0)==kpd.idx;if(so)U.sub=c+'|'+sub.id;return `<div class="sbk att-sub${so?' on':''}"><button class="tile sbkh" data-a="attcx" data-x="${sk}" aria-expanded="${so}"><div><b data-kitab="1">${esc(kAt(i,c,sub.id,U.m)?.kitab||sub.name)}</b><div class="mut">${kAt(i,c,sub.id,U.m)?esc(sub.name)+' · ':''}${sub.mand?'നിർബന്ധ വിഷയം':sub.ctl?'ഓപ്ഷണൽ വിഷയം':'അധിക വിഷയം'}${kflag?' · <span class="bad">⚠ കിതാബ് തീർന്നിട്ടില്ല</span>':''}</div></div><span class="chev">›</span></button>${so?`<div class="cxbody">${tAttS()}</div>`:''}</div>`}).join('')};return `<div class="sbk${on?' on':''}"><button class="tile sbkh" data-a="attcx" data-x="${key}" aria-expanded="${on}"><div><b>ക്ലാസ് ${c}</b><div class="mut">${students.length} വിദ്യാർത്ഥികൾ · ${subsList.length} വിഷയങ്ങൾ</div></div><span class="chev">›</span></button>${on?`<div class="cxbody">${inner}</div>`:''}</div>`}).join('');content=card('ശരീഅത്ത്',content||'<div class="mut">ക്ലാസുകൾ ലഭ്യമല്ല.</div>')}
 else if(hp){const staffs=muh(i),open=!!U.cx['att-hifz-staff'];content=card('ഹിഫ്ള്',staffs.map(st=>{const key='att-muh-'+st.id,on=!!U.cx[key],students=act(D.students).filter(s=>isH(s)&&s.inst==i&&s.teacher==st.id);const classes=HCLASS.map(([k,label])=>{const hk=hplanKey(st.id,k,U.m),target=D.hplan[hk],done=D.hdone[hk]||{},ck='att-hifz-'+st.id+'-'+k,co=!!U.cx[ck];return `<div class="sbk att-sub${co?' on':''}"><button class="tile sbkh" data-a="attcx" data-x="${ck}" aria-expanded="${co}"><div><b>${label}</b><div class="mut">നടക്കേണ്ടത്: ${target??'—'} · നടന്നത്: ${done.held??'—'}</div></div><span class="chev">›</span></button>${co?`<div class="cxbody">${hcAtt(st,k,label)}</div>`:''}</div>`}).join('');return `<div class="sbk${on?' on':''}"><button class="tile sbkh" data-a="attcx" data-x="${key}" aria-expanded="${on}"><div><b>${esc(st.name)}</b><div class="mut">${students.length} വിദ്യാർത്ഥികൾ</div></div><span class="chev">›</span></button>${on?`<div class="cxbody">${hostelAttForHifzTeacher(st.id)}<div class="sbks">${classes}</div></div>`:''}</div>`}).join('')||'<div class="mut">മുഹഫിളുകൾ ചേർത്തിട്ടില്ല.</div>')}
 return content||card('ഹാജർ','<div class="mut">ഈ സ്ഥാപനത്തിൽ വിഷയങ്ങളോ വിദ്യാർത്ഥികളോ ഇല്ല.</div>')}
 const cumTxt=(pv,p,t)=>{const a=sumPT(pv);if(p!==''&&p!=null&&!isNaN(+p)&&t){a.p+=+p;a.t+=+t}return a.t?a.p+'/'+a.t+' · '+pc(a):'—'};
@@ -5135,7 +5135,7 @@ function asylTable(c,editable){
     }).join('');
     return `<div class="asyl-ar-wrap" dir="rtl" data-no-tr="1"><div class="asyl-ar-cls">${CLS_AR[c]}</div><table class="asyl-ar${editable?' ed':''}"><thead><tr><th class="ac-sb">سبق</th><th>${CLS_AR[c]}</th><th>من</th><th>إلى</th><th class="ac-p">مجموع الحصص</th>${editable?'<th class="ac-act"></th>':''}</tr></thead><tbody>${trs}</tbody></table></div><div class="asyl-leg" dir="ltr"><span><b class="m">●</b> നിർബന്ധം (<bdi dir="rtl">مادة إجبارية</bdi>)</span>${hasOpt?'<span><b class="o">●</b> ഓപ്ഷണൽ (<bdi dir="rtl">مادة اختيارية</bdi>)</span>':''}<span>ആകെ പീരീഡ്: <b>${tot}</b></span></div>`;
   }
-  return `<div class="fit">${table(['സബക്ക്','കിതാബ്','മുതൽ','വരെ','പീരീഡ്',...(editable?['']:[])],l.map(x=>[esc(sbl(c,x.sid)),esc(x.kitab),esc(x.from),esc(x.to),'<b>'+x.p+'</b>',...(editable?[btn('delasyl','Remove',x.id,'g sm')]:[])]))}</div><div class="mut">ആകെ പീരീഡ്: <b>${tot}</b></div>`;
+  return `<div class="fit">${table(['സബക്ക്','കിതാബ്','മുതൽ','വരെ','പീരീഡ്',...(editable?['']:[])],l.map(x=>[esc(sbl(c,x.sid)),'<span data-kitab="1">'+esc(x.kitab)+'</span>','<span data-kitab="1">'+esc(x.from)+'</span>','<span data-kitab="1">'+esc(x.to)+'</span>','<b>'+x.p+'</b>',...(editable?[btn('delasyl','Remove',x.id,'g sm')]:[])]))}</div><div class="mut">ആകെ പീരീഡ്: <b>${tot}</b></div>`;
 }
 const bSyl=()=>{
   U.cx=U.cx||{};
@@ -6475,7 +6475,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:397,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:401,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function safeMergeBackup(d){
   const mergeArr=(cur,bk,idFn)=>{
     const m=new Map();
@@ -7214,7 +7214,7 @@ vrun();
 })();
 document.addEventListener('change',e=>{const c=e.target;if(c&&c.classList&&c.classList.contains('qchk')){const d=c.closest('.qtk')?.querySelector('.qdet');if(d)d.hidden=!c.checked}});
 </script>
-<script id="v397-i18n">
+<script id="v401-i18n">
 (function(){
 'use strict';
 const LANG_KEY='irf_lang';
@@ -7765,6 +7765,9 @@ const PHRASES=[
   ['ഇല്ല.','No.','ಇಲ್ಲ.','نہیں۔'],
   ['ഉണ്ട്.','Yes.','ಇದೆ.','جی ہاں۔'],
   ['വയസ്സ്','Years','ವರ್ಷ','سال'],
+  ['ആകെ പീരീഡ്','Total Periods','ಒಟ್ಟು ಪಿರಿಯಡ್‌ಗಳು','کل پیریڈ'],
+  ['നിർബന്ധം (','Mandatory (','ಕಡ್ಡಾಯ (','لازمی ('],
+  ['ഓപ്ഷണൽ (','Optional (','ಐಚ್ಛಿಕ (','اختیاری ('],
   ['മേൽവിലാസം (ആധാർ പ്രകാരം)','Address (as per Aadhaar)','ವಿಳಾಸ (ಆಧಾರ್ ಪ್ರಕಾರ)','پتہ (آدھار کے مطابق)'],
   ['രക്ഷിതാവിൻ്റെ പേര് (ആധാർ പ്രകാരം)','Guardian Name (as per Aadhaar)','ಪೋಷಕರ ಹೆಸರು (ಆಧಾರ್ ಪ್ರಕಾರ)','سرپرست کا نام (آدھار کے مطابق)'],
   ['പരീക്ഷ (100-ൽ)','Exam (out of 100)','ಪರೀಕ್ಷೆ (100 ರಲ್ಲಿ)','امتحان (100 میں سے)'],
@@ -8072,8 +8075,14 @@ const TOKEN_RE=new RegExp('(?<![\\u0D00-\\u0D7F])(?:'+TSORT.map(t=>escRe(t[0])).
 let curLang=(()=>{try{const v=localStorage.getItem(LANG_KEY);return VALID.has(v)?v:null}catch(_){return null}})();
 
 function trText(raw,lang){
-  if(!raw||lang==='ml'||AR_RE.test(raw)||!ML_RE.test(raw))return raw;
+  if(!raw||lang==='ml'||!ML_RE.test(raw))return raw;
   const idx=IDX[lang];if(!idx)return raw;
+  if(AR_RE.test(raw)){
+    // Only translate system class option prefix ("ക്ലാസ് 1 · الصف الأول"), leaving ALL user-typed Arabic Kitab strings 100% untouched!
+    const cm=/^(\s*)(ക്ലാസ്\s+\d+)(\s*·\s*[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF\s\d]+)(\s*)$/.exec(raw);
+    if(cm)return cm[1]+trText(cm[2],lang)+cm[3]+cm[4];
+    return raw;
+  }
   const m=/^(\s*)([\s\S]*?)(\s*)$/.exec(raw);
   if(!m)return raw;
   const lead=m[1],core=normMl(m[2]),trail=m[3];
@@ -8140,7 +8149,7 @@ function trText(raw,lang){
 }
 
 const SKIP_TAGS=new Set(['SCRIPT','STYLE','NOSCRIPT','TEXTAREA','CODE','PRE']);
-const NO_TR_SEL='button:not(.tile):not(.sbkh):not(.sp-doc-btn):not(.sp-fd-btn):not(.stf-acc-btn):not(.acc):not([data-a="attseg"]):not([data-a="mkseg"]),[data-no-tr],.no-tr,[data-ar],[data-kitab],.asyl-ar,.asyl-ar-wrap,.mon-ar,.sf-ar1,.sf-ar2,.sf-ar3,.sp-ar,#pv,#psheet,.pg,.cpg,.cwrap,.msr';
+const NO_TR_SEL='button:not(.tile):not(.sbkh):not(.sp-doc-btn):not(.sp-fd-btn):not(.stf-acc-btn):not(.acc):not([data-a="attseg"]):not([data-a="mkseg"]),[role="tab"],.tabseg,[data-no-tr],.no-tr,[data-ar],[data-kitab],.asyl-ar,.asyl-ar-wrap,.mon-ar,.sf-ar1,.sf-ar2,.sf-ar3,.sp-ar,#pv,#psheet,.pg,.cpg,.cwrap,.msr';
 let translating=false;
 
 function applyNode(n,lang){
@@ -8149,10 +8158,10 @@ function applyNode(n,lang){
   if(!p||SKIP_TAGS.has(p.tagName)||p.closest(NO_TR_SEL))return;
   const cur=n.nodeValue;
   if(n._irfOrig===undefined||(n._irfLast!==undefined&&cur!==n._irfLast)){
-    if(AR_RE.test(cur)||!ML_RE.test(cur)){n._irfOrig=undefined;n._irfLast=undefined;return;}
+    if(!ML_RE.test(cur)){n._irfOrig=undefined;n._irfLast=undefined;return;}
+    if(AR_RE.test(cur)&&!/^\s*ക്ലാസ്\s+\d+\s*·\s*[\u0600-\u06FF]/.test(cur)){n._irfOrig=undefined;n._irfLast=undefined;return;}
     n._irfOrig=cur;
   }
-  if(AR_RE.test(n._irfOrig))return;
   const want=lang==='ml'?n._irfOrig:trText(n._irfOrig,lang);
   n._irfLast=want;
   if(cur!==want)n.nodeValue=want;
@@ -8373,7 +8382,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v397-firebase-bridge">
+<script id="v401-firebase-bridge">
 (function(){
 'use strict';
 
@@ -12221,7 +12230,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:397,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:401,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -12397,7 +12406,7 @@ window.sendCloudPwReset=async function(email,id){
   }
 };
 window.irfCloud={
-  version:397,
+  version:401,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -12408,7 +12417,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v397-splash-script">
+<script id="v401-splash-script">
 (function(){
   try{
     var logoSrc=(typeof APPLOGO==='string'&&APPLOGO)?APPLOGO:'./icon-192.png';
