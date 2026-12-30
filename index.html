@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v384-splash-style">
+<style id="v385-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v384-upload-style">
+<style id="v385-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v384-crop-style">
+<style id="v385-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v384-polish-style">
+<style id="v385-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v384-slots-style">
+<style id="v385-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
@@ -857,7 +857,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v384-com2-style">
+<style id="v385-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -913,7 +913,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v384-addr-lock-style">
+<style id="v385-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -942,7 +942,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v384-qdet-style">
+<style id="v385-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4322,7 +4322,9 @@ function personIncompleteReasons(x){
   if(!x.stream){
     const _fd=x.fd||{};
     const _pin=String(_fd.pa_pin||'').replace(/\D/g,'');
-    const _emOk=(typeof window._emergListComplete==='function'&&Array.isArray(_fd.emergList)&&_fd.emergList.length)?window._emergListComplete(_fd.emergList):!!String(_fd.emerg||'').trim();if(!_fd.father||!_fd.marital||!_emOk||!_fd.ids)r.push('ഫോം 1 വിവരങ്ങൾ');
+    const _fnNo=typeof FORMNO==='function'?FORMNO(x):1;
+    const _emOk=_fnNo!==1||((typeof window._emergListComplete==='function'&&Array.isArray(_fd.emergList)&&_fd.emergList.length)?window._emergListComplete(_fd.emergList):!!String(_fd.emerg||'').trim());
+    if(!_fd.father||!_fd.marital||!_emOk||!_fd.ids)r.push('ഫോം '+_fnNo+' വിവരങ്ങൾ');
     if(!_fd.pa_house||!_fd.pa_place||_pin.length!==6||!_fd.pa_post||!_fd.pa_dist||!_fd.pa_state)r.push('മേൽവിലാസം');
     if(isTeacherKind(x.kind)){
       if(typeof RQ!=='undefined')RQ.forEach(([k,l])=>{if(_fd['rq_'+k]==='1'&&(!_fd['rq_'+k+'_i']||!/^\d{4}$/.test(String(_fd['rq_'+k+'_y']||''))))r.push(l+' വിവരം');});
@@ -6330,7 +6332,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:384,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:385,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function safeMergeBackup(d){
   const mergeArr=(cur,bk,idFn)=>{
     const m=new Map();
@@ -7816,7 +7818,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v384-firebase-bridge">
+<script id="v385-firebase-bridge">
 (function(){
 'use strict';
 
@@ -10160,18 +10162,19 @@ function renderV331Slots(){
   const stfBox=document.getElementById('v331_stf_slots');
   if(stfBox){
     const roleEl=document.getElementById('pr');
-    const isTchRole=!roleEl||isTeacherKind(roleEl.value);
+    const roleVal=(roleEl&&roleEl.value)||'';
+    const isForm1=!roleVal||['head','mudarris','teacher','muhaffil','secretary'].includes(roleVal);
+    const isTchRole=!roleVal||isTeacherKind(roleVal);
     const isCtlMode=!!(U.user&&U.user.type==='ctl');
     const reqF=!isCtlMode;
     const reqMark=reqF?' *':'';
     const qd=_v331State.qdet||(_v331State.qdet={});
     const f1=_v331State.f1||(_v331State.f1={});
-    let qHtml='',qDetHtml='';
+    let qHtml='',qDetHtml='',extraHtml='';
     if(isTchRole&&typeof RQ!=='undefined'&&typeof WQ!=='undefined'){
       const rChecks=RQ.map(([k,l])=>`<label class="qpick-it"><input type="checkbox" data-qchk="rq_${k}"${_v331State.quals['rq_'+k]?' checked':''}><span>${esc(l)}</span></label>`).join('');
       const wChecks=WQ.map(([k,l])=>`<label class="qpick-it"><input type="checkbox" data-qchk="wq_${k}"${_v331State.quals['wq_'+k]?' checked':''}><span>${esc(l)}</span></label>`).join('');
       qHtml=`<div class="qpick-box"><h4>മത വിദ്യാഭ്യാസ യോഗ്യതകൾ (ഫോം 1)</h4><div class="qpick-grid">${rChecks}</div><h4>ഭൗതിക വിദ്യാഭ്യാസ യോഗ്യതകൾ (ഫോം 1)</h4><div class="qpick-grid">${wChecks}</div><small style="color:#64748b;font-size:11px">ടിക്ക് ചെയ്യുന്ന യോഗ്യതകളുടെ വിശദാംശങ്ങൾ താഴെ പൂരിപ്പിക്കുക (SSLC, പ്ലസ് ടു എന്നിവയ്ക്ക് സർട്ടിഫിക്കറ്റ് അപ്‌ലോഡ് വേണ്ട).</small></div>`;
-      // Religious qualification detail cards (Institution + Year [+ Name for other])
       RQ.forEach(([k,l])=>{
         if(!_v331State.quals['rq_'+k])return;
         const instV=qd['rq_'+k+'_i']||'',yrV=qd['rq_'+k+'_y']||'',nmV=qd['rq_orq_n']||'';
@@ -10182,7 +10185,6 @@ function renderV331Slots(){
           +`<label>പാസ്സായ വർഷം${reqMark}<input type="tel" inputmode="numeric" maxlength="4" data-qdet="rq_${k}_y" value="${esc(yrV)}"></label>`
           +`</div></div>`;
       });
-      // Worldly qualification detail cards (Subject + University/Board + Year!)
       WQ.forEach(([k,l])=>{
         if(!_v331State.quals['wq_'+k])return;
         const subV=qd['wq_'+k+'_s']||'',uniV=qd['wq_'+k+'_u']||'',yrV=qd['wq_'+k+'_y']||'';
@@ -10194,15 +10196,40 @@ function renderV331Slots(){
           +`</div></div>`;
       });
     }
-    if(!Array.isArray(f1.emergList)||!f1.emergList.length)f1.emergList=[{phone:'',rel:''}];
-    const f1Html=`<div class="f1extra-box"><h4>ഫോം 1 വിവരങ്ങൾ${isCtlMode?' (കൺട്രോളർക്ക് നിർബന്ധമല്ല)':''}</h4><div class="qdet-grid">`
-      +`<label>പിതാവിന്റെ പേര്${reqMark}<input type="text" data-f1="father" value="${esc(f1.father||'')}"></label>`
-      +`<label>വൈവാഹിക നില${reqMark}<select data-f1="marital">${opt(MARITAL,f1.marital||'')}</select></label>`
-      +`<label>ഇ-മെയിൽ<input type="email" inputmode="email" data-f1="email" value="${esc(f1.email||'')}"></label>`
-      +`<label>IDS മേഖല &amp; മെമ്പർഷിപ്പ് നമ്പർ${reqMark}<input type="text" data-f1="ids" value="${esc(f1.ids||'')}"></label>`
-      +`</div>${_emergBoxHtml(f1.emergList,reqF,'add')}</div>`;
+    let fHtml='';
+    if(isForm1){
+      if(!Array.isArray(f1.emergList)||!f1.emergList.length)f1.emergList=[{phone:'',rel:''}];
+      fHtml=`<div class="f1extra-box"><h4>ഫോം 1 വിവരങ്ങൾ${isCtlMode?' (കൺട്രോളർക്ക് നിർബന്ധമല്ല)':''}</h4><div class="qdet-grid">`
+        +`<label>വിഭാഗം<input type="text" data-f1="dept" value="${esc(f1.dept||'')}"></label>`
+        +`<label>പിതാവിന്റെ പേര്${reqMark}<input type="text" data-f1="father" value="${esc(f1.father||'')}"></label>`
+        +`<label style="grid-column:1 / -1">നിലവിലെ മേൽവിലാസം<div style="display:flex;align-items:center;gap:6px;margin:2px 0 4px;font-weight:500;font-size:11.5px;color:#334155"><input type="checkbox" id="f1_same_addr" style="width:16px;height:16px;margin:0"${f1._sameAddr?' checked':''}><span>സ്ഥിരം മേൽവിലാസം തന്നെ</span></div><input type="text" data-f1="presentAddr" value="${esc(f1.presentAddr||'')}"></label>`
+        +`<label>വൈവാഹിക നില${reqMark}<select data-f1="marital">${opt(MARITAL,f1.marital||'')}</select></label>`
+        +`<label>ഇ-മെയിൽ<input type="email" inputmode="email" data-f1="email" value="${esc(f1.email||'')}"></label>`
+        +`<label>IDS മേഖല &amp; മെമ്പർഷിപ്പ് നമ്പർ${reqMark}<input type="text" data-f1="ids" value="${esc(f1.ids||'')}"></label>`
+        +`</div>${_emergBoxHtml(f1.emergList,reqF,'add')}</div>`;
+      const expRows=[1,2,3,4,5].map(idx=>`<div class="qdet-card" style="margin-top:8px"><div class="qdet-hd"><span>സ്ഥാപനം ${idx}</span></div><div class="qdet-grid">`
+        +`<label>സ്ഥാപനത്തിന്റെ പേര്<input type="text" data-f1="ex${idx}_i" value="${esc(f1['ex'+idx+'_i']||'')}"></label>`
+        +`<label>തസ്തിക<input type="text" data-f1="ex${idx}_d" value="${esc(f1['ex'+idx+'_d']||'')}"></label>`
+        +`<label>വിഷയം / ചുമതല<input type="text" data-f1="ex${idx}_t" value="${esc(f1['ex'+idx+'_t']||'')}"></label>`
+        +`<label>കാലയളവ്<input type="text" data-f1="ex${idx}_u" value="${esc(f1['ex'+idx+'_u']||'')}"></label>`
+        +`</div></div>`).join('');
+      extraHtml=`<div class="f1extra-box"><h4>മുൻകാല പ്രവൃത്തിപരിചയവും മറ്റ് വിവരങ്ങളും (ഓപ്ഷണൽ)</h4>`
+        +`<div class="qdet-grid"><label>അറിയാവുന്ന ഭാഷകൾ<input type="text" data-f1="lang" value="${esc(f1.lang||'')}"></label>`
+        +`<label>കമ്പ്യൂട്ടർ പരിജ്ഞാനം<input type="text" data-f1="comp" value="${esc(f1.comp||'')}"></label></div>`
+        +`<details style="margin-top:8px"><summary style="cursor:pointer;font:700 12.5px 'Noto Sans Malayalam',sans-serif;color:#1553b8;padding:4px 0">മുൻകാല പ്രവൃത്തിപരിചയം ചേർക്കുക (സ്ഥാപനം 1–5)</summary>${expRows}</details></div>`;
+    }else{
+      fHtml=`<div class="f1extra-box"><h4>ഫോം 3 വിവരങ്ങൾ (മറ്റ് ജീവനക്കാർ)${isCtlMode?' (കൺട്രോളർക്ക് നിർബന്ധമല്ല)':''}</h4><div class="qdet-grid">`
+        +`<label>വിഭാഗം<input type="text" data-f1="dept" value="${esc(f1.dept||'')}"></label>`
+        +`<label>പിതാവിന്റെ പേര്${reqMark}<input type="text" data-f1="father" value="${esc(f1.father||'')}"></label>`
+        +`<label>വൈവാഹിക നില${reqMark}<select data-f1="marital">${opt(MARITAL,f1.marital||'')}</select></label>`
+        +`<label>IDS മേഖല &amp; മെമ്പർഷിപ്പ് നമ്പർ${reqMark}<input type="text" data-f1="ids" value="${esc(f1.ids||'')}"></label>`
+        +`<label>മത വിദ്യാഭ്യാസം<input type="text" data-f1="relEdu" value="${esc(f1.relEdu||'')}"></label>`
+        +`<label>ഭൗതിക വിദ്യാഭ്യാസം<input type="text" data-f1="worldEdu" value="${esc(f1.worldEdu||'')}"></label>`
+        +`<label style="grid-column:1 / -1">മുൻപ് സേവനം അനുഷ്ഠിച്ച സ്ഥാപനങ്ങൾ (Enter അടിച്ച് താഴെ താഴെ ചേർക്കാം)<textarea rows="3" data-f1="prev" autocapitalize="characters">${esc(f1.prev||'')}</textarea></label>`
+        +`</div></div>`;
+    }
     const qualSlots=isTchRole?_currentQualsSelected().map(q=>_renderSingleSlot(q.label,reqF)).join(''):'';
-    stfBox.innerHTML=f1Html+_renderSingleSlot('ആധാർ',reqF)+_renderSingleSlot('ബർത്ത് സർട്ടിഫിക്കറ്റ്',false)+qHtml+qDetHtml+qualSlots;
+    stfBox.innerHTML=fHtml+qHtml+qDetHtml+extraHtml+`<div class="sform-sec">രേഖകൾ (പരമാവധി ${MAX_UPLOAD_MB} MB)</div>`+_renderSingleSlot('ആധാർ',reqF)+_renderSingleSlot('ബർത്ത് സർട്ടിഫിക്കറ്റ്',false)+qualSlots+_renderSingleSlot('മറ്റ് രേഖകൾ',false);
   }
 }
 window.renderV331Slots=renderV331Slots;
@@ -10218,6 +10245,18 @@ window.render=render=function(){
 document.addEventListener('change',function(ev){
   const el=ev.target;if(!el)return;
   if(el.id==='pr'){renderV331Slots();return;}
+  if(el.id==='f1_same_addr'){
+    _v331State.f1=_v331State.f1||{};
+    _v331State.f1._sameAddr=!!el.checked;
+    if(el.checked){
+      const hid=document.getElementById('pa');
+      const v=(hid&&hid.value||'').trim();
+      _v331State.f1.presentAddr=v;
+      const inp=document.querySelector('[data-f1="presentAddr"]');
+      if(inp)inp.value=v;
+    }
+    return;
+  }
   if(el.matches&&el.matches('input[data-qchk]')){
     _v331State.quals[el.getAttribute('data-qchk')]=!!el.checked;
     const _pqEl=document.getElementById('pq');if(_pqEl){const _all=[];if(typeof RQ!=='undefined')RQ.forEach(([k,l])=>{if(_v331State.quals['rq_'+k])_all.push(l)});if(typeof WQ!=='undefined')WQ.forEach(([k,l])=>{if(_v331State.quals['wq_'+k])_all.push(l)});_pqEl.value=_all.join(', ');}
@@ -10340,7 +10379,7 @@ if(typeof A==='object'&&A&&typeof A.add==='function'){
         if(!bcList.length)return say('വിദ്യാർത്ഥിയുടെ ബർത്ത് സർട്ടിഫിക്കറ്റ് അപ്‌ലോഡ് നിർബന്ധമാണ്.');
       }
       if(!isStu&&!_isCtlAdd){
-        if(!_v336StaffF1Complete()){const _emErr=_emergRowsErr((_v331State.f1||{}).emergList||[]);return say(_emErr||'ഫോം 1-ലെ എല്ലാ വിവരങ്ങളും (പിതാവ്, വൈവാഹിക നില, അത്യാവശ്യ നമ്പറും ബന്ധവും, ഇ-മെയിൽ, IDS) നിർബന്ധമായി പൂരിപ്പിക്കുക.');}
+        if(!_v336StaffF1Complete()){const _rEl=document.getElementById('pr');const _isF1=!_rEl||!_rEl.value||['head','mudarris','teacher','muhaffil','secretary'].includes(_rEl.value);const _emErr=_isF1?_emergRowsErr((_v331State.f1||{}).emergList||[]):'';return say(_emErr||(_isF1?'ഫോം 1-ലെ നിർബന്ധിത വിവരങ്ങളും (പിതാവ്, വൈവാഹിക നില, അത്യാവശ്യ നമ്പറും ബന്ധവും, IDS) പൂരിപ്പിക്കുക.':'ഫോം 3-ലെ നിർബന്ധിത വിവരങ്ങളും (പിതാവ്, വൈവാഹിക നില, IDS) പൂരിപ്പിക്കുക.'));}
         const roleEl=document.getElementById('pr');
         if(!roleEl||isTeacherKind(roleEl.value)){
           const qs=_currentQualsSelected();
@@ -10480,6 +10519,7 @@ function openComForm2Modal(roleKey){
       <label>IDS മേഖല &amp; മെമ്പർഷിപ്പ് നമ്പർ *<input id="c2_ids" type="text" value="${esc(fd.ids||'')}"></label>
       <label>മത വിദ്യാഭ്യാസം *<input id="c2_relEdu" type="text" value="${esc(fd.relEdu||'')}"></label>
       <label>ഭൗതിക വിദ്യാഭ്യാസം *<input id="c2_worldEdu" type="text" value="${esc(fd.worldEdu||'')}"></label>
+      <label style="grid-column:1 / -1">സോഷ്യൽ വർക്കിലെ സേവന പരിചയം (Enter അടിച്ച് താഴെ താഴെ ചേർക്കാം)<textarea id="c2_social" rows="3" autocapitalize="characters">${esc(fd.social||'')}</textarea></label>
       <div class="com2-sec">രേഖകൾ (പരമാവധി 3 MB)</div>
       <div id="c2_docs"></div>
     </div>
@@ -10570,7 +10610,7 @@ function openComForm2Modal(roleKey){
     }
     const newFd=Object.assign({},fd,{
       dob:db,father:fa,marital:gv('c2_marital'),aadhaar:ad,
-      ids:gv('c2_ids'),relEdu:gv('c2_relEdu'),worldEdu:gv('c2_worldEdu')
+      ids:gv('c2_ids'),relEdu:gv('c2_relEdu'),worldEdu:gv('c2_worldEdu'),social:gv('c2_social')
     });
     PADDR.forEach(([,k])=>{newFd[k]=gv('c2_'+k)});
     const _allDone=!!(photoVal&&nm&&phOk(ph)&&jn&&db&&fa&&gv('c2_marital')&&ad.length===12
@@ -11043,9 +11083,13 @@ document.addEventListener('input',function(ev){
 
 function _v336StaffF1Complete(){
   const f1=_v331State.f1||{};
+  const roleEl=document.getElementById('pr');
+  const roleVal=(roleEl&&roleEl.value)||'';
+  const isForm1=!roleVal||['head','mudarris','teacher','muhaffil','secretary'].includes(roleVal);
   const em=String(f1.email||'').trim();
-  const emOk=Array.isArray(f1.emergList)?_emergListComplete(f1.emergList):!!String(f1.emerg||'').trim();
-  return !!(String(f1.father||'').trim()&&String(f1.marital||'').trim()&&emOk&&(!em||mailOk(em))&&String(f1.ids||'').trim());
+  const emOk=!isForm1||(Array.isArray(f1.emergList)?_emergListComplete(f1.emergList):!!String(f1.emerg||'').trim());
+  const mailPass=!isForm1||!em||mailOk(em);
+  return !!(String(f1.father||'').trim()&&String(f1.marital||'').trim()&&emOk&&mailPass&&String(f1.ids||'').trim());
 }
 function _v336AttachStaffF1AndQdet(newP,snapF1,snapQdet){
   if(!newP)return;
@@ -11058,7 +11102,9 @@ function _v336AttachStaffF1AndQdet(newP,snapF1,snapQdet){
         .map(r=>({phone:String((r&&r.phone)||'').trim(),rel:String((r&&r.rel)||'').trim()}))
         .filter(r=>r.phone||r.rel);
       if(clean.length){newP.fd.emergList=clean;newP.fd.emerg=_formatEmerg(clean);}
-    }else if(f1Copy[k]){newP.fd[k]=f1Copy[k];}
+    }else if(k==='presentAddr'){if(f1Copy[k])newP.addr=String(f1Copy[k]).trim();}
+    else if(k==='_sameAddr'){/* UI flag only */}
+    else if(f1Copy[k]){newP.fd[k]=f1Copy[k];}
   });
   Object.keys(snapQdet||{}).forEach(k=>{if(snapQdet[k])newP.fd[k]=snapQdet[k];});
 }
@@ -11621,7 +11667,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:384,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:385,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -11797,7 +11843,7 @@ window.sendCloudPwReset=async function(email,id){
   }
 };
 window.irfCloud={
-  version:384,
+  version:385,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -11808,7 +11854,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v384-splash-script">
+<script id="v385-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
