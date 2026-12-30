@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v386-splash-style">
+<style id="v387-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v386-upload-style">
+<style id="v387-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v386-crop-style">
+<style id="v387-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v386-polish-style">
+<style id="v387-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v386-slots-style">
+<style id="v387-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
@@ -857,7 +857,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v386-com2-style">
+<style id="v387-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -913,7 +913,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v386-addr-lock-style">
+<style id="v387-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -942,7 +942,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v386-qdet-style">
+<style id="v387-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4382,7 +4382,7 @@ const _ql=(L,p,f)=>L.filter(([k])=>f.some(z=>fdv(x,p+k+'_'+z))).map(([k,l])=>k==
 const _qr=_ql(RQ,'rq_',['i','y'])||esc(x.qual)||esc(fdv(x,'relEdu'))||'—';
 const _qw=_ql(WQ,'wq_',['s','u','y'])||esc(fdv(x,'worldEdu'))||'—';
 const _place=fdv(x,'pa_place')||x.place||'—';
-const _left=_it('പേര്',esc(x.name))+_it('തസ്തിക',esc(_desig))+_it('ജനനത്തീയതി',esc(_dobVal))+_it('ചേർന്ന തീയതി',x.joined?dmy(x.joined):'—')+_it('സർവീസ്',_svcParts.join(''))+_it('സ്ഥലം',esc(_place))+_it('ഫോൺ',esc(x.phone)||'—')+_it('യോഗ്യത (മതം)',_qr)+_it('യോഗ്യത (ഭൗതികം)',_qw);
+const _left=_it('പേര്',esc(x.name))+_it('തസ്തിക',esc(_desig))+_it('ജനനത്തീയതി',esc(_dobVal))+_it('ചേർന്ന തീയതി',x.joined?dmy(x.joined):'—')+_it('സർവീസ്',_svcParts.join(''))+_it('സ്ഥലം',esc(_place))+_it('ഫോൺ',esc(x.phone)||'—')+(FORMNO(x)===1?_it('യോഗ്യത (മതം)',_qr)+_it('യോഗ്യത (ഭൗതികം)',_qw):'');
 const _ph=`<div class="sp-phcol sp-phcol-view">${photo(x)}</div>`;
 const _openSec=(U.__stfAccOpen&&U.__stfAccOpen[x.id])||'';
 const _acc=(key,title,bodyHtml)=>{const _on=_openSec===key;return `<div class="stf-acc-item"><button type="button" class="stf-acc-btn" data-stfacc="${esc(x.id)}" data-stfsec="${key}" aria-expanded="${_on?'true':'false'}"><span>${title}</span><span class="sp-fd-arr" aria-hidden="true">▾</span></button><div class="stf-acc-body" id="stfacc_${esc(x.id)}_${key}"${_on?'':' hidden'}>${bodyHtml}</div></div>`};
@@ -6332,7 +6332,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:386,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:387,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function safeMergeBackup(d){
   const mergeArr=(cur,bk,idFn)=>{
     const m=new Map();
@@ -7818,7 +7818,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v386-firebase-bridge">
+<script id="v387-firebase-bridge">
 (function(){
 'use strict';
 
@@ -11666,7 +11666,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:386,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:387,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -11842,7 +11842,7 @@ window.sendCloudPwReset=async function(email,id){
   }
 };
 window.irfCloud={
-  version:386,
+  version:387,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -11853,7 +11853,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v386-splash-script">
+<script id="v387-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
