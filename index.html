@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v358-splash-style">
+<style id="v359-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v358-upload-style">
+<style id="v359-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v358-crop-style">
+<style id="v359-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v358-polish-style">
+<style id="v359-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,13 +673,18 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v358-slots-style">
+<style id="v359-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .dcat-list{display:flex;flex-direction:column;gap:6px}
-.dcat-item{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1px solid #d5e2f7;border-radius:10px;padding:7px 9px}
+.dcat-item{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#fff;border:1px solid #d5e2f7;border-radius:10px;padding:7px 9px}
+.dcat-item-left{display:flex;align-items:center;gap:8px;min-width:0;flex:1 1 auto}
+.dcat-thumb{width:38px;height:38px;border-radius:7px;object-fit:cover;border:1px solid #cbd5e1;background:#f1f5f9;flex:0 0 38px}
 .dcat-item-meta{min-width:0;display:flex;flex-direction:column;gap:1px}
+body #app .dcat-item-acts button.dcat-crop,body #app .dcat-item-acts button.dcat-crop::before,body #app .dcat-item-acts button.dcat-crop::after{box-shadow:none!important;filter:none!important}
+body #app .dcat-item-acts button.dcat-crop{min-height:0!important;height:auto!important;min-width:0!important;margin:0!important;padding:4px 8px!important;font:600 11px/1.25 "Noto Sans Malayalam","Plus Jakarta Sans",sans-serif!important;color:#0f2c6c!important;background:#eef4ff!important;border:1px solid #b6c9ea!important;border-radius:7px!important;white-space:nowrap!important;text-shadow:none!important;transform:none!important}
+body #app .dcat-item-acts button.dcat-crop::before,body #app .dcat-item-acts button.dcat-crop::after{content:none!important;display:none!important}
 .dcat-item-meta b{font:600 12px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dcat-item-meta small{font-size:10.5px;color:#64748b}
 .dcat-item-acts{display:flex;align-items:center;gap:5px;flex:0 0 auto}body #app .dcat-item-acts a.doc-open,.dcat-item-acts a.doc-open{padding:4px 9px!important;font:600 11px/1.25 "Noto Sans Malayalam","Plus Jakarta Sans",sans-serif!important;border-radius:7px!important;white-space:nowrap!important;margin:0!important}body #app .dcat-item-acts button.upbox-clr,body #app .dcat-item-acts button.upbox-clr::before,body #app .dcat-item-acts button.upbox-clr::after{box-shadow:none!important;filter:none!important}body #app .dcat-item-acts button.upbox-clr{min-height:0!important;height:auto!important;min-width:0!important;margin:0!important;padding:4px 9px!important;font:600 11px/1.25 "Noto Sans Malayalam","Plus Jakarta Sans",sans-serif!important;color:#b91c1c!important;background:#fff!important;border:1px solid #fca5a5!important;border-radius:7px!important;white-space:nowrap!important;text-shadow:none!important;transform:none!important}body #app .dcat-item-acts button.upbox-clr::after,body #app .dcat-item-acts button.upbox-clr::before{content:none!important;display:none!important}
@@ -764,7 +769,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v358-com2-style">
+<style id="v359-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -820,7 +825,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v358-addr-lock-style">
+<style id="v359-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -849,7 +854,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v358-qdet-style">
+<style id="v359-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4193,8 +4198,10 @@ function personDocsCategorizedHtml(x,ed){
     const tag=list.length
       ?`<span class="dslot-tag ok">✓ ${list.length} ഫയൽ</span>`
       :(req?'<span class="dslot-tag r">* നിർബന്ധം</span>':'');
+    const _isDocImg=d=>{if(!d||!d.url)return false;const nm=String(d.name||''),mm=String(d.mime||'');if(/\.(pdf|doc|docx|xls|xlsx|ppt|pptx|txt|zip|rar|csv)$/i.test(nm)||/pdf|officedocument|msword|ms-excel|text\/|zip/i.test(mm))return false;if(/^image\//i.test(mm)||String(d.url).startsWith('data:image/')||/\.(jpg|jpeg|png|webp|gif|heic)$/i.test(nm))return true;return !!_driveFileId(d.url);};
+    const _docThumbUrl=d=>{const u=String(d&&d.url||'');if(u.startsWith('data:image/'))return u;const gid=_driveFileId(u);if(gid)return 'https://lh3.googleusercontent.com/d/'+gid+'=w160';return u;};
     const itemsHtml=list.length
-      ?'<div class="dcat-list">'+list.map(d=>`<div class="dcat-item"><div class="dcat-item-meta"><b>${esc(d.name||d.type||c.label)}</b><small>${esc(d.size||d.type||'')}</small></div><div class="dcat-item-acts"><a class="doc-open" href="${esc(d.url)}" target="_blank" rel="noopener">തുറക്കുക</a>${ed&&d._idx>=0?`<button type="button" class="upbox-clr" data-docdel="${pid}" data-docidx="${d._idx}">നീക്കം</button>`:''}</div></div>`).join('')+'</div>'
+      ?'<div class="dcat-list">'+list.map(d=>{const _img=_isDocImg(d);const _th=_img?`<img class="dcat-thumb" src="${esc(_docThumbUrl(d))}" alt="" onerror="this.style.display='none'">`:'';return `<div class="dcat-item"><div class="dcat-item-left">${_th}<div class="dcat-item-meta"><b>${esc(d.name||d.type||c.label)}</b><small>${esc(d.size||d.type||'')}</small></div></div><div class="dcat-item-acts"><a class="doc-open" href="${esc(d.url)}" target="_blank" rel="noopener">തുറക്കുക</a>${ed&&d._idx>=0&&_img?`<button type="button" class="dcat-crop" data-doccrop="${pid}" data-docidx="${d._idx}">Crop</button>`:''}${ed&&d._idx>=0?`<button type="button" class="upbox-clr" data-docdel="${pid}" data-docidx="${d._idx}">നീക്കം</button>`:''}</div></div>`;}).join('')+'</div>'
       :'<div class="dcat-empty">ഫയൽ ചേർത്തിട്ടില്ല.</div>';
     const plusBtn=(ed&&list.length)?`<label class="dslot-btn plus" title="ഒരു ഫോട്ടോ കൂടി ചേർക്കുക">+<input type="file" accept="image/*" capture="environment" data-pdoc="${pid}" data-pdoclbl="${lbl}" hidden></label>`:'';
     const btns=ed
@@ -5765,7 +5772,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:358,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V358_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:359,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V359_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
@@ -5867,7 +5874,7 @@ sec:x=>{const p=U.pg[U.pg.length-1],f=()=>{p.sec=p.sec==x?null:x;p.cls=null;rend
 dcls:x=>{const f=()=>{U.dc=U.dc===+x?null:+x;render();if(U.dc!=null)go('cdet')};U.dc===+x?back('dcls',x,'cdet',f):f()},
 mprof:x=>push({p:'mem1',id:x}),madd:()=>{if(!canCtl())return;U.ma=true;render()},macancel:()=>{U.ma=false;render()},
 mnew:()=>{if(!canCtl())return;const n=V('mn'),d=V('md'),ph=V('mph');if(!n||!d)return say('പേരും സ്ഥാനവും ചേർക്കുക.');if(ph&&!phOk(ph))return say('മൊബൈൽ നമ്പർ ശരിയല്ല (7 മുതൽ 15 അക്കം).');const ad=V('mad').replace(/\s/g,''),ae=aadAdd('m',ad);if(ae)return say(ae);let q=Math.max(0,...D.mgmt.map(z=>{const _m=/^qadim(\d+)$/i.exec(z.id||'');return _m?+_m[1]:0}))+1;while(mem('qadim'+String(q).padStart(3,'0')))q++;const id='qadim'+String(q).padStart(3,'0');D.mgmt.push({id,mg:1,inst:U.ci,name:n,desig:d,phone:ph,joined:isoToday(),status:'active',fd:{aadhaar:ad}});log(U.ci+' കമ്മിറ്റി അംഗത്തെ ചേർത്തു',null,n+' ('+d+')');U.ma=false;save();say('ചേർത്തു.'+(U.user.type=='ctl'?' ID: '+id:''));render()},
-emsave:x=>{const m=mem(x);if(!m||!canEd())return;const n=V('mname'),d=V('mdesig'),du=mdu?V('mdu'):(m.docUrl||'');if(!n||!d)return say('പേരും സ്ഥാനവും വേണം.');const nfd=readFD(),fe=fdErr(nfd)||aadErr(nfd,m.id);if(fe)return say(fe);if(n!=m.name||d!=m.desig)log(m.inst+' കമ്മിറ്റി തിരുത്തൽ, '+m.id,m.name+' / '+m.desig,n+' / '+d);Object.assign(m,{name:n,desig:d,joined:V('mjoin'),phone:V('mphone'),docUrl:du});saveFD(m,nfd);U.pe=null;save();say('Saved.');render()},
+emsave:x=>{const m=mem(x);if(!m||!canEd())return;const n=V('mname'),d=V('mdesig'),du=$('mdu')?V('mdu'):(m.docUrl||'');if(!n||!d)return say('പേരും സ്ഥാനവും വേണം.');const nfd=readFD(),fe=fdErr(nfd)||aadErr(nfd,m.id);if(fe)return say(fe);if(n!=m.name||d!=m.desig)log(m.inst+' കമ്മിറ്റി തിരുത്തൽ, '+m.id,m.name+' / '+m.desig,n+' / '+d);Object.assign(m,{name:n,desig:d,joined:V('mjoin'),phone:V('mphone'),docUrl:du});saveFD(m,nfd);U.pe=null;save();say('Saved.');render()},
 mdel:x=>{const m=mem(x);if(!m||!canCtl())return;askOK('ഈ അംഗത്തെ ഒഴിവാക്കണോ?',()=>{D.mgmt=D.mgmt.filter(z=>z!==m);log(m.inst+' കമ്മിറ്റി അംഗത്തെ ഒഴിവാക്കി',m.name,null);U.pg.pop();U.pe=null;save();render()})},
 pdf:x=>downloadForm(person(x)),
 cdet:k=>{const i=boss()?U.ci:U.user.inst,z=D.inst.find(q=>q.id==i),c=z&&z.com&&z.com[k];if(!c||!c.n)return;const dz={pres:'PRESIDENT',sec:'SECRETARY',tres:'TREASURER'}[k];let m=D.mgmt.find(q=>q.inst==i&&q.src==k);if(!m){let q=Math.max(0,...D.mgmt.map(z=>{const _m=/^qadim(\d+)$/i.exec(z.id||'');return _m?+_m[1]:0}))+1;while(mem('qadim'+String(q).padStart(3,'0')))q++;m={id:'qadim'+String(q).padStart(3,'0'),mg:1,inst:i,src:k,joined:isoToday(),status:'active',fd:{}};D.mgmt.push(m)}m.name=c.n;m.phone=c.p||'';m.desig=dz;save();push({p:'mem1',id:m.id})},
@@ -7228,7 +7235,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v358-firebase-bridge">
+<script id="v359-firebase-bridge">
 (function(){
 'use strict';
 
@@ -8573,6 +8580,84 @@ document.addEventListener('click',function(ev){
   }
 });
 
+// Re-crop / rotate an already-uploaded image document directly inside Edit or Profile!
+async function _docFullDataUrl(url){
+  const u=String(url||'').trim();
+  if(!u)return '';
+  if(u.startsWith('data:image/'))return u;
+  const gid=_driveFileId(u);
+  const cands=[];
+  if(gid)cands.push('https://lh3.googleusercontent.com/d/'+gid+'=w1600');
+  cands.push(u);
+  if(gid){cands.push('https://drive.google.com/uc?export=view&id='+gid);cands.push('https://drive.google.com/thumbnail?id='+gid+'&sz=w1600');}
+  for(const cu of [...new Set(cands)]){
+    try{
+      const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),8000);
+      const r=await fetch(cu,{mode:'cors',credentials:'omit',signal:ac.signal});
+      clearTimeout(tm);
+      if(r.ok){const bl=await r.blob();if(bl&&bl.size>100&&/^image\//i.test(bl.type)){const du=await _blobToDataUrl(bl);if(du.startsWith('data:image/'))return du;}}
+    }catch(_){}
+  }
+  return '';
+}
+document.addEventListener('click',async function(ev){
+  const btn=ev.target&&ev.target.closest&&ev.target.closest('[data-doccrop]');
+  if(!btn)return;
+  const pid=btn.getAttribute('data-doccrop'),idx=+btn.getAttribute('data-docidx');
+  const x=person(pid);if(!x||!canEd()||!canRec(x))return;
+  const d=Array.isArray(x.docs)&&x.docs[idx];
+  if(!d||!d.url)return;
+  const slotBox=btn.closest('.dslot')||document;
+  const stEl=slotBox.querySelector('.dcat-upst');
+  if(stEl)stEl.innerHTML='<span>ക്രോപ്പ് ചെയ്യാൻ ചിത്രം ലോഡ് ചെയ്യുന്നു…</span>';
+  const srcUrl=await _docFullDataUrl(d.url);
+  if(stEl)stEl.innerHTML='';
+  if(!srcUrl){
+    return say('ഈ പഴയ ചിത്രം ക്രോപ്പ് ചെയ്യാൻ തുറക്കാനായില്ല. താഴെയുള്ള Camera / Gallery ബട്ടൺ വഴി പുതിയതായി തിരഞ്ഞെടുത്ത് ക്രോപ്പ് ചെയ്യാം.');
+  }
+  openDocCropper(srcUrl,async croppedUrl=>{
+    const bytes=Math.round((croppedUrl.length*3)/4);
+    if(bytes>MAX_UPLOAD_BYTES)return say('ഫയൽ വലുപ്പം 3 MB-യിൽ കൂടരുത്!');
+    const sz=fmtSize(bytes);
+    const folderPath=personDriveFolder(x);
+    if(!GDRIVE_UPLOAD_URL){
+      d.url=croppedUrl;d.size=sz;d.mime='image/jpeg';d.at=isoToday();
+      if(idx===0)x.docUrl=croppedUrl;
+      save();refreshDocCatsDom(pid);
+      return say('ചിത്രം ക്രോപ്പ് ചെയ്തു.');
+    }
+    if(stEl)stEl.innerHTML='<span>ക്രോപ്പ് ചെയ്ത ചിത്രം സേവ് ചെയ്യുന്നു…</span>';
+    try{
+      const docType=d.type||'മറ്റ് രേഖകൾ';
+      const j=await postToDrive({
+        secret:GDRIVE_SECRET,
+        kind:'file',
+        folderPath,
+        docType,
+        personName:x.name||x.id,
+        personId:x.id,
+        autoName:d.name||(docType+' - '+(x.name||x.id)),
+        name:(d.name||docType).replace(/\.[^.]+$/,'')+'.jpg',
+        mime:'image/jpeg',
+        data:croppedUrl,
+        replaceSameType:false
+      });
+      d.url=j.viewUrl||j.url;
+      d.name=j.fileName||d.name;
+      d.size=sz;
+      d.mime='image/jpeg';
+      d.at=isoToday();
+      if(x.docs[0]&&x.docs[0].url)x.docUrl=x.docs[0].url;
+      log((x.inst||'')+' രേഖ ക്രോപ്പ് ചെയ്തു, '+x.id,null,d.name);
+      save();refreshDocCatsDom(pid);
+      say('✓ ക്രോപ്പ് ചെയ്ത ചിത്രം Google Drive-ൽ സേവ് ചെയ്തു.');
+    }catch(e){
+      if(stEl)stEl.innerHTML='<span style="color:#b91c1c">'+esc(String(e&&e.message||'Upload failed'))+'</span>';
+      say('Drive പിഴവ്: '+String(e&&e.message||'Upload failed'));
+    }
+  });
+});
+
 // Remove individual document from Profile docsCard
 document.addEventListener('click',function(ev){
   const btn=ev.target&&ev.target.closest&&ev.target.closest('[data-docdel]');
@@ -8622,7 +8707,7 @@ document.addEventListener('change',async function(ev){
     }
     if(stEl)stEl.innerHTML='<span>അപ്‌ലോഡ് ചെയ്യുന്നു… '+esc(docType)+(files.length>1?' ('+(i+1)+'/'+files.length+')':'')+' · '+esc(sz)+'</span>';
     try{
-      const dataUrl=(/^image\//.test(file.type||''))?await new Promise(res=>openDocCropper(file,res)):await readAsDataUrl(file);
+      const dataUrl=(/^image\//.test(file.type||''))?await new Promise(res=>openDocCropper(file,res,()=>res(null))):await readAsDataUrl(file);if(!dataUrl)continue;
       const existingCnt=x.docs.filter(d=>d&&docMatchLabel(d,docType)).length;
       const autoName=existingCnt>0?(docType+' '+(existingCnt+1)+' - '+(x.name||x.id)):(docType+' - '+(x.name||x.id));
       const j=await postToDrive({
@@ -8639,7 +8724,7 @@ document.addEventListener('change',async function(ev){
         replaceSameType:false
       });
       const finalUrl=j.viewUrl||j.url;
-      const entry={type:docType,name:j.fileName||autoName,url:finalUrl,size:sz,path:j.folderPath||folderPath.join(' / '),at:isoToday()};
+      const entry={type:docType,name:j.fileName||autoName,url:finalUrl,size:sz,mime:/^image\//i.test(file.type||'')?'image/jpeg':(file.type||''),path:j.folderPath||folderPath.join(' / '),at:isoToday()};
       x.docs.push(entry);
       x.docUrl=x.docs[0].url;
       log((x.inst||'')+' രേഖ ചേർത്തു, '+x.id,null,entry.name);
@@ -8684,7 +8769,7 @@ document.addEventListener('change',async function(ev){
   }
   if(stEl)stEl.innerHTML='<span>അപ്‌ലോഡ് ചെയ്യുന്നു… <b>'+esc(previewName)+'</b> ('+sz+')</span>';
   try{
-    const dataUrl=(/^image\//.test(file.type||''))?await new Promise(res=>openDocCropper(file,res)):await readAsDataUrl(file);
+    const dataUrl=(/^image\//.test(file.type||''))?await new Promise(res=>openDocCropper(file,res,()=>res(null))):await readAsDataUrl(file);if(!dataUrl){if(stEl)stEl.innerHTML='';fi.value='';return;}
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
       kind:'file',
@@ -9135,7 +9220,7 @@ if(typeof A==='object'&&A){
   }
 }
 // ===== FREE-FORM DOCUMENT CROPPER (4 Corners + Move + Rotate 90° + Full + Touch/Mouse) =====
-function openDocCropper(source, onOK){
+function openDocCropper(source, onOK, onCancel){
   const loadSrc=(url)=>{
     const im=new Image();
     im.onload=()=>{
@@ -9205,7 +9290,7 @@ function openDocCropper(source, onOK){
 
       document.getElementById('dcRot').onclick=()=>{rot=(rot+90)%360;renderBase();};
       document.getElementById('dcFull').onclick=()=>{bx=0;by=0;bw=cw;bh=ch;syncRect();};
-      document.getElementById('dcNo').onclick=()=>{ov.remove();};
+      document.getElementById('dcNo').onclick=()=>{ov.remove();if(typeof onCancel==='function')onCancel();};
       document.getElementById('dcOk').onclick=()=>{
         const rw=(rot%180===0)?im.width:im.height;
         const rh=(rot%180===0)?im.height:im.width;
@@ -9222,7 +9307,7 @@ function openDocCropper(source, onOK){
         onOK&&onOK(dataUrl);
       };
     };
-    im.onerror=()=>say('ഈ ഫോട്ടോ തുറക്കാനായില്ല.');
+    im.onerror=()=>{say('ഈ ഫോട്ടോ തുറക്കാനായില്ല.');if(typeof onCancel==='function')onCancel();};
     im.src=url;
   };
   if(typeof source==='string')loadSrc(source);
@@ -10810,7 +10895,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:358,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:359,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -10959,7 +11044,7 @@ function openAskEditModal(key,label){
 }
 window.openAskEditModal=openAskEditModal;
 window.irfCloud={
-  version:358,
+  version:359,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -10970,7 +11055,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v358-splash-script">
+<script id="v359-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
