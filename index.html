@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v393-splash-style">
+<style id="v395-splash-style">
 html.irf-splashing,body.irf-splashing{overflow:hidden!important}
 #irfSplash{
   position:fixed;top:0;right:0;bottom:0;left:0;inset:0;z-index:200000!important;overflow:hidden;
@@ -606,7 +606,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v393-upload-style">
+<style id="v395-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -637,7 +637,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v393-crop-style">
+<style id="v395-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -708,7 +708,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v393-polish-style">
+<style id="v395-polish-style">
 .oth-mx{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .oth-mx table{width:100%;border-collapse:collapse;table-layout:auto;margin:0}
 .oth-mx th,.oth-mx td{border-bottom:1px solid #dbe6f6;padding:7px 4px;text-align:center;vertical-align:middle;font-size:12.5px}
@@ -775,7 +775,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v393-slots-style">
+<style id="v395-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
@@ -959,7 +959,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v393-com2-style">
+<style id="v395-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -1015,7 +1015,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v393-addr-lock-style">
+<style id="v395-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -1044,7 +1044,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v393-qdet-style">
+<style id="v395-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -1216,7 +1216,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
 }
 #app .draft-clr:hover,.draft-clr:hover{background:#fef2f2 !important}
 </style>
-<style id="v393-othmx-fix">
+<style id="v395-othmx-fix">
 #app .oth-mx{display:block;width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box}
 #app .oth-mx table{width:100%!important;min-width:0!important;border-collapse:collapse!important;table-layout:fixed!important;margin:0!important}
 #app .oth-mx col.omx-ci{width:28%}
@@ -5133,7 +5133,7 @@ function asylTable(c,editable){
       const gStart=x.sid!==prev;prev=x.sid;
       return `<tr class="${isOpt?'asyl-o':'asyl-m'}${gStart?' asyl-g':''}"><td class="ac-sb">${gStart?sbNo(c,x.sid):''}</td><td>${esc(x.kitab)}</td><td>${esc(x.from)}</td><td>${esc(x.to)}</td><td class="ac-p">${x.p}</td>${editable?`<td class="ac-act">${btn('delasyl','Remove',x.id,'g sm')}</td>`:''}</tr>`;
     }).join('');
-    return `<div class="asyl-ar-wrap" dir="rtl"><div class="asyl-ar-cls">${CLS_AR[c]}</div><table class="asyl-ar${editable?' ed':''}"><thead><tr><th class="ac-sb">سبق</th><th>${CLS_AR[c]}</th><th>من</th><th>إلى</th><th class="ac-p">مجموع الحصص</th>${editable?'<th class="ac-act"></th>':''}</tr></thead><tbody>${trs}</tbody></table></div><div class="asyl-leg" dir="ltr"><span><b class="m">●</b> നിർബന്ധം (<bdi dir="rtl">مادة إجبارية</bdi>)</span>${hasOpt?'<span><b class="o">●</b> ഓപ്ഷണൽ (<bdi dir="rtl">مادة اختيارية</bdi>)</span>':''}<span>ആകെ പീരീഡ്: <b>${tot}</b></span></div>`;
+    return `<div class="asyl-ar-wrap" dir="rtl" data-no-tr="1"><div class="asyl-ar-cls">${CLS_AR[c]}</div><table class="asyl-ar${editable?' ed':''}"><thead><tr><th class="ac-sb">سبق</th><th>${CLS_AR[c]}</th><th>من</th><th>إلى</th><th class="ac-p">مجموع الحصص</th>${editable?'<th class="ac-act"></th>':''}</tr></thead><tbody>${trs}</tbody></table></div><div class="asyl-leg" dir="ltr"><span><b class="m">●</b> നിർബന്ധം (<bdi dir="rtl">مادة إجبارية</bdi>)</span>${hasOpt?'<span><b class="o">●</b> ഓപ്ഷണൽ (<bdi dir="rtl">مادة اختيارية</bdi>)</span>':''}<span>ആകെ പീരീഡ്: <b>${tot}</b></span></div>`;
   }
   return `<div class="fit">${table(['സബക്ക്','കിതാബ്','മുതൽ','വരെ','പീരീഡ്',...(editable?['']:[])],l.map(x=>[esc(sbl(c,x.sid)),esc(x.kitab),esc(x.from),esc(x.to),'<b>'+x.p+'</b>',...(editable?[btn('delasyl','Remove',x.id,'g sm')]:[])]))}</div><div class="mut">ആകെ പീരീഡ്: <b>${tot}</b></div>`;
 }
@@ -5160,7 +5160,7 @@ const bSyl=()=>{
   const monRows=[...D.syl].map(z=>{let sid=z.sid;if(!sid){const o=[...D.mand[z.cls||0].map((n,k)=>['m'+k,n]),...(D.copt||[]).filter(x=>x.cls==z.cls).map(x=>[x.id,x.name])].find(q=>q[1]==z.sub);sid=o?o[0]:'';}let sub=z.sub;if(!sid&&sbPh(sub)){const n=+(String(sub).match(/(\d+)\s*$/)||[])[1];if(n&&D.mand[z.cls||0][n-1]!==undefined){sid='m'+(n-1);sub=D.mand[z.cls][n-1]}}return {...z,sub,sid,no:sid?sbNo(z.cls,sid):99}}),mi=YM('s');
   monRows.sort((p,q)=>p.cls-q.cls||mi.indexOf(p.m)-mi.indexOf(q.m)||p.no-q.no);
   let pk='',pc='';
-  const monListBody=D.syl.length?`<div class="asyl-ar-wrap" dir="rtl"><table class="asyl-ar mon-ar"><thead><tr><th class="ac-sb">سبق</th><th>الكتاب</th><th class="mc3">من</th><th class="mc3">إلى</th></tr></thead><tbody>${monRows.map(z=>{const gk=z.cls+'|'+z.m,k=gk+'|'+z.no,g=k!==pk;let h='';if(gk!==pc){h=`<tr class="mon-h"><td colspan="4">${esc(CLS_AR[z.cls]||'ക്ലാസ് '+z.cls)} · <bdi dir="ltr">${esc(z.m)}</bdi></td></tr>`}pk=k;pc=gk;return h+`<tr class="${g&&!h?'asyl-g':''}"><td class="ac-sb">${z.no<99?z.no:''}</td><td>${esc(z.kitab||(z.sid&&kList(z.cls,z.sid).length===1?kList(z.cls,z.sid)[0].kitab:'')||z.sub)}</td><td class="mc3">${esc(z.from)}</td><td class="mc3">${esc(z.to)}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="mut">മാസ സിലബസ് ചേർത്തിട്ടില്ല.</div>';
+  const monListBody=D.syl.length?`<div class="asyl-ar-wrap" dir="rtl" data-no-tr="1"><table class="asyl-ar mon-ar"><thead><tr><th class="ac-sb">سبق</th><th>الكتاب</th><th class="mc3">من</th><th class="mc3">إلى</th></tr></thead><tbody>${monRows.map(z=>{const gk=z.cls+'|'+z.m,k=gk+'|'+z.no,g=k!==pk;let h='';if(gk!==pc){h=`<tr class="mon-h"><td colspan="4">${esc(CLS_AR[z.cls]||'ക്ലാസ് '+z.cls)} · <bdi dir="ltr">${esc(z.m)}</bdi></td></tr>`}pk=k;pc=gk;return h+`<tr class="${g&&!h?'asyl-g':''}"><td class="ac-sb">${z.no<99?z.no:''}</td><td>${esc(z.kitab||(z.sid&&kList(z.cls,z.sid).length===1?kList(z.cls,z.sid)[0].kitab:'')||z.sub)}</td><td class="mc3">${esc(z.from)}</td><td class="mc3">${esc(z.to)}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="mut">മാസ സിലബസ് ചേർത്തിട്ടില്ല.</div>';
   const tools=sylAcc('monsyl','മാസ സിലബസ്',D.syl.length+' വരികൾ Publish ചെയ്തിട്ടുണ്ട്',addBar('monadd',U.monAdd)+(U.monAdd&&canCtl()?addMonBody:'')+monListBody)+sylAcc('annual','വാർഷിക സിലബസ്','ക്ലാസ് തിരഞ്ഞെടുത്ത് സബക്ക്, കിതാബ് എന്നിവ കാണുക',annualBody)+sylAcc('circlist','സർക്കുലറുകൾ',D.circ.length+' സർക്കുലറുകൾ',addBar('circadd',U.circAdd)+(U.circAdd&&canCtl()?circNewBody:'')+circListBody);
   return kpendCard()+`<section class="card"><div class="sbks">${tools}</div></section>`;
 };
@@ -5553,7 +5553,7 @@ async function sheetPages(x){ensureCss();try{await document.fonts.ready}catch(e)
 async function paginate(B){try{await document.fonts.ready}catch(_){}const m=document.createElement('div');m.className='msr';m.style.cssText='position:fixed;left:-9999px;top:0;width:'+CW+'px;box-sizing:border-box';m.innerHTML=B.map(b=>`<div>${b}</div>`).join('');document.body.appendChild(m);
 await new Promise(r=>setTimeout(r,60));const hs=[...m.children].map(c=>c.getBoundingClientRect().height);m.remove();
 const pages=[[]];let cur=0;B.forEach((b,i)=>{if(cur+hs[i]>AVAIL&&pages[pages.length-1].length){pages.push([]);cur=0}pages[pages.length-1].push(b);cur+=hs[i]});
-return pages.map((p,i)=>`<div class="pg"><div class="frame"></div><div class="cnt">${p.join('')}</div><div class="pn">${i+1}</div></div>`)}
+return pages.map((p,i)=>`<div class="pg" data-no-tr="1"><div class="frame"></div><div class="cnt">${p.join('')}</div><div class="pn">${i+1}</div></div>`)}
 window.__irfPhotoCache=window.__irfPhotoCache||{};
 function _driveFileId(u){const m=String(u||'').match(/(?:[?&]id=|\/d\/)([A-Za-z0-9_-]{15,})/);return m?m[1]:'';}
 function _blobToDataUrl(b){return new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(String(fr.result||''));fr.onerror=no;fr.readAsDataURL(b);});}
@@ -5608,32 +5608,33 @@ const xs=len,tot=3+N*3;put('xref\n0 '+tot+'\n0000000000 65535 f \n');for(let i=1
 const out=new Uint8Array(len);let o=0;parts.forEach(p=>{out.set(p,o);o+=p.length});return out}
 const fileName=x=>(x.name||'FORM').replace(/[\\/:*?"<>|]+/g,' ').trim()||'FORM';
 async function downloadForm(x){if(!x||!seeDocs(x))return;say('PDF തയ്യാറാക്കുന്നു…');try{const pages=await sheetPages(x),jp=[];for(const h of pages)jp.push(await rasterize(h));const blob=new Blob([makePdf(jp)],{type:'application/pdf'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fileName(x)+'.pdf';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);say('PDF ഡൗൺലോഡ് ചെയ്തു.')}catch(e){console.error(e);printFallback(x)}}
-async function previewForm(x){if(!x||!seeDocs(x))return;say('പ്രിവ്യൂ തയ്യാറാക്കുന്നു…');const pages=await sheetPages(x);$('pv')?.remove();const sc=Math.min(1,(innerWidth-20)/PW),v=document.createElement('div');v.id='pv';
+async function previewForm(x){if(!x||!seeDocs(x))return;say('പ്രിവ്യൂ തയ്യാറാക്കുന്നു…');const pages=await sheetPages(x);$('pv')?.remove();const sc=Math.min(1,(innerWidth-20)/PW),v=document.createElement('div');v.id='pv';v.setAttribute('data-no-tr','1');
 v.innerHTML='<div class="pvb">'+pages.map(h=>`<div class="pvp" style="width:${PW*sc}px;height:${PH*sc}px"><div style="width:${PW}px;height:${PH}px;transform:scale(${sc});transform-origin:0 0">${h}</div></div>`).join('')+'</div><div class="pvbar">'+btn('pvdl','Download as PDF',x.id)+btn('pvx','Close','','g')+'</div>';document.body.appendChild(v);v.firstChild.scrollTop=0;try{window.history.pushState({irfPreview:true},'');window.__hd=(window.__hd||0)+1;window.__previewHist=true}catch(e){window.__previewHist=false}}
-async function printFallback(x){say('നേരിട്ട് PDF സാധ്യമായില്ല. പ്രിൻ്റ് ജാലകത്തിൽ "Save as PDF" തിരഞ്ഞെടുക്കുക.');const pages=await sheetPages(x),w=document.createElement('div');w.id='psheet';w.innerHTML=pages.map(h=>h.replace('class="pg"','class="pg spg"')).join('');document.body.appendChild(w);const t=document.title;document.title=fileName(x);window.print();setTimeout(()=>{w.remove();document.title=t},1500)}
+async function printFallback(x){say('നേരിട്ട് PDF സാധ്യമായില്ല. പ്രിൻ്റ് ജാലകത്തിൽ "Save as PDF" തിരഞ്ഞെടുക്കുക.');const pages=await sheetPages(x),w=document.createElement('div');w.id='psheet';w.setAttribute('data-no-tr','1');w.innerHTML=pages.map(h=>h.replace('class="pg"','class="pg spg"')).join('');document.body.appendChild(w);const t=document.title;document.title=fileName(x);window.print();setTimeout(()=>{w.remove();document.title=t},1500)}
 
 
 /* ---- student result certificate ---- */
 function certPage(x,title,rows,res,extra){const z=D.inst.find(i=>i.id==x.inst)||{},y=shownYear(isH(x)?'h':'s')||{};
 const st='font-family:Plus Jakarta Sans,Noto Sans Malayalam,sans-serif;';
-return `<div class="cpg" style="${st}position:relative;width:${PW}px;height:${PH}px;box-sizing:border-box;background:#fff;color:#1b2a28;padding:34px"><div style="box-sizing:border-box;width:100%;height:100%;border:6px double #000;padding:30px 34px;display:block;position:relative"><div style="text-align:center"><img src="${APPLOGO}" style="width:78px;height:78px;object-fit:contain" alt=""/><div style="font-size:26px;font-weight:800;color:#0f6b5c;margin-top:6px">ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്</div><div style="font-size:13px;letter-spacing:3px;color:#667;margin-top:4px">CERTIFICATE OF EXAMINATION RESULT</div><div style="height:2px;background:#0f6b5c;margin:16px 60px 0"></div><div style="font-size:21px;font-weight:700;margin-top:16px">പരീക്ഷാഫല സർട്ടിഫിക്കറ്റ്</div></div>
-<div style="margin-top:26px;display:flex;justify-content:space-between;align-items:flex-start;gap:20px"><div style="font-size:15px;line-height:2.1;flex:1"><div>സ്ഥാപനം: <b>${esc(z.name||iname(x.inst))}</b></div><div>വിദ്യാർത്ഥിയുടെ പേര്: <b style="font-size:19px">${esc(x.name)}</b></div><div>അഡ്മിഷൻ നമ്പർ: <b>${esc(x.id)}</b> &#160;·&#160; ${isH(x)?'ഹിഫ്ള് വിഭാഗം':'ശരീഅത്ത് · ക്ലാസ് '+esc(extra&&extra.cls!=null?extra.cls:x.cls)}</div><div>അധ്യയന വർഷം: <b>${esc(y.name||'')}</b></div><div>പരീക്ഷ: <b>${esc(title)}</b></div></div><div style="width:118px;height:150px;border:2px solid #000;box-sizing:border-box;text-align:center;overflow:hidden;font-size:12px;color:#666;background:#fff">${x.photo?`<img src="${x.photo}" style="width:114px;height:146px;object-fit:cover;display:block" alt=""/>`:'<div style="padding-top:62px">PHOTO</div>'}</div></div>
+return `<div class="cpg" data-no-tr="1" style="${st}position:relative;width:${PW}px;height:${PH}px;box-sizing:border-box;background:#fff;color:#1b2a28;padding:34px"><div style="box-sizing:border-box;width:100%;height:100%;border:6px double #000;padding:30px 34px;display:block;position:relative"><div style="text-align:center"><img src="${APPLOGO}" style="width:78px;height:78px;object-fit:contain" alt=""/><div style="font-size:26px;font-weight:800;color:#0f6b5c;margin-top:6px">IRFANIYYA EDUCATIONAL BOARD</div><div style="font-size:13px;letter-spacing:3px;color:#667;margin-top:4px">CERTIFICATE OF EXAMINATION RESULT</div><div style="height:2px;background:#0f6b5c;margin:16px 60px 0"></div><div style="font-size:20px;font-weight:700;margin-top:16px">EXAMINATION RESULT CERTIFICATE</div></div>
+<div style="margin-top:26px;display:flex;justify-content:space-between;align-items:flex-start;gap:20px"><div style="font-size:15px;line-height:2.1;flex:1"><div>Institution: <b>${esc(z.dname||z.name||iname(x.inst))}</b></div><div>Student Name: <b style="font-size:19px">${esc(x.name)}</b></div><div>Student ID: <b>${esc(x.id)}</b> &#160;·&#160; ${isH(x)?'HIFZ STREAM':'SHAREEATH · CLASS '+esc(extra&&extra.cls!=null?extra.cls:x.cls)}</div><div>Academic Year: <b>${esc(y.name||'')}</b></div><div>Examination: <b>${esc(title)}</b></div></div><div style="width:118px;height:150px;border:2px solid #000;box-sizing:border-box;text-align:center;overflow:hidden;font-size:12px;color:#666;background:#fff">${x.photo?`<img src="${x.photo}" style="width:114px;height:146px;object-fit:cover;display:block" alt=""/>`:'<div style="padding-top:62px">PHOTO</div>'}</div></div>
 ${rows}
 <div style="text-align:center;margin-top:28px"><div style="display:inline-block;padding:10px 38px;border:3px solid ${res.ok?'#1a7f37':'#c62828'};color:${res.ok?'#1a7f37':'#c62828'};font-size:24px;font-weight:800;border-radius:8px">${esc(res.t)}</div></div>
 ${res.note?`<div style="margin-top:18px;font-size:13px;line-height:1.7;color:#333">${res.note}</div>`:''}
-<div style="position:absolute;left:34px;right:34px;bottom:30px;display:flex;justify-content:space-between;font-size:13px;color:#445"><div>തീയതി: ${esc(new Date().toLocaleDateString('en-IN'))}</div><div style="text-align:center"><div style="border-top:1px solid #445;padding-top:4px;min-width:170px">കൺട്രോളർ</div></div></div></div></div>`}
+<div style="position:absolute;left:34px;right:34px;bottom:30px;display:flex;justify-content:space-between;font-size:13px;color:#445"><div>Date: ${esc(new Date().toLocaleDateString('en-IN'))}</div><div style="text-align:center"><div style="border-top:1px solid #445;padding-top:4px;min-width:170px">Controller</div></div></div></div></div>`}
 function certPages(x){const out=[];if(!studentAccessOpen(x))return out;
+const _exEn={half:'Half-Yearly Exam',annual:'Annual Exam',say:'SAY Exam'};
 const tb=(h,r)=>`<table style="width:100%;border-collapse:collapse;margin-top:20px;font-size:15px"><tr>${h.map((c,i)=>`<th style="border:1px solid #889;background:#e6f1ef;padding:8px 10px;text-align:${i?'right':'left'}">${c}</th>`).join('')}</tr>${r.map(q=>`<tr>${q.map((c,i)=>`<td style="border:1px solid #889;padding:8px 10px;text-align:${i?'right':'left'}">${c}</td>`).join('')}</tr>`).join('')}</table>`;
-if(isH(x)){Object.entries(HEX).forEach(([e,t])=>{if(!(D.saccess[stuAccessKey(x,e)]&&D.pub['h'+e]&&x.hm[e]!=null))return;const ok=x.hm[e]>=HPASS;out.push(certPage(x,'ഹിഫ്ള് '+t,tb(['വിഷയം','മാർക്ക്'],[['ഹിഫ്ള് പരീക്ഷ','<b>'+x.hm[e]+'/100</b>']]),{ok,t:ok?'വിജയിച്ചു':'പരാജയപ്പെട്ടു'}))});return out}
+if(isH(x)){Object.entries(HEX).forEach(([e])=>{if(!(D.saccess[stuAccessKey(x,e)]&&D.pub['h'+e]&&x.hm[e]!=null))return;const ok=x.hm[e]>=HPASS;out.push(certPage(x,'Hifz '+(_exEn[e]||e),tb(['Subject','Marks'],[['Hifz Exam','<b>'+x.hm[e]+'/100</b>']]),{ok,t:ok?'PASSED':'FAILED'}))});return out}
 const s=x,old=!Object.keys(s.marks.half).length&&!Object.keys(s.marks.annual).length&&!Object.keys(s.marks.say||{}).length&&s.past.find(r=>r.stream!='hifz'&&r.marks),m=old?old.marks:s.marks;
 ['half','annual','say'].forEach(e=>{const o=old||s;if(!shOpen(s,o,e)||!(m[e]&&m[e].length))return;const pe=e=='annual'&&isPE(o),v=KS(o).map(k=>m[e][k]),c=old?old.cls:s.cls,ok=passed(v,o,e);
-const rows=v.map((q,k)=>[esc(exName(o,e,k)),(q==null?'—':q+(exMax(o,e,k)!=100?'<small>/'+exMax(o,e,k)+'</small>':''))]).concat([['<b>ആകെ</b>','<b>'+v.reduce((a,b)=>a+(b||0),0)+'/'+exTot(o,e)+'</b>']]);
-out.push(certPage(x,pe?'പൊതുപരീക്ഷ':EX[e],tb(['വിഷയം','മാർക്ക്'],rows),{ok,t:ok?'വിജയിച്ചു':'പരാജയപ്പെട്ടു',note:pe&&!old?peRankTxt(s).replace(/<div class="note">/,'<div>'):''},{cls:c}))});return out}
+const rows=v.map((q,k)=>[esc(exName(o,e,k)),(q==null?'—':q+(exMax(o,e,k)!=100?'<small>/'+exMax(o,e,k)+'</small>':''))]).concat([['<b>Total</b>','<b>'+v.reduce((a,b)=>a+(b||0),0)+'/'+exTot(o,e)+'</b>']]);
+out.push(certPage(x,pe?'Public Exam':(_exEn[e]||EX[e]),tb(['Subject','Marks'],rows),{ok,t:ok?'PASSED':'FAILED',note:pe&&!old?peRankTxt(s).replace(/<div class="note">/,'<div>'):''},{cls:c}))});return out}
 function stuCertView(){const x=stu(U.user.id);if(!x)return '';const pages=certPages(x),sc=Math.min(1,(innerWidth-24)/PW);
 const bar=pages.length?`<div class="row cbar">${btn('cprint','Print')}${btn('cdl','Download PDF')}</div>`:'';
-const af=annFail(x),sayOpen=exOK(isH(x)?'hsay':'say'),sr=af&&sayOpen&&sayReq(x),sayC=af&&sayOpen?card('സേ പരീക്ഷ',`<div class="note">${esc(af)}യിൽ പരാജയപ്പെട്ടു. സേ പരീക്ഷ എഴുതാൻ അപേക്ഷിക്കാം.</div>`+(sr?'<div class="ok">സേ പരീക്ഷയ്ക്ക് അപേക്ഷിച്ചു ('+esc(sr.at)+')</div>':btn('sayapply','Apply for Say Exam'))):'';const foot=sayC+`<section class="card" style="gap:10px">${bar}<div class="row" style="justify-content:center">${btn('lo2','Logout','','g')}</div></section>`;return (pages.length?pages.map(h=>`<div class="cwrap" style="width:${PW*sc}px;height:${PH*sc}px;margin:10px auto;box-shadow:0 4px 18px rgba(0,0,0,.25);overflow:hidden;background:#fff"><div style="width:${PW}px;height:${PH}px;transform:scale(${sc});transform-origin:0 0">${h}</div></div>`).join(''):card(esc(x.name),'<div class="note">ഇപ്പോൾ ഫലം ലഭ്യമല്ല. ഫലം Publish ചെയ്തിട്ടില്ല, അല്ലെങ്കിൽ പരീക്ഷാ ലോഗിൻ അടച്ചിരിക്കുന്നു.</div>'))+foot}
+const af=annFail(x),sayOpen=exOK(isH(x)?'hsay':'say'),sr=af&&sayOpen&&sayReq(x),sayC=af&&sayOpen?card('സേ പരീക്ഷ',`<div class="note">${esc(af)}യിൽ പരാജയപ്പെട്ടു. സേ പരീക്ഷ എഴുതാൻ അപേക്ഷിക്കാം.</div>`+(sr?'<div class="ok">സേ പരീക്ഷയ്ക്ക് അപേക്ഷിച്ചു ('+esc(sr.at)+')</div>':btn('sayapply','Apply for Say Exam'))):'';const foot=sayC+`<section class="card" style="gap:10px">${bar}<div class="row" style="justify-content:center">${btn('lo2','Logout','','g')}</div></section>`;return (pages.length?pages.map(h=>`<div class="cwrap" data-no-tr="1" style="width:${PW*sc}px;height:${PH*sc}px;margin:10px auto;box-shadow:0 4px 18px rgba(0,0,0,.25);overflow:hidden;background:#fff"><div style="width:${PW}px;height:${PH}px;transform:scale(${sc});transform-origin:0 0">${h}</div></div>`).join(''):card(esc(x.name),'<div class="note">ഇപ്പോൾ ഫലം ലഭ്യമല്ല. ഫലം Publish ചെയ്തിട്ടില്ല, അല്ലെങ്കിൽ പരീക്ഷാ ലോഗിൻ അടച്ചിരിക്കുന്നു.</div>'))+foot}
 async function certDownload(){const x=stu(U.user.id),pages=certPages(x);if(!pages.length)return;say('PDF തയ്യാറാക്കുന്നു…');try{const jp=[];for(const h of pages)jp.push(await rasterize(h));const blob=new Blob([makePdf(jp)],{type:'application/pdf'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fileName(x)+' Result.pdf';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);say('PDF ഡൗൺലോഡ് ചെയ്തു.')}catch(e){console.error(e);certPrint()}}
-function certPrint(){const x=stu(U.user.id),pages=certPages(x);if(!pages.length)return;$('psheet')?.remove();const w=document.createElement('div');w.id='psheet';w.innerHTML=pages.map(h=>'<div class="spg">'+h+'</div>').join('');document.body.appendChild(w);const t=document.title;document.title=fileName(x)+' Result';window.print();setTimeout(()=>{w.remove();document.title=t},1500)}
+function certPrint(){const x=stu(U.user.id),pages=certPages(x);if(!pages.length)return;$('psheet')?.remove();const w=document.createElement('div');w.id='psheet';w.setAttribute('data-no-tr','1');w.innerHTML=pages.map(h=>'<div class="spg">'+h+'</div>').join('');document.body.appendChild(w);const t=document.title;document.title=fileName(x)+' Result';window.print();setTimeout(()=>{w.remove();document.title=t},1500)}
 
 
 /* ---- say exam applications ---- */
@@ -6224,13 +6225,13 @@ return card(vName(v.n)+' · '+esc(v.year),`<dl>${row('മുഫത്തിഷ�
 const visObj=x=>{const [i,y,n]=String(x).replace(/^V\|/,'').split('|'),v=D.visits[vk(i,y,n)];return{vis:1,id:'V|'+vk(i,y,n),inst:i,name:'Visit '+(iname(i)||i)+' '+y+' '+vName(n),v}};
 const visSee=x=>{const v=x.v;if(!v)return false;const t=U.user.type;if(t=='ctl'||t=='board')return v.st=='sub';if(t=='inst')return U.user.inst==v.inst&&v.st=='sub';if(t=='exam')return v.st=='sub'||v.by==uid();return false};
 async function visitPages(x){const v=x.v,z=D.inst.find(q=>q.id==v.inst)||{},d=v.d,B=[];
-B.push(`<div class="hdr" style="min-height:0"><img class="vlogo" src="${APPLOGO}" alt=""/><div class="ttl" style="font-size:18px;margin:2px 0">ഇർഫാനിയ്യ വിദ്യാഭ്യാസ ബോർഡ്</div><div>ചപ്പാരപ്പടവ്, തളിപ്പറമ്പ്, കണ്ണൂർ, കേരളം - 670581</div><div class="ttl">ശരീഅത്ത് & ഹിഫ്സ് കോളേജ് വിസിറ്റ് ഫോം (${esc(v.year)})</div></div><table class="g"><tr><th>Institution</th><td>${esc(z.name||'')}</td><th>Academic Year</th><td>${esc(v.year)}</td></tr><tr><th>Visit</th><td>${vName(v.n)}</td><th>Date &amp; Time</th><td>${v.date?dmy(v.date):''} ${esc(v.time||'')}</td></tr></table>`);
+B.push(`<div class="hdr" style="min-height:0"><img class="vlogo" src="${APPLOGO}" alt=""/><div class="ttl" style="font-size:18px;margin:2px 0">IRFANIYYA EDUCATIONAL BOARD</div><div>Chapparappadavu, Taliparamba, Kannur, Kerala - 670581</div><div class="ttl">Shareeath &amp; Hifz College Visit Form (${esc(v.year)})</div></div><table class="g"><tr><th>Institution</th><td>${esc(z.name||'')}</td><th>Academic Year</th><td>${esc(v.year)}</td></tr><tr><th>Visit</th><td>${vName(v.n)}</td><th>Date &amp; Time</th><td>${v.date?dmy(v.date):''} ${esc(v.time||'')}</td></tr></table>`);
 VS.forEach((sec0,n)=>{if(n>=10)return;const sec=vSc(sec0,v);B.push(`<div class="sec">${sec.t}</div>`+(n==1||n==3||n==4||n==5||n==7?'<div style="font-size:11px;margin-bottom:3px"><i>'+(sec.hint||'')+'</i></div>':'')+vSecTable(sec,d,true))});
 B.push(`<div class="sec">${VS[10].t}</div><div class="ln" style="white-space:pre-wrap;border:1px solid #777;padding:6px;min-height:80px;margin:0">${esc(d.cm||'')}</div>`);
 const oth=String(v.others||'').split('\n').map(q=>q.trim()).filter(Boolean),vis=[v.byName,...oth];while(vis.length<3)vis.push('');
 const nl=a=>a.map((q,i)=>(i+1)+'. '+esc(q)).join('<br>');
-B.push('<div class="sec" style="text-align:center">Name, Signature and Official Seal of Visitors &amp; Management</div>'+`<table class="g"><tr><th>ആക്ഷൻ / പ്രതിനിധി</th><th>${esc(v.year)} · ${vName(v.n)}</th></tr><tr><td><b>Date and time</b></td><td>${v.date?dmy(v.date):''} ${esc(v.time||'')}</td></tr>`+VS[11].rows.map(r=>`<tr><td><b>${r[1]}</b></td><td>${esc(d[r[0]]||'')||'&#160;'}</td></tr>`).join('')+`<tr><td><b>Name and Sign of Visitors</b></td><td style="height:90px">${nl(vis)}</td></tr><tr><td><b>Sadr Mudarris Sign</b></td><td style="height:48px">&#160;</td></tr><tr><td><b>Committee Representatives &amp; Designation</b></td><td style="height:90px">1.<br>2.<br>3.</td></tr></table>`);
-B.push(`<table class="g"><tr><th>ആകെ ശമ്പളം (എല്ലാ സ്റ്റാഫും)</th><td style="text-align:right"><b>${vRs(vSal(v))}</b></td></tr></table>`);
+B.push('<div class="sec" style="text-align:center">Name, Signature and Official Seal of Visitors &amp; Management</div>'+`<table class="g"><tr><th>Action / Representative</th><th>${esc(v.year)} · ${vName(v.n)}</th></tr><tr><td><b>Date and time</b></td><td>${v.date?dmy(v.date):''} ${esc(v.time||'')}</td></tr>`+VS[11].rows.map(r=>`<tr><td><b>${r[1]}</b></td><td>${esc(d[r[0]]||'')||'&#160;'}</td></tr>`).join('')+`<tr><td><b>Name and Sign of Visitors</b></td><td style="height:90px">${nl(vis)}</td></tr><tr><td><b>Sadr Mudarris Sign</b></td><td style="height:48px">&#160;</td></tr><tr><td><b>Committee Representatives &amp; Designation</b></td><td style="height:90px">1.<br>2.<br>3.</td></tr></table>`);
+B.push(`<table class="g"><tr><th>Total Salary (All Staff)</th><td style="text-align:right"><b>${vRs(vSal(v))}</b></td></tr></table>`);
 B.push('<div class="sec" style="text-align:center;text-decoration:underline">പ്രത്യേക നിർദ്ദേശങ്ങൾ</div><div style="font-size:12px;line-height:1.5"><u>1. വിസിറ്റർമാർക്കുള്ള നിർദ്ദേശം (Instructions to the Visitors):</u><br>വിസിറ്റ് ഫോമിന്റെ ഭാഗങ്ങളുടെ പകർപ്പും (Copy), ഓരോ വിദ്യാർത്ഥിയുടെയും വ്യക്തിഗത മൂല്യനിർണ്ണയ റിപ്പോർട്ടിന്റെ പകർപ്പും (Individual Evaluation Copy) പരിശോധന പൂർത്തിയാകുന്ന മുറയ്ക്ക് സ്ഥാപനത്തിൽ ഏൽപ്പിക്കേണ്ടതാണ്. വിസിറ്റ് ഫോമിന്റെ അസ്സൽ (Original Document) നിശ്ചിത സമയത്തിനകം ഇർഫാനിയ്യ വിദ്യാഭ്യാസ ബോർഡ് ഓഫീസിൽ നേരിട്ട് Submit ചെയ്യേണ്ടതുമാണ്.<br><u>2. സ്റ്റാഫ്, മാനേജ്മെന്റ് പ്രതിനിധികൾക്കുള്ള നിർദ്ദേശം (Instructions to the Staff &amp; Management):</u><br><b>വിസിറ്റിന് ശേഷം കൂടുന്ന പ്രഥമ സ്റ്റാഫ്, മാനേജ്മെന്റ് കമ്മിറ്റി യോഗത്തിൽ തന്നെ ഈ വിസിറ്റ് റിപ്പോർട്ട് സമഗ്രമായി വിലയിരുത്തേണ്ടതാണ്.</b> റിപ്പോർട്ടിൽ \'ഇല്ല\' അല്ലെങ്കിൽ \'E\' ഗ്രേഡ് രേഖപ്പെടുത്തിയിട്ടുള്ള മേഖലകളിലെ പോരായ്മകൾ അടിയന്തരമായി പരിഹരിക്കാൻ ആവശ്യമായ നടപടികൾ സ്വീകരിക്കേണ്ടതുണ്ട്. \'D\' ഗ്രേഡ് ലഭിച്ച ഭാഗങ്ങൾ കൂടുതൽ മെച്ചപ്പെടുത്താനും, അടുത്ത ഇൻസ്പെക്ഷനിൽ എല്ലാ വിഭാഗങ്ങളിലും \'A\' ഗ്രേഡ് കൈവരിക്കാൻ തക്കവണ്ണമുള്ള കൃത്യമായ കർമ്മപദ്ധതികൾ (Action Plan) ആവിഷ്കരിച്ച് നടപ്പിലാക്കേണ്ടതുമാണ്.</div>');
 return paginate(B)}
 function mVisit(){const me=D.mufs.find(m=>m.id==U.user.id)||{insts:[]},il=D.inst.filter(z=>(me.insts||[]).includes(z.id));
@@ -6474,7 +6475,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:393,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:395,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function safeMergeBackup(d){
   const mergeArr=(cur,bk,idFn)=>{
     const m=new Map();
@@ -7213,7 +7214,7 @@ vrun();
 })();
 document.addEventListener('change',e=>{const c=e.target;if(c&&c.classList&&c.classList.contains('qchk')){const d=c.closest('.qtk')?.querySelector('.qdet');if(d)d.hidden=!c.checked}});
 </script>
-<script id="v308-i18n">
+<script id="v395-i18n">
 (function(){
 'use strict';
 const LANG_KEY='irf_lang';
@@ -7573,7 +7574,198 @@ const PHRASES=[
   ['മുഫത്തിഷ് വിസിറ്റ് റിപ്പോർട്ട് Submit ചെയ്താൽ ഇവിടെ കാണാം.','Submitted Mufattish visit reports will appear here.','ಸಲ್ಲಿಸಿದ ಮುಫತ್ತಿಶ್ ಭೇಟಿ ವರದಿಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.','مفتش کی جمع کردہ وزٹ رپورٹس یہاں نظر آئیں گی۔'],
   ['അഭിപ്രായങ്ങൾ','Remarks','ಅಭಿಪ್ರായಗಳು','تجاویز'],
   ['അഭിപ്രായം','Remark','ಅಭಿಪ್ರಾಯ','رائے'],
-  ['കോളേജിന്റെ പേര്','College Name','ಕಾಲೇಜು ಹೆಸರು','کالج کا نام'],
+  ['കോളേജിൻ്റെ പേര്', 'College Name', 'ಕಾಲೇಜು ಹೆಸರು', 'کالج کا نام'],
+  // Added v394 complete UI coverage
+  ['ആപ്പ് തയ്യാറാക്കുന്നു…','Preparing app…','ಆ್ಯಪ್ ಸಿದ್ಧವಾಗುತ್ತಿದೆ…','ایپ تیار ہو رہی ہے…'],
+  ['ലോഗിൻ പരിശോധിക്കുന്നു…','Checking login…','ಲಾಗಿನ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…','لاگ ان چیک ہو رہا ہے…'],
+  ['വിവരങ്ങൾ ലോഡ് ചെയ്യുന്നു…','Loading data…','ಮಾಹಿತಿ ಲೋಡ್ ಆಗುತ್ತಿದೆ…','معلومات لوڈ ہو رہی ہیں…'],
+  ['തയ്യാർ!','Ready!','ಸಿದ್ಧ!','تیار!'],
+  ['ഹോം','Home','ಮುಖಪುಟ','ہوم'],
+  ['സെർച്ച്','Search','ಹುಡುಕಿ','تلاش'],
+  ['രേഖകൾ','Documents','ದಾಖಲೆಗಳು','دستاویزات'],
+  ['വിശദാംശങ്ങൾ','Details','ವಿವರಗಳು','تفصیلات'],
+  ['പഠനകാലം','Study Duration','ಅಧ್ಯಯನದ ಅವಧി','تعلیم کی مدت'],
+  ['മനപ്പാഠം','Memorized','ಕಂಠಪಾಠ','حفظ شدہ'],
+  ['മനഃപാഠം (മാസം തിരിച്ച്)','Memorized (Month-wise)','ಕಂಠಪಾಠ (ತಿಂಗಳವಾರು)','حفظ (ماہ وار)'],
+  ['മുൻ സർവീസ്','Previous Service','ಹಿಂದಿನ ಸೇವೆ','سابقہ سروس'],
+  ['ചേർന്ന ക്ലാസ്','Joined Class','ಸೇರಿದ ತರಗತಿ','شامل کلاس'],
+  ['നിലവിലെ ക്ലാസ്','Current Class','ಪ್ರಸ್ತುತ ತರಗತಿ','موجودہ کلاس'],
+  ['നിലവിലെ മേൽവിലാസം','Present Address','ಪ್ರಸ್ತುತ ವಿಳಾಸ','موجودہ پتہ'],
+  ['പഴയ മേൽവിലാസം','Previous Address','ಹಳೆಯ ವಿಳಾಸ','پرانا پتہ'],
+  ['സ്ഥിരം മേൽവിലാസം തന്നെ','Same as Permanent Address','ಶಾಶ್ವತ ವಿಳಾಸದಂತೆಯೇ','مستقل پتے جیسا'],
+  ['വിദ്യാർത്ഥിയുടെ മേൽവിലാസം തന്നെ','Same as Student Address','ವಿದ್ಯಾರ್ಥಿಯ ವಿಳಾಸದಂತೆಯೇ','طالب علم کے پتے جیسا'],
+  ['ഏൽപ്പിച്ച വിഷയങ്ങൾ','Assigned Subjects','ನಿಯೋಜಿತ ವಿಷಯಗಳು','تفویض کردہ مضامین'],
+  ['വിഷയങ്ങൾ ഏൽപ്പിച്ചിട്ടില്ല','No subjects assigned','ಯಾವುದೇ ವಿಷಯ ನಿಯೋಜಿಸಲಾಗಿಲ್ಲ','کوئی مضمون تفویض نہیں'],
+  ['വിഷയങ്ങളും ചുമതലകളും','Subjects & Duties','ವಿಷಯಗಳು ಮತ್ತು ಜವಾಬ್ದಾರಿಗಳು','مضامین اور فرائض'],
+  ['IDS വിവരങ്ങൾ','IDS Details','IDS ವಿವರಗಳು','IDS تفصیلات'],
+  ['IDS മേഖല & മെമ്പർഷിപ്പ് നമ്പർ','IDS Zone & Membership No.','IDS ವಲಯ ಮತ್ತು ಸದಸ್ಯತ್ವ ಸಂಖ್ಯೆ','IDS زون اور ممبرشپ نمبر'],
+  ['തിരുത്തൽ ചരിത്രം','Edit History','ತಿದ್ದುಪಡಿ ಇತಿഹಾಸ','ترمیم کی تاریخ'],
+  ['അടിസ്ഥാന വിവരങ്ങൾ','Basic Information','ಮೂಲ ಮಾಹಿತಿ','بنیادی معلومات'],
+  ['എമർജൻസി കോൺടാക്ട് നമ്പർ','Emergency Contact Number','ತುರ್ತು ಸಂಪರ್ಕ ಸಂಖ್ಯೆ','ہنگامی رابطہ نمبر'],
+  ['അവസാനം പഠിച്ച സ്കൂൾ','Last Studied School','ಕೊನೆಯದಾಗಿ ಓದಿದ ಶಾಲೆ','آخری اسکول'],
+  ['പഠനം പൂർത്തിയാക്കിയ ക്ലാസും വർഷവും (മദ്രസ)','Completed Class & Year (Madrasa)','ಪೂರ್ಣಗೊಳಿಸಿದ ತರಗತಿ ಮತ್ತು ವರ್ಷ (ಮದ್ರಸಾ)','مکمل کلاس اور سال (مدرسہ)'],
+  ['പഠനം പൂർത്തിയാക്കിയ വർഷം','Year of Completion','ಪೂರ್ಣಗೊಳಿಸಿದ ವರ್ಷ','تکمیل کا سال'],
+  ['കുട്ടിയുമായുള്ള ബന്ധം','Relationship with Student','ವಿದ್ಯಾರ್ಥಿಯೊಂದಿಗಿನ ಸಂಬಂಧ','طالب علم سے رشتہ'],
+  ['മറ്റ് ജീവനക്കാർ: സ്ഥാപനം തിരിച്ച്','Other Staff: Institution-wise','ಇತರ ಸಿಬ್ಬಂದಿ: ಸಂಸ್ಥೆವಾರು','دیگر عملہ: ادارہ وار'],
+  ['സ്ഥാപന ID','Institution ID','ಸಂಸ್ಥೆ ಐಡಿ','ادارہ آئی ڈی'],
+  ['ടീച്ചേഴ്സ് ID','Teacher ID','ಶಿಕ್ಷಕರ ಐಡಿ','ٹیچر آئی ڈی'],
+  ['സ്റ്റാഫ് ID','Staff ID','ಸಿಬ್ಬಂದಿ ಐಡಿ','عملہ آئی ڈی'],
+  ['മെമ്പർ ID','Member ID','ಸದಸ್ಯರ ಐಡಿ','ممبر آئی ڈی'],
+  ['വിവരങ്ങൾ പൂർണ്ണമല്ല','Incomplete details','ವಿವರಗಳು ಅಪೂರ್ಣವಾಗಿವೆ','تفصیلات نامکمل ہیں'],
+  ['ഡ്രാഫ്റ്റായി സൂക്ഷിച്ചിട്ടുണ്ട്','Saved as draft','ಡ್ರಾಫ್ಟ್ ಆಗಿ ಉಳಿಸಲಾಗಿದೆ','ڈرافٹ کے طور پر محفوظ'],
+  ['ഡ്രാഫ്റ്റ് സംരക്ഷിച്ചിട്ടുണ്ട്','Draft saved','ಡ್ರಾಫ್ಟ್ ಉಳಿಸಲಾಗಿದೆ','ڈرافٹ محفوظ ہے'],
+  ['ഡ്രാഫ്റ്റ് മായ്ച്ചു.','Draft cleared.','ಡ್ರಾಫ್ಟ್ ಅಳಿಸಲಾಗಿದೆ.','ڈرافٹ صاف کر دیا گیا۔'],
+  ['പൂരിപ്പിച്ചു','Completed','ಪೂರ್ಣಗೊಳಿಸಲಾಗಿದೆ','مکمل'],
+  ['പൂരിപ്പിച്ചിട്ടില്ല','Not completed','ಪೂರ್ಣಗೊಳಿಸಿಲ್ಲ','نامکمل'],
+  ['വിവരം ചേർത്തിട്ടില്ല','Info not added','ಮಾಹಿತಿ ಸೇರಿಸಲಾಗಿಲ್ಲ','معلومات شامل نہیں'],
+  ['ആധാർ ചേർത്തിട്ടില്ല','Aadhaar not uploaded','ಆಧಾರ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿಲ್ಲ','آدھار اپ لوڈ نہیں'],
+  ['ലിങ്ക് ചേർത്തിട്ടില്ല','Link not added','ಲಿಂಕ್ ಸೇರಿಸಲಾಗಿಲ್ಲ','لنک شامل نہیں'],
+  ['✓ പൂരിപ്പിച്ചു','✓ Completed','✓ ಪೂರ್ಣಗೊಂಡಿದೆ','✓ مکمل'],
+  ['✓ ഫയൽ അപ്‌ലോഡ് ചെയ്തിട്ടുണ്ട്','✓ File uploaded','✓ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ','✓ فائل اپ لوڈ ہو گئی'],
+  ['✓ സർട്ടിഫിക്കറ്റ് അപ്‌ലോഡ് ചെയ്തിട്ടുണ്ട്','✓ Certificate uploaded','✓ ಪ್ರಮಾಣಪತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ','✓ سرٹیفکیٹ اپ لوڈ ہو گیا'],
+  ['⚠ കിതാബ് തീരാത്ത ക്ലാസുകൾ','⚠ Classes with Pending Kitabs','⚠ ಬಾಕಿ ಕಿತಾಬ್‌ಗಳಿರುವ ತರಗತಿಗಳು','⚠ باقی کتب والی کلاسیں'],
+  ['⚠ കിതാബ് തീർന്നിട്ടില്ല','⚠ Kitab not finished','⚠ ಕಿತಾಬ್ ಮುಗಿದಿಲ್ಲ','⚠ کتاب مکمل نہیں ہوئی'],
+  ['ഫോം 2 പൂർണ്ണമല്ല','Form 2 incomplete','ಫಾರ್ಮ್ 2 ಅಪೂರ್ಣವಾಗಿದೆ','فارم 2 نامکمل ہے'],
+  ['ഫോം 2 വിവരങ്ങൾ നിർബന്ധം','Form 2 details required','ಫಾರ್ಮ್ 2 ವಿವರಗಳು ಕಡ್ಡಾಯ','فارم 2 کی تفصیلات لازمی ہیں'],
+  ['ഫോട്ടോ അപ്‌ലോഡ്','Upload Photo','ಫೋಟೋ ಅಪ್‌ಲೋಡ್','تصویر اپ لوڈ'],
+  ['ഫോട്ടോ മാറ്റുക','Change Photo','ಫೋಟೋ ಬದಲಾಯಿಸಿ','تصویر تبدیل کریں'],
+  ['ഫോട്ടോ തയ്യാറായി! ഫോം സേവ് ചെയ്യുമ്പോൾ പ്രൊഫൈലിൽ പതിയും.','Photo ready! It will appear on the profile after saving.','ಫೋಟೋ ಸಿದ್ಧವಾಗಿದೆ! ಉಳಿಸಿದ ನಂತರ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.','تصویر تیار ہے! محفوظ کرنے کے بعد پروفائل پر نظر آئے گی۔'],
+  ['ഫോട്ടോ Google Drive-ൽ സേവ് ചെയ്തു.','Photo saved to Google Drive.','ಫೋಟೋ Google Drive ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ.','تصویر Google Drive میں محفوظ ہو گئی۔'],
+  ['ഫോട്ടോ Google Drive-ലേക്ക് അപ്‌ലോഡ് ചെയ്യുന്നു…','Uploading photo to Google Drive…','ಫೋಟೋ Google Drive ಗೆ ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…','تصویر Google Drive پر اپ لوڈ ہو رہی ہے…'],
+  ['രേഖകൾ Google Drive-ലേക്ക് അപ്‌ലോഡ് ചെയ്യുന്നു…','Uploading documents to Google Drive…','ದಾಖಲೆಗಳು Google Drive ಗೆ ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿವೆ…','دستاویزات Google Drive پر اپ لوڈ ہو رہی ہیں…'],
+  ['രേഖാ അപ്‌ലോഡ് പരാജയപ്പെട്ടു. പ്രൊഫൈലിൽ നിന്ന് വീണ്ടും അപ്‌ലോഡ് ചെയ്യാം.','Document upload failed. You can retry from the profile.','ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ. ಪ್ರೊಫೈಲ್‌ನಿಂದ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.','دستاویز اپ لوڈ ناکام ہو گئی۔ پروفائل سے دوبارہ کوشش کریں۔'],
+  ['ചിത്രം ക്രോപ്പ് ചെയ്തു.','Image cropped.','ಚಿತ್ರ ಕ್ರಾಪ್ ಮಾಡಲಾಗಿದೆ.','تصویر کراپ ہو گئی۔'],
+  ['ക്രോപ്പ് ചെയ്ത ചിത്രം Google Drive-ൽ സേവ് ചെയ്തു.','Cropped image saved to Google Drive.','ಕ್ರಾಪ್ ಮಾಡಿದ ಚಿತ್ರ Google Drive ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ.','کراپ شدہ تصویر Google Drive میں محفوظ ہو گئی۔'],
+  ['ക്രോപ്പ് ചെയ്ത ചിത്രം സേവ് ചെയ്യുന്നു…','Saving cropped image…','ಕ್ರಾಪ್ ಮಾಡಿದ ಚಿತ್ರ ಉಳಿಸಲಾಗುತ್ತಿದೆ…','کراپ شدہ تصویر محفوظ ہو رہی ہے…'],
+  ['ക്രോപ്പ് ചെയ്യാൻ ചിത്രം ലോഡ് ചെയ്യുന്നു…','Loading image to crop…','ಕ್ರಾಪ್ ಮಾಡಲು ಚಿತ್ರ ಲೋಡ್ ಆಗುತ್ತಿದೆ…','کراپ کے لیے تصویر لوڈ ہو رہی ہے…'],
+  ['ഫയൽ വലുപ്പം 3 MB-യിൽ കൂടരുത്!','File size must not exceed 3 MB!','ಫೈಲ್ ಗಾತ್ರ 3 MB ಮೀರಬಾರದು!','فائل کا سائز 3 MB سے زیادہ نہیں ہونا چاہیے!'],
+  ['ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.','Could not read file.','ಫೈಲ್ ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.','فائل پڑھی نہیں جا سکی۔'],
+  ['രേഖ നീക്കം ചെയ്തു.','Document removed.','ದಾಖಲೆ ತೆಗೆದುಹಾಕಲಾಗಿದೆ.','دستاویز ہٹا دی گئی۔'],
+  ['Google Drive അപ്‌ലോഡ് പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കുക.','Google Drive upload failed. Please try again.','Google Drive ಅಪ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.','Google Drive اپ لوڈ ناکام رہا۔ دوبارہ کوشش کریں۔'],
+  ['Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…','Uploading Google Drive backup…','Google Drive ಬ್ಯಾಕಪ್ ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…','Google Drive بیک اپ اپ لوڈ ہو رہا ہے…'],
+  ['Google Drive ബാക്കപ്പ് സേവ് ചെയ്തു:','Google Drive backup saved:','Google Drive ಬ್ಯಾಕಪ್ ಉಳಿಸಲಾಗಿದೆ:','Google Drive بیک اپ محفوظ ہو گیا:'],
+  ['Google Drive-ൽ സേവ് ചെയ്തു:','Saved to Google Drive:','Google Drive ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ:','Google Drive میں محفوظ ہو گیا:'],
+  ['✓ കൺട്രോളർക്ക് എഡിറ്റ് റിക്വസ്റ്റ് അയച്ചു!','✓ Edit request sent to Controller!','✓ ನಿಯಂತ್ರಕರಿಗೆ ತಿದ್ದುಪಡಿ ವಿನಂತಿ ಕಳುಹಿಸಲಾಗಿದೆ!','✓ کنٹرولر کو ترمیم کی درخواست بھیج دی گئی!'],
+  ['അപേക്ഷ കൺട്രോളർക്ക് Submit ചെയ്തു.','Request submitted to Controller.','ವಿನಂತಿಯನ್ನು ನಿಯಂತ್ರಕರಿಗೆ ಸಲ್ಲಿಸಲಾಗಿದೆ.','درخواست کنٹرولر کو جمع کر دی گئی۔'],
+  ['അപേക്ഷ കൺട്രോളർക്ക് അയച്ചിട്ടുണ്ട്; അനുവാദത്തിനായി കാത്തിരിക്കുക.','Request sent to Controller; awaiting approval.','ವಿನಂತಿಯನ್ನು ನಿಯಂತ್ರಕರಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ; ಅನುಮೋದನೆಗಾಗಿ ಕಾಯಿರಿ.','درخواست کنٹرولر کو بھیج دی گئی ہے؛ منظوری کا انتظار کریں۔'],
+  ['എഡിറ്റ് അപേക്ഷകൾ','Edit Requests','ತಿದ್ದುಪಡಿ ವಿನಂತಿಗಳು','ترمیم کی درخواستیں'],
+  ['മുഹഫിൾ','Muhaffil','ಮುಹಫ್ಫಿಜ್','محافظ'],
+  ['മുഹഫിള് (പിന്നീട് ചേർക്കാം)','Muhaffil (can add later)','ಮುಹಫ್ಫಿಜ್ (ನಂತರ ಸೇರಿಸಬಹುದು)','محافظ (بعد میں شامل کر سکتے ہیں)'],
+  ['ഹിഫ്ളിലെ മുഹഫിള്','Hifz Muhaffil','ಹಿಫ್ಜ್ ಮುಹಫ್ಫಿಜ್','حفظ محافظ'],
+  ['ശരീഅത്തിലെ ക്ലാസ്','Shareeath Class','ಶರೀಅತ್ ತರಗತಿ','شریعت کلاس'],
+  ['ക്ലാസ് / മുഹഫിള്','Class / Muhaffil','ತರಗತಿ / ಮುಹಫ್ಫಿಜ್','کلاس / محافظ'],
+  ['ക്ലാസ് ക്രമവും ഹാജർ നിലയും','Class Schedule & Attendance Status','ತರಗತಿ ಕ್ರಮ ಮತ್ತು ಹಾಜರಾತಿ ಸ್ಥಿತಿ','کلاس ترتیب اور حاضری کی صورتحال'],
+  ['ക്ലാസും വിഷയവും','Class & Subject','ತರಗತಿ ಮತ್ತು ವಿಷಯ','کلاس اور مضمون'],
+  ['നടക്കേണ്ട ക്ലാസുകൾ','Scheduled Classes','ನಡೆಯಬೇಕಾದ ತರಗತಿಗಳು','مقررہ کلاسیں'],
+  ['നടന്ന ക്ലാസുകൾ','Classes Held','ನಡೆದ ತರಗತಿಗಳು','منعقدہ کلاسیں'],
+  ['മിസ്സായ ക്ലാസുകൾ','Missed Classes','ತಪ್ಪಿದ ತರಗತಿಗಳು','چھوٹی ہوئی کلاسیں'],
+  ['നടക്കേണ്ടത്','Scheduled','ನಡೆಯಬೇಕಾದವು','مقررہ'],
+  ['നടന്നത്','Held','ನಡೆದವು','منعقدہ'],
+  ['നടന്ന min','Minutes Held','ನಡೆದ ನಿಮಿಷಗಳು','ہونے والے منٹ'],
+  ['കൺട്രോളർ നിശ്ചയിച്ചത്','Set by Controller','ನಿಯಂತ್ರಕರು ನಿಗದಿಪಡಿಸಿದವು','کنٹرولر کا مقرر کردہ'],
+  ['പ്രവൃത്തി ദിവസം','Working Day','ಕೆಲಸದ ದಿನ','کام کا دن'],
+  ['ആകെ പ്രവൃത്തി ദിവസം (Total)','Total Working Days','ಒಟ್ಟು ಕೆಲಸದ ದಿನಗಳು','کل کام کے دن'],
+  ['ആകെ ഹാജർ ദിവസം','Total Attendance Days','ಒಟ್ಟು ಹಾಜರಾತಿ ದಿನಗಳು','کل حاضری کے دن'],
+  ['മാസ ഹാജർ റിപ്പോർട്ട്','Monthly Attendance Report','ಮಾಸಿಕ ಹಾಜರಾತಿ ವರದಿ','ماہانہ حاضری رپورٹ'],
+  ['മാസ അപ്ഡേറ്റ് അനുമതി','Monthly Update Permission','ಮಾಸಿಕ ನವೀಕರಣ ಅನುಮತಿ','ماہانہ اپ ڈیٹ کی اجازت'],
+  ['മാസ അപ്ഡേറ്റ്: ഹിഫ്ള്','Monthly Update: Hifz','ಮಾಸಿಕ ನವೀಕರಣ: ಹಿಫ್ಜ್','ماہانہ اپ ڈیٹ: حفظ'],
+  ['മാസം നടക്കേണ്ട ക്ലാസുകൾ','Classes Scheduled This Month','ಈ ತಿಂಗಳು ನಡೆಯಬೇಕಾದ ತರಗತಿಗಳು','اس ماہ کی مقررہ کلاسیں'],
+  ['മാസ സിലബസ്','Monthly Syllabus','ಮಾಸಿಕ ಪಠ್ಯಕ್ರಮ','ماہانہ نصاب'],
+  ['സർക്കുലറുകൾ','Circulars','ಸುತ್ತೋಲೆಗಳು','سرکلرز'],
+  ['പരീക്ഷാ തീയതികൾ','Exam Dates','ಪರೀಕ್ಷಾ ದಿನಾಂಕಗಳು','امتحانی تاریخیں'],
+  ['ഫലം Publish','Publish Result','ಫಲಿತಾಂಶ ಪ್ರಕಟಿಸಿ','نتیجہ شائع کریں'],
+  ['പരിശോധനാ റിപ്പോർട്ട്','Inspection Report','ಪರಿಶೀಲನಾ ವರದಿ','معائنہ رپورٹ'],
+  ['പരിശോധനാ റിപ്പോർട്ടുകൾ','Inspection Reports','ಪರಿಶೀಲನಾ ವರದಿಗಳು','معائنہ رپورٹس'],
+  ['ചേരലും പിരിയലും','Admissions & Exits','ಪ್ರವೇಶ ಮತ್ತು ನಿರ್ಗಮನ','داخلے اور اخراج'],
+  ['ടിസി / പിരിച്ചുവിടൽ','TC / Dismissal','ಟಿಸಿ / ವಜಾ','ٹی سی / برطرفی'],
+  ['ടിസി: മാറുന്ന സ്ഥാപനം','TC: Transfer Institution','ಟಿಸಿ: ವರ್ಗಾವಣೆ ಸಂಸ್ಥೆ','ٹی سی: منتقلی ادارہ'],
+  ['വർഷാവസാന ക്ലാസ് കയറ്റം','Year-end Class Promotion','ವರ್ಷಾಂತ್ಯದ ತರಗತಿ ಬಡ್ತಿ','سالانہ کلاس پروموشن'],
+  ['പ്രത്യേക ക്ലാസ് കയറ്റം','Special Class Promotion','ವಿಶೇಷ ತರಗತಿ ಬಡ್ತಿ','خصوصی کلاس پروموشن'],
+  ['ഹിഫ്ള് ക്ലാസുകൾ','Hifz Classes','ಹಿಫ್ಜ್ ತರಗತಿಗಳು','حفظ کلاسیں'],
+  ['ഹിഫ്ള് ക്ലാസുകളുടെ രേഖപ്പെടുത്തൽ','Hifz Class Records','ಹಿಫ್ಜ್ ತರಗತಿ ದಾಖಲೆಗಳು','حفظ کلاس ریکارڈ'],
+  ['ഹിഫ്ള്: അധ്യാപക ചുമതല','Hifz: Teacher Assignment','ಹಿಫ್ಜ್: ಶಿಕ್ಷಕರ ನಿಯೋಜನೆ','حفظ: استاد کی ذمہ داری'],
+  ['ഹിഫ്ള്: വർഷം പൂർത്തിയാക്കൽ','Hifz: Year Completion','ಹಿಫ್ಜ್: ವರ್ಷ ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ','حفظ: سال کی تکمیل'],
+  ['ഹിഫ്ള് (100 മാർക്കിന്റെ പരീക്ഷ)','Hifz (100-mark Exam)','ಹಿಫ್ಜ್ (100 ಅಂಕದ ಪರೀಕ್ಷೆ)','حفظ (100 نمبر امتحان)'],
+  ['ഹിഫ്ള് പരീക്ഷ (100-ൽ)','Hifz Exam (out of 100)','ಹಿಫ್ಜ್ ಪರೀಕ್ಷೆ (100 ರಲ್ಲಿ)','حفظ امتحان (100 میں سے)'],
+  ['ഹിഫ്ള് പരീക്ഷ (100)','Hifz Exam (100)','ಹಿಫ್ಜ್ ಪರೀಕ್ಷೆ (100)','حفظ امتحان (100)'],
+  ['വിദ്യാർത്ഥി രേഖ തിരുത്തുക','Edit Student Record','ವಿದ್ಯಾರ್ಥಿ ದಾಖಲೆ ತಿದ್ದುಪಡಿ','طالب علم کا ریکارڈ ترمیم کریں'],
+  ['സ്റ്റാഫ് രേഖ തിരുത്തുക','Edit Staff Record','ಸಿಬ್ಬಂದಿ ದಾಖಲೆ ತಿದ್ದುಪಡಿ','عملہ کا ریکارڈ ترمیم کریں'],
+  ['പുതിയ വിദ്യാർത്ഥിയെ ചേർക്കുക','Add New Student','ಹೊಸ ವಿದ್ಯಾರ್ಥಿ ಸೇರಿಸಿ','نیا طالب علم شامل کریں'],
+  ['വിദ്യാർത്ഥി പ്രവേശനം അടച്ചിരിക്കുന്നു','Student admission is closed','ವಿದ್ಯಾರ್ಥಿ ಪ್ರವೇಶ ಮುಚ್ಚಲಾಗಿದೆ','طلباء کا داخلہ بند ہے'],
+  ['അഡ്മിഷൻ അനുമതി ഇപ്പോൾ അടച്ചിരിക്കുന്നു.','Admission permission is currently closed.','ಪ್ರವೇಶ ಅನುಮತಿ ಪ್ರಸ್ತುತ ಮುಚ್ಚಲಾಗಿದೆ.','داخلہ کی اجازت فی الحال بند ہے۔'],
+  ['സ്റ്റാഫും കുട്ടികളും','Staff & Students','ಸಿಬ್ಬಂದಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳು','عملہ اور طلباء'],
+  ['സദർ മുദരിസും ഭാരവാഹികളും','Sadar Mudarris & Office Bearers','ಸದರ್ ಮುದರ್ರಿಸ್ ಮತ್ತು ಪದಾಧಿಕಾರಿಗಳು','صدر مدرس اور عہدیداران'],
+  ['സ്ഥാപനങ്ങളിൽ നിന്ന് ലഭിച്ച മാർക്ക്','Marks Received from Institutions','ಸಂಸ್ಥೆಗಳಿಂದ ಬಂದ ಅಂಕಗಳು','اداروں سے موصولہ نمبر'],
+  ['സ്ഥാപനങ്ങളിൽ നിന്ന് ലഭിച്ച മാസ റിപ്പോർട്ട്','Monthly Reports from Institutions','ಸಂಸ್ಥೆಗಳಿಂದ ಬಂದ ಮಾಸಿಕ ವರದಿಗಳು','اداروں سے موصولہ ماہانہ رپورٹس'],
+  ['പുതിയ അധ്യയന വർഷം തുടങ്ങുക','Start New Academic Year','ಹೊಸ ಶೈಕ್ಷಣಿಕ ವರ್ಷ ಪ್ರಾರಂಭಿಸಿ','نیا تعلیمی سال شروع کریں'],
+  ['പുതിയ കൺട്രോളർ','New Controller','ಹೊಸ ನಿಯಂತ್ರಕ','نیا کنٹرولر'],
+  ['പുതിയ ബോർഡ് അംഗം','New Board Member','ಹೊಸ ಮಂಡಳಿ ಸದಸ್ಯ','نیا بورڈ ممبر'],
+  ['പുതിയ മുഫത്തിഷ്','New Mufattish','ಹೊಸ ಮುಫತ್ತಿಶ್','نیا مفتش'],
+  ['പുതിയ വിഷയം','New Subject','ಹೊಸ ವಿಷಯ','نیا مضمون'],
+  ['മറ്റ് വിഷയങ്ങൾ','Other Subjects','ಇತರ ವಿಷಯಗಳು','دیگر مضامین'],
+  ['മറ്റ് വിസിറ്റർമാർ','Other Visitors','ಇತರ ಸಂದರ್ಶಕರು','دیگر معائنہ کار'],
+  ['സബഖ്','Sabaq','ಸಬಕ್','سبق'],
+  ['വിഷയം / ഹോസ്റ്റൽ','Subject / Hostel','ವಿಷಯ / ಹಾಸ್ಟೆಲ್','مضمون / ہاسٹل'],
+  ['ഹോസ്റ്റൽ അറ്റൻഡൻസ്','Hostel Attendance','ಹಾಸ್ಟೆಲ್ ಹಾಜರಾತಿ','ہاسٹل حاضری'],
+  ['പരാജയപ്പെട്ട കുട്ടി','Failed Student','ಅನುತ್ತೀರ್ಣ ವಿದ್ಯಾರ್ಥಿ','ناکام طالب علم'],
+  ['പരാജയം','Failed','ಅನುತ್ತೀರ್ಣ','ناکام'],
+  ['റാങ്ക്','Rank','ರ‍್ಯಾಂಕ್','درجہ'],
+  ['റിസൾട്ട്','Result','ಫಲಿತಾಂಶ','نتیجہ'],
+  ['കാണുന്നു','Viewing','ನೋಡಲಾಗುತ್ತಿದೆ','دیکھ رہے ہیں'],
+  ['പുതിയത്','New','ಹೊಸದು','نیا'],
+  ['പാഠം മുതൽ','Lesson From','ಪಾಠ ಇಂದ','سبق سے'],
+  ['പാഠം വരെ','Lesson To','ಪಾಠ ವರೆಗೆ','سبق تک'],
+  ['എല്ലാ വർഷങ്ങളും','All Years','ಎಲ್ಲಾ ವರ್ಷಗಳು','تمام سال'],
+  ['എവിടെ തിരയണം','Search Where','ಎಲ್ಲಿ ಹುಡುಕಬೇಕು','کہاں تلاش کریں'],
+  ['എല്ലാ സ്റ്റാഫും','All Staff','ಎಲ್ಲಾ ಸಿಬ್ಬಂದಿ','تمام عملہ'],
+  ['കണ്ടെത്തിയില്ല','Not found','ಕಂಡುಬಂದಿಲ್ಲ','نہیں ملا'],
+  ['ആക്ഷൻ / പ്രതിനിധി','Action / Representative','ಕ್ರಿಯೆ / ಪ್ರತಿನಿಧಿ','عمل / نمائندہ'],
+  ['ആകെ ശമ്പളം (എല്ലാ സ്റ്റാഫും)','Total Salary (All Staff)','ಒಟ್ಟು ವೇತನ (ಎಲ್ಲಾ ಸಿಬ್ಬಂದಿ)','کل تنخواہ (تمام عملہ)'],
+  ['കൂടുതൽ / കുറവ്','Excess / Shortage','ಹೆಚ್ಚು / ಕಡಿಮೆ','زیادہ / کمی'],
+  ['ഈ സ്ഥാപനത്തിലെ വിസിറ്റുകൾ','Visits to This Institution','ಈ ಸಂಸ್ಥೆಯ ಭೇಟಿಗಳು','اس ادارے کے وزٹس'],
+  ['പ്രിൻ്റ് ചെയ്ത് ഉറപ്പാക്കി Submit','Preview & Confirm Before Submit','ಪ್ರಿಂಟ್ ಪರಿಶೀಲಿಸಿ Submit ಮಾಡಿ','پرنٹ کی تصدیق کر کے Submit کریں'],
+  ['ജോലി സമയം (ഫുൾ ടൈം / പാർട്ട് ടൈം)','Work Time (Full Time / Part Time)','ಕೆಲಸದ ಸಮಯ (ಪೂರ್ಣ / ಅರೆಕಾಲಿಕ)','کام کا وقت (فل ٹائم / پارٹ ٹائم)'],
+  ['അഫിലിയേഷൻ നമ്പർ നിർബന്ധമാണ് (ഇതാണ് സ്ഥാപനത്തിന്റെ ID).','Affiliation number is required (this is the Institution ID).','ಸಂಯೋಜನೆ ಸಂಖ್ಯೆ ಕಡ್ಡಾಯ (ಇದೇ ಸಂಸ್ಥೆಯ ಐಡಿ).','الحاق نمبر لازمی ہے (یہی ادارے کی آئی ڈی ہے)۔'],
+  ['പാസ്‌പോർട്ട് സൈസ് ഫോട്ടോ നിർബന്ധമാണ്.','Passport-size photo is required.','ಪಾಸ್‌ಪೋರ್ಟ್ ಅಳತೆಯ ಫೋಟೋ ಕಡ್ಡಾಯ.','پاسپورٹ سائز تصویر لازمی ہے۔'],
+  ['മേൽവിലാസത്തിലെ എല്ലാ വിവരങ്ങളും (6 അക്ക പിൻകോഡ് ഉൾപ്പെടെ) നിർബന്ധമായി പൂരിപ്പിക്കുക.','Please fill all address fields (including 6-digit PIN code).','ವಿಳಾಸದ ಎಲ್ಲಾ ವಿವರಗಳನ್ನು (6 ಅಂಕಿಯ ಪಿನ್ ಕೋಡ್ ಸೇರಿದಂತೆ) ತುಂಬಿಸಿ.','پتے کی تمام تفصیلات (6 ہندسوں کے پن کوڈ سمیت) پُر کریں۔'],
+  ['പിൻകോഡ് കൃത്യം 6 അക്കം ആയിരിക്കണം.','PIN code must be exact 6 digits.','ಪಿನ್ ಕೋಡ್ ನಿಖರವಾಗಿ 6 ಅಂಕಿಗಳಾಗಿರಬೇಕು.','پن کوڈ ٹھیک 6 ہندسوں کا ہونا چاہیے۔'],
+  ['പിൻകോഡ് കൃത്യം 6 അക്കം നൽകുക.','Enter exact 6-digit PIN code.','ನಿಖರವಾಗಿ 6 ಅಂಕಿಯ ಪಿನ್ ಕೋಡ್ ನಮೂದಿಸಿ.','ٹھیک 6 ہندسوں کا پن کوڈ درج کریں۔'],
+  ['വിദ്യാർത്ഥിയുടെ ബർത്ത് സർട്ടിഫിക്കറ്റ് അപ്‌ലോഡ് നിർബന്ധമാണ്.','Student birth certificate upload is required.','ವಿದ್ಯಾರ್ಥಿಯ ಜನನ ಪ್ರಮಾಣಪತ್ರ ಅಪ್‌ಲೋಡ್ ಕಡ್ಡಾಯ.','طالب علم کا پیدائشی سرٹیفکیٹ اپ لوڈ کرنا لازمی ہے۔'],
+  ['ടിക്ക് ചെയ്ത യോഗ്യതകളുടെ സ്ഥാപനം/വിഷയം/വർഷം എന്നിവ നിർബന്ധമായി പൂരിപ്പിക്കുക.','Fill institution/subject/year for all selected qualifications.','ಆಯ್ಕೆಮಾಡಿದ ಅರ್ಹತೆಗಳ ಸಂಸ್ಥೆ/ವಿಷಯ/ವರ್ಷ ತುಂಬಿಸಿ.','منتخب کردہ قابلیت کا ادارہ/مضمون/سال پُر کریں۔'],
+  ['ID അല്ലെങ്കിൽ Password തെറ്റാണ്.','Incorrect ID or Password.','ಐಡಿ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ.','آئی ڈی یا پاس ورڈ غلط ہے۔'],
+  ['Login ID അല്ലെങ്കിൽ Password തെറ്റാണ്.','Incorrect Login ID or Password.','ಲಾಗಿನ್ ಐಡಿ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ.','لاگ ان آئی ڈی یا پاس ورڈ غلط ہے۔'],
+  ['ID അല്ലെങ്കിൽ ജനനത്തീയതി തെറ്റാണ്.','Incorrect ID or Date of Birth.','ಐಡಿ ಅಥವಾ ಜನ್ಮ ದಿನಾಂಕ ತಪ್ಪಾಗಿದೆ.','آئی ڈی یا تاریخ پیدائش غلط ہے۔'],
+  ['ID നമ്പറും ജനനത്തീയതിയും നൽകുക.','Enter ID number and Date of Birth.','ಐಡಿ ಸಂಖ್ಯೆ ಮತ್ತು ಜನ್ಮ ದಿನಾಂಕ ನಮೂದಿಸಿ.','آئی ڈی نمبر اور تاریخ پیدائش درج کریں۔'],
+  ['ID-യും Password-ഉം നൽകുക.','Enter ID and Password.','ಐಡಿ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ.','آئی ڈی اور پاس ورڈ درج کریں۔'],
+  ['രണ്ട് പാസ്‌വേഡുകളും ഒരുപോലെയല്ല.','Passwords do not match.','ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.','دونوں پاس ورڈ ایک جیسے نہیں ہیں۔'],
+  ['പുതിയ പാസ്‌വേഡ് വിജയകരമായി സെറ്റ് ചെയ്തു.','New password set successfully.','ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಯಶಸ್ವಿಯಾಗಿ ಹೊಂದಿಸಲಾಗಿದೆ.','نیا پاس ورڈ کامیابی سے سیٹ ہو گیا۔'],
+  ['ഡാറ്റ ലോഡ് ചെയ്യാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിക്കുക.','Could not load data. Please check your internet.','ಮಾಹಿತಿ ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ.','ڈیٹا لوڈ نہیں ہو سکا۔ انٹرنیٹ چیک کریں۔'],
+  ['ഡാറ്റ സേവ് ചെയ്യാൻ അനുമതിയില്ല.','No permission to save data.','ಮಾಹಿತಿ ಉಳಿಸಲು ಅನುಮತಿಯಿಲ್ಲ.','ڈیٹا محفوظ کرنے کی اجازت نہیں ہے۔'],
+  ['കൂടുതൽ തവണ ശ്രമിച്ചു. കുറച്ചു കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക.','Too many attempts. Please try again shortly.','ಹೆಚ್ಚು ಬಾರಿ ಪ್ರಯತ್ನಿಸಲಾಗಿದೆ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಪ್ರಯತ್ನಿಸಿ.','بہت زیادہ کوششیں ہوئیں۔ کچھ دیر بعد دوبارہ کوشش کریں۔'],
+  ['ഈ മാസത്തെ അപ്ഡേറ്റ് കൺട്രോളർ തുറന്നിട്ടില്ല.','Controller has not opened this month update.','ಈ ತಿಂಗಳ ನವೀಕರಣವನ್ನು ನಿಯಂತ್ರಕರು ತೆರೆದಿಲ್ಲ.','کنٹرولر نے اس ماہ کی اپ ڈیٹ نہیں کھولی۔'],
+  ['ഈ പരീക്ഷയുടെ മാർക്ക് ഇതിനകം Submit ചെയ്തിട്ടുണ്ട്.','Marks for this exam are already submitted.','ಈ ಪರೀಕ್ಷೆಯ ಅಂಕಗಳನ್ನು ಈಗಾಗಲೇ ಸಲ್ಲಿಸಲಾಗಿದೆ.','اس امتحان کے نمبر پہلے ہی جمع ہو چکے ہیں۔'],
+  ['പ്രിവ്യൂ തയ്യാറാക്കുന്നു…','Preparing preview…','ಪೂರ್ವವೀಕ್ಷಣೆ ಸಿದ್ಧವಾಗುತ್ತಿದೆ…','پیش نظارہ تیار ہو رہا ہے…'],
+  ['സേവ് ചെയ്തു.','Saved.','ಉಳಿಸಲಾಗಿದೆ.','محفوظ ہو گیا۔'],
+  ['മാറ്റമൊന്നുമില്ല.','No changes.','ಯಾವುದೇ ಬದಲಾವಣೆ ಇಲ್ಲ.','کوئی تبدیلی نہیں۔'],
+  ['നീക്കം ചെയ്തു.','Removed.','ತೆಗೆದುಹಾಕಲಾಗಿದೆ.','ہٹا دیا گیا۔'],
+  ['കയറ്റം നൽകി.','Promoted.','ಬಡ್ತಿ ನೀಡಲಾಗಿದೆ.','ترقی دی گئی۔'],
+  ['ട്രാൻസ്ഫർ ചെയ്തു.','Transferred.','ವರ್ಗಾಯಿಸಲಾಗಿದೆ.','منتقل کر دیا گیا۔'],
+  ['ഡിവിഷൻ ഒഴിവാക്കി.','Divisions removed.','ವಿಭಾಗಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ.','ڈویژن ہٹا دی گئی۔'],
+  ['ശരി.','OK.','ಸರಿ.','ٹھیک ہے۔'],
+  ['(അധിക വിഷയം)','(Extra Subject)','(ಹೆಚ್ಚುವರಿ ವಿಷಯ)','(اضافی مضمون)'],
+  ['(ഓപ്ഷണൽ)','(Optional)','(ಐಚ್ಛಿಕ)','(اختیاری)'],
+  ['(നിർബന്ധം)','(Required)','(ಕಡ್ಡಾಯ)','(لازمی)'],
+  ['* നിർബന്ധം','* Required','* ಕಡ್ಡಾಯ','* لازمی'],
+  ['— : ആ സ്ഥാപനത്തിൽ ആ ക്ലാസ് ഇല്ല. കൂടുതൽ ക്ലാസുകൾ കാണാൻ പട്ടിക വശത്തേക്ക് നീക്കുക.','— : Class not available in that institution. Scroll horizontally to view more classes.','— : ಆ ಸಂಸ್ಥೆಯಲ್ಲಿ ಆ ತರಗತಿ ಇಲ್ಲ. ಹೆಚ್ಚು ತರಗತಿಗಳನ್ನು ನೋಡಲು ಪಟ್ಟಿಯನ್ನು ಬದಿಗೆ ಸರಿಸಿ.','— : اس ادارے میں وہ کلاس نہیں ہے۔ مزید کلاسیں دیکھنے کے لیے جدول کو دائیں بائیں اسکرول کریں۔'],
+  ['ഇതുവരെ ഒന്നുമില്ല.','Nothing yet.','ಇನ್ನೂ ಏನೂ ಇಲ್ಲ.','ابھی تک کچھ نہیں۔'],
+  ['സിലബസ്','Syllabus','ಪಠ್ಯಕ್ರಮ','نصاب'],
+  ['വിവരങ്ങൾ ചേർത്ത് സേവ് ചെയ്യുക.','Fill in details and save.','ವಿವರಗಳನ್ನು ತುಂಬಿ ಉಳಿಸಿ.','تفصیلات پُر کر کے محفوظ کریں۔'],
+  ['പഠനം','Study','ಅಧ್ಯಯನ','تعلیم'],
+  ['നിലവിലുണ്ട്','Active','ಸಕ್ರಿಯ','فعال'],
+  ['ഇല്ല.','No.','ಇಲ್ಲ.','نہیں۔'],
+  ['ഉണ്ട്.','Yes.','ಇದೆ.','جی ہاں۔'],
+  ['വയസ്സ്','Years','ವರ್ಷ','سال'],
+
   ['കോളേജിന്റെ പേര്, സ്ഥലം','College Name & Place','ಕಾಲೇಜು ಹೆಸರು, ಸ್ಥಳ','کالج کا نام و مقام'],
   ['കോളേജ്','College','ಕಾಲೇಜು','کالج']
 ];
@@ -7703,21 +7895,34 @@ const TOKENS=[
 ];
 
 const IDX={en:1,kn:2,ur:3};
-const normMl=s=>String(s||'').replace(/\u0D30\u0D4D\u200D/g,'\u0D7C').replace(/\u0D32\u0D4D\u200D/g,'\u0D7D').replace(/\u0D33\u0D4D\u200D/g,'\u0D7E').replace(/\u0D28\u0D4D\u200D/g,'\u0D7B').replace(/\u0D23\u0D4D\u200D/g,'\u0D7A');
+const AR_RE=/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+const normMl=s=>String(s||'')
+  .replace(/\u0D30\u0D4D\u200D/g,'\u0D7C')
+  .replace(/\u0D32\u0D4D\u200D/g,'\u0D7D')
+  .replace(/\u0D33\u0D4D\u200D/g,'\u0D7E')
+  .replace(/\u0D28\u0D4D\u200D/g,'\u0D7B')
+  .replace(/\u0D23\u0D4D\u200D/g,'\u0D7A')
+  .replace(/\u0D7B\u0D4D\u0D31/g,'\u0D28\u0D4D\u0D31')
+  .replace(/\u0D28\u0D4D\u200D\u0D4D\u0D31/g,'\u0D28\u0D4D\u0D31')
+  .replace(/\u200C/g,'')
+  .replace(/[\u2018\u2019]/g,"'");
 const PMAP=new Map();
 PHRASES.forEach(p=>{PMAP.set(normMl(p[0]).replace(/\s+/g,' ').trim(),p)});
-// Auto-merge short single/two-word PHRASES into TOKENS so compound strings like "ശരീഅത്ത് വിദ്യാർത്ഥികൾ" or "മുദരിസ് (സദർ ...)" translate 100% cleanly!
+// Safe word-boundary tokens ONLY (never slice inside a Malayalam word!)
 const TMAP=new Map();
-TOKENS.forEach(t=>TMAP.set(normMl(t[0]),t));
-PHRASES.forEach(p=>{const k=normMl(p[0]).trim();if(k.length<=24&&!/[.:!?(){}]/.test(k)&&!TMAP.has(k))TMAP.set(k,p)});
-const TSORT=[...TMAP.values()].map(t=>[normMl(t[0]),t[1],t[2],t[3]]).sort((a,b)=>b[0].length-a[0].length);
+TOKENS.forEach(t=>TMAP.set(normMl(t[0]).trim(),t));
+PHRASES.forEach(p=>{
+  const k=normMl(p[0]).replace(/\s+/g,' ').trim();
+  if(k.length<=28&&!/[.:!?(){}\[\]]/.test(k)&&!TMAP.has(k))TMAP.set(k,p);
+});
+const TSORT=[...TMAP.entries()].sort((a,b)=>b[0].length-a[0].length);
 const escRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-const TOKEN_RE=new RegExp(TSORT.map(t=>escRe(t[0])).join('|'),'g');
+const TOKEN_RE=new RegExp('(?<![\\u0D00-\\u0D7F])(?:'+TSORT.map(t=>escRe(t[0])).join('|')+')(?![\\u0D00-\\u0D7F])','g');
 
 let curLang=(()=>{try{const v=localStorage.getItem(LANG_KEY);return VALID.has(v)?v:null}catch(_){return null}})();
 
 function trText(raw,lang){
-  if(!raw||lang==='ml'||!ML_RE.test(raw))return raw;
+  if(!raw||lang==='ml'||AR_RE.test(raw)||!ML_RE.test(raw))return raw;
   const idx=IDX[lang];if(!idx)return raw;
   const m=/^(\s*)([\s\S]*?)(\s*)$/.exec(raw);
   if(!m)return raw;
@@ -7725,43 +7930,50 @@ function trText(raw,lang){
   const norm=core.replace(/\s+/g,' ');
   const exact=PMAP.get(norm);
   if(exact)return lead+exact[idx]+trail;
-  // Handle trailing colon / asterisk / period cleanly
-  const pm=/^(.*?)([\s:*.,…!?·]+)$/.exec(norm);
+  // Strip common leading/trailing symbols or trailing counts like "(2)" cleanly
+  const pm=/^([✓⚠•·—–\-+\s]*)(.*?)([\s:*.,…!?·]+|\s*\(\d+\)|\s*:\s*[\d/]+)?$/.exec(norm);
   if(pm){
-    const ex2=PMAP.get(pm[1].trim());
-    if(ex2)return lead+ex2[idx]+pm[2]+trail;
+    const ex2=PMAP.get(pm[2].trim());
+    if(ex2)return lead+pm[1]+ex2[idx]+(pm[3]||'')+trail;
   }
-  // Longer-first token translation
+  // Safe whole-word token replacement (never cuts mid-word!)
   const out=core.replace(TOKEN_RE,w=>{const t=TMAP.get(w);return t?t[idx]:w});
   return lead+out+trail;
 }
 
 const SKIP_TAGS=new Set(['SCRIPT','STYLE','NOSCRIPT','TEXTAREA','CODE','PRE']);
+const NO_TR_SEL='button:not(.tile):not(.sbkh):not(.sp-doc-btn):not(.sp-fd-btn):not(.stf-acc-btn):not(.acc),[data-no-tr],.no-tr,[data-ar],[data-kitab],.asyl-ar,.asyl-ar-wrap,.mon-ar,.sf-ar1,.sf-ar2,.sf-ar3,.sp-ar,#pv,#psheet,.pg,.cpg,.cwrap,.msr';
 let translating=false;
 
 function applyNode(n,lang){
   if(!n||n.nodeType!==3)return;
   const p=n.parentElement;
-  if(!p||SKIP_TAGS.has(p.tagName)||p.closest('[data-no-tr],.no-tr'))return;
-  if(n._irfOrig===undefined){
-    if(!ML_RE.test(n.nodeValue))return;
-    n._irfOrig=n.nodeValue;
+  if(!p||SKIP_TAGS.has(p.tagName)||p.closest(NO_TR_SEL))return;
+  const cur=n.nodeValue;
+  if(n._irfOrig===undefined||(n._irfLast!==undefined&&cur!==n._irfLast)){
+    if(AR_RE.test(cur)||!ML_RE.test(cur)){n._irfOrig=undefined;n._irfLast=undefined;return;}
+    n._irfOrig=cur;
   }
+  if(AR_RE.test(n._irfOrig))return;
   const want=lang==='ml'?n._irfOrig:trText(n._irfOrig,lang);
-  if(n.nodeValue!==want)n.nodeValue=want;
+  n._irfLast=want;
+  if(cur!==want)n.nodeValue=want;
 }
 
 function applyAttrs(el,lang){
-  if(!el||el.nodeType!==1||el.hasAttribute('data-no-tr')||el.closest('[data-no-tr],.no-tr'))return;
+  if(!el||el.nodeType!==1||SKIP_TAGS.has(el.tagName)||el.closest(NO_TR_SEL))return;
   ['placeholder','title','aria-label'].forEach(at=>{
     if(!el.hasAttribute(at))return;
     const cur=el.getAttribute(at)||'';
     if(!el._irfAt)el._irfAt={};
-    if(el._irfAt[at]===undefined){
-      if(!ML_RE.test(cur))return;
+    if(!el._irfAtLast)el._irfAtLast={};
+    if(el._irfAt[at]===undefined||(el._irfAtLast[at]!==undefined&&cur!==el._irfAtLast[at])){
+      if(AR_RE.test(cur)||!ML_RE.test(cur)){delete el._irfAt[at];delete el._irfAtLast[at];return;}
       el._irfAt[at]=cur;
     }
+    if(AR_RE.test(el._irfAt[at]))return;
     const want=lang==='ml'?el._irfAt[at]:trText(el._irfAt[at],lang);
+    el._irfAtLast[at]=want;
     if(cur!==want)el.setAttribute(at,want);
   });
 }
@@ -7885,9 +8097,12 @@ const runTr=()=>{
 new MutationObserver(muts=>{
   if(translating||!curLang||curLang==='ml')return;
   if(lq)return;
-  if(muts.every(m=>m.target&&m.target.closest&&m.target.closest('#irfLangOv,[data-no-tr]')))return;
+  if(muts.every(m=>{
+    const el=m.target&&m.target.nodeType===1?m.target:m.target?.parentElement;
+    return !el||(el.closest&&el.closest('#irfLangOv,'+NO_TR_SEL));
+  }))return;
   lq=requestAnimationFrame(runTr);
-}).observe(document.body,{childList:true,subtree:true});
+}).observe(document.body,{childList:true,subtree:true,characterData:true});
 
 // Initial apply + First-open prompt!
 if(curLang){
@@ -7960,7 +8175,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v393-firebase-bridge">
+<script id="v395-firebase-bridge">
 (function(){
 'use strict';
 
@@ -11808,7 +12023,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:393,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:395,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -11984,7 +12199,7 @@ window.sendCloudPwReset=async function(email,id){
   }
 };
 window.irfCloud={
-  version:393,
+  version:395,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -11995,7 +12210,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v393-splash-script">
+<script id="v395-splash-script">
 (function(){
   try{
     var logoSrc=(typeof APPLOGO==='string'&&APPLOGO)?APPLOGO:'./icon-192.png';
