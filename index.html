@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v383-splash-style">
+<style id="v384-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v383-upload-style">
+<style id="v384-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v383-crop-style">
+<style id="v384-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v383-polish-style">
+<style id="v384-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v383-slots-style">
+<style id="v384-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
@@ -857,7 +857,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v383-com2-style">
+<style id="v384-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -913,7 +913,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v383-addr-lock-style">
+<style id="v384-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -942,7 +942,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v383-qdet-style">
+<style id="v384-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4322,7 +4322,7 @@ function personIncompleteReasons(x){
   if(!x.stream){
     const _fd=x.fd||{};
     const _pin=String(_fd.pa_pin||'').replace(/\D/g,'');
-    const _emOk=(typeof window._emergListComplete==='function'&&Array.isArray(_fd.emergList)&&_fd.emergList.length)?window._emergListComplete(_fd.emergList):!!String(_fd.emerg||'').trim();if(!_fd.father||!_fd.marital||!_emOk||!_fd.email||!_fd.ids)r.push('ഫോം 1 വിവരങ്ങൾ');
+    const _emOk=(typeof window._emergListComplete==='function'&&Array.isArray(_fd.emergList)&&_fd.emergList.length)?window._emergListComplete(_fd.emergList):!!String(_fd.emerg||'').trim();if(!_fd.father||!_fd.marital||!_emOk||!_fd.ids)r.push('ഫോം 1 വിവരങ്ങൾ');
     if(!_fd.pa_house||!_fd.pa_place||_pin.length!==6||!_fd.pa_post||!_fd.pa_dist||!_fd.pa_state)r.push('മേൽവിലാസം');
     if(isTeacherKind(x.kind)){
       if(typeof RQ!=='undefined')RQ.forEach(([k,l])=>{if(_fd['rq_'+k]==='1'&&(!_fd['rq_'+k+'_i']||!/^\d{4}$/.test(String(_fd['rq_'+k+'_y']||''))))r.push(l+' വിവരം');});
@@ -6330,7 +6330,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:383,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:384,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function safeMergeBackup(d){
   const mergeArr=(cur,bk,idFn)=>{
     const m=new Map();
@@ -7816,7 +7816,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v383-firebase-bridge">
+<script id="v384-firebase-bridge">
 (function(){
 'use strict';
 
@@ -9777,50 +9777,7 @@ function _pinStatusEl(inpEl){
   }
   return el;
 }
-function _ensurePostDatalist(){
-  let dl=document.getElementById('i_post_list');
-  if(!dl){
-    dl=document.createElement('datalist');
-    dl.id='i_post_list';
-    document.body.appendChild(dl);
-  }
-  const postInp=document.getElementById('i_post');
-  if(postInp)postInp.setAttribute('list','i_post_list');
-  return dl;
-}
-async function lookupIndianPin(pin,inpEl){
-  if(!/^\d{6}$/.test(pin)||pin===_lastFetchedPin)return;
-  _lastFetchedPin=pin;
-  const st=_pinStatusEl(inpEl);
-  if(st){st.style.color='#1553b8';st.textContent='പിൻകോഡ് വിവരങ്ങൾ ശേഖരിക്കുന്നു…';}
-  try{
-    const resp=await fetch('https://api.postalpincode.in/pincode/'+pin);
-    const data=await resp.json();
-    const row=Array.isArray(data)&&data[0];
-    if(!row||row.Status!=='Success'||!Array.isArray(row.PostOffice)||!row.PostOffice.length){
-      if(st){st.style.color='#b91c1c';st.textContent='ഈ പിൻകോഡ് കണ്ടെത്താനായില്ല — നേരിട്ട് ടൈപ്പ് ചെയ്യുക';}
-      return;
-    }
-    const list=row.PostOffice;
-    const first=list[0];
-    const postEl=document.getElementById('i_post');
-    const distEl=document.getElementById('i_district');
-    const stateEl=document.getElementById('i_state');
-    const dl=_ensurePostDatalist();
-    const uniqueNames=[...new Set(list.map(p=>p.Name).filter(Boolean))];
-    dl.innerHTML=uniqueNames.map(n=>'<option value="'+esc(n)+'"></option>').join('');
-    if(postEl&&!postEl.value.trim())postEl.value=first.Name||'';
-    else if(postEl&&uniqueNames.length)postEl.value=first.Name||'';
-    if(distEl)distEl.value=first.District||'';
-    if(stateEl)stateEl.value=first.State||'';
-    if(st){
-      st.style.color='#15803d';
-      st.textContent='✓ '+(first.District||'')+(first.State?', '+first.State:'')+(uniqueNames.length>1?' · '+uniqueNames.length+' പോസ്റ്റ് ഓഫീസുകൾ (ആവശ്യമെങ്കിൽ മാറ്റാം)':' · വിവരങ്ങൾ തനിയെ പൂരിപ്പിച്ചു');
-    }
-  }catch(e){
-    if(st){st.style.color='#64748b';st.textContent='ഓഫ്‌ലൈൻ — വിവരങ്ങൾ നേരിട്ട് ടൈപ്പ് ചെയ്യാം';}
-  }
-}
+// Automatic PIN-code lookup disabled — all address details are entered manually.
 document.addEventListener('input',function(ev){
   const el=ev.target;
   if(!el||el.id!=='i_pin')return;
@@ -9835,8 +9792,7 @@ document.addEventListener('input',function(ev){
     return;
   }
   if(st){st.style.color='#15803d';st.textContent='6 / 6 ✓';}
-  clearTimeout(_pinTimer);
-  _pinTimer=setTimeout(()=>lookupIndianPin(clean,el),220);
+
 });
 
 // Enforce maxlength=6 & numeric keypad when Institution form renders
@@ -10242,7 +10198,7 @@ function renderV331Slots(){
     const f1Html=`<div class="f1extra-box"><h4>ഫോം 1 വിവരങ്ങൾ${isCtlMode?' (കൺട്രോളർക്ക് നിർബന്ധമല്ല)':''}</h4><div class="qdet-grid">`
       +`<label>പിതാവിന്റെ പേര്${reqMark}<input type="text" data-f1="father" value="${esc(f1.father||'')}"></label>`
       +`<label>വൈവാഹിക നില${reqMark}<select data-f1="marital">${opt(MARITAL,f1.marital||'')}</select></label>`
-      +`<label>ഇ-മെയിൽ${reqMark}<input type="email" inputmode="email" data-f1="email" value="${esc(f1.email||'')}"></label>`
+      +`<label>ഇ-മെയിൽ<input type="email" inputmode="email" data-f1="email" value="${esc(f1.email||'')}"></label>`
       +`<label>IDS മേഖല &amp; മെമ്പർഷിപ്പ് നമ്പർ${reqMark}<input type="text" data-f1="ids" value="${esc(f1.ids||'')}"></label>`
       +`</div>${_emergBoxHtml(f1.emergList,reqF,'add')}</div>`;
     const qualSlots=isTchRole?_currentQualsSelected().map(q=>_renderSingleSlot(q.label,reqF)).join(''):'';
@@ -10694,38 +10650,7 @@ if(typeof A==='object'&&A){
     };
   }
 }
-// ===== LIVE PINCODE AUTO-FILL FOR PERMANENT ADDRESS (Form 2 Modal + Profile Edit!) =====
-let _paPinTimer=0;
-async function lookupGenericPin(pin,postEl,distEl,stateEl,stEl){
-  if(!/^\d{6}$/.test(pin))return;
-  if(stEl){stEl.style.color='#1553b8';stEl.textContent='പിൻകോഡ് വിവരങ്ങൾ ശേഖരിക്കുന്നു…';}
-  try{
-    const resp=await fetch('https://api.postalpincode.in/pincode/'+pin);
-    const data=await resp.json();
-    const row=Array.isArray(data)&&data[0];
-    if(!row||row.Status!=='Success'||!Array.isArray(row.PostOffice)||!row.PostOffice.length){
-      if(stEl){stEl.style.color='#b91c1c';stEl.textContent='ഈ പിൻകോഡ് കണ്ടെത്താനായില്ല — നേരിട്ട് ടൈപ്പ് ചെയ്യുക';}
-      return;
-    }
-    const list=row.PostOffice,first=list[0];
-    const uniqueNames=[...new Set(list.map(p=>p.Name).filter(Boolean))];
-    if(postEl){
-      let dl=document.getElementById('pa_post_list');
-      if(!dl){dl=document.createElement('datalist');dl.id='pa_post_list';document.body.appendChild(dl);}
-      postEl.setAttribute('list','pa_post_list');
-      dl.innerHTML=uniqueNames.map(n=>'<option value="'+esc(n)+'"></option>').join('');
-      postEl.value=first.Name||'';
-    }
-    if(distEl)distEl.value=first.District||'';
-    if(stateEl)stateEl.value=first.State||'';
-    if(stEl){
-      stEl.style.color='#15803d';
-      stEl.textContent='✓ '+(first.District||'')+(first.State?', '+first.State:'')+(uniqueNames.length>1?' · '+uniqueNames.length+' പോസ്റ്റ് ഓഫീസുകൾ':' · തനിയെ പൂരിപ്പിച്ചു');
-    }
-  }catch(_){
-    if(stEl){stEl.style.color='#64748b';stEl.textContent='ഓഫ്‌ലൈൻ — വിവരങ്ങൾ നേരിട്ട് ടൈപ്പ് ചെയ്യാം';}
-  }
-}
+// ===== MANUAL PINCODE INPUT (automatic PIN lookup disabled) =====
 document.addEventListener('input',function(ev){
   const el=ev.target;if(!el)return;
   if(el.id==='c2_pa_pin'){
@@ -10734,30 +10659,12 @@ document.addEventListener('input',function(ev){
     const stEl=document.getElementById('c2_pin_st');
     if(clean.length<6){if(stEl){stEl.style.color='#b91c1c';stEl.textContent=clean.length?clean.length+' / 6 അക്കം':'കൃത്യം 6 അക്കം നിർബന്ധം';}return;}
     if(stEl){stEl.style.color='#15803d';stEl.textContent='6 / 6 ✓';}
-    clearTimeout(_paPinTimer);
-    _paPinTimer=setTimeout(()=>lookupGenericPin(
-      clean,
-      document.getElementById('c2_pa_post'),
-      document.getElementById('c2_pa_dist'),
-      document.getElementById('c2_pa_state'),
-      stEl
-    ),220);
     return;
   }
   if(el.matches&&el.matches('input[data-fd="pa_pin"]')){
     const clean=String(el.value||'').replace(/\D/g,'').slice(0,6);
     if(el.value!==clean)el.value=clean;
     el.setAttribute('maxlength','6');el.setAttribute('inputmode','numeric');
-    if(clean.length===6){
-      clearTimeout(_paPinTimer);
-      _paPinTimer=setTimeout(()=>lookupGenericPin(
-        clean,
-        document.querySelector('input[data-fd="pa_post"]'),
-        document.querySelector('input[data-fd="pa_dist"]'),
-        document.querySelector('input[data-fd="pa_state"]'),
-        null
-      ),220);
-    }
   }
 });
 // ===== STRUCTURED ADDRESS SYNC + PIN AUTO-FILL + LIVE SAVE-BUTTON UNLOCK =====
@@ -10805,18 +10712,7 @@ document.addEventListener('input',function(ev){
       updateSaveBtnStates();return;
     }
     if(stEl){stEl.style.color='#15803d';stEl.textContent='6 / 6 ✓';}
-    clearTimeout(_saPinTimer);
-    _saPinTimer=setTimeout(async()=>{
-      await lookupGenericPin(
-        clean,
-        document.getElementById(prefix+'_post'),
-        document.getElementById(prefix+'_dist'),
-        document.getElementById(prefix+'_state'),
-        stEl
-      );
-      _syncStructAddr(prefix);
-      updateSaveBtnStates();
-    },220);
+    _syncStructAddr(prefix);
   }
   updateSaveBtnStates();
 });
@@ -10862,7 +10758,7 @@ function _editFormComplete(kind){
         if(!_fdVal('wq_'+k+'_s')||!_fdVal('wq_'+k+'_u')||!/^\d{4}$/.test(_fdVal('wq_'+k+'_y')))qOk=false;
       });
     }
-    const f1Ok=!!(_fdVal('father')&&_fdVal('marital')&&mailOk(_fdVal('email'))&&_fdVal('ids')&&emOk);
+    const f1Ok=!!(_fdVal('father')&&_fdVal('marital')&&(!_fdVal('email')||mailOk(_fdVal('email')))&&_fdVal('ids')&&emOk);
     return !!(gv('fn')&&gv('fs')&&gv('fdb')&&phOk(gv('fh'))&&ad.length===12&&addrOk&&f1Ok&&qOk);
   }
   if(kind==='mem'){
@@ -11149,7 +11045,7 @@ function _v336StaffF1Complete(){
   const f1=_v331State.f1||{};
   const em=String(f1.email||'').trim();
   const emOk=Array.isArray(f1.emergList)?_emergListComplete(f1.emergList):!!String(f1.emerg||'').trim();
-  return !!(String(f1.father||'').trim()&&String(f1.marital||'').trim()&&emOk&&mailOk(em)&&String(f1.ids||'').trim());
+  return !!(String(f1.father||'').trim()&&String(f1.marital||'').trim()&&emOk&&(!em||mailOk(em))&&String(f1.ids||'').trim());
 }
 function _v336AttachStaffF1AndQdet(newP,snapF1,snapQdet){
   if(!newP)return;
@@ -11725,7 +11621,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:383,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:384,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -11901,7 +11797,7 @@ window.sendCloudPwReset=async function(email,id){
   }
 };
 window.irfCloud={
-  version:383,
+  version:384,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -11912,7 +11808,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v383-splash-script">
+<script id="v384-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
