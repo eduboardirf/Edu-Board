@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v366-splash-style">
+<style id="v367-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v366-upload-style">
+<style id="v367-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v366-crop-style">
+<style id="v367-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v366-polish-style">
+<style id="v367-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v366-slots-style">
+<style id="v367-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
@@ -829,7 +829,7 @@ body #app button.sp-doc-btn::before,body #app button.sp-doc-btn::after{content:n
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v366-com2-style">
+<style id="v367-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -885,7 +885,7 @@ body #app button.sp-doc-btn::before,body #app button.sp-doc-btn::after{content:n
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v366-addr-lock-style">
+<style id="v367-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -914,7 +914,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v366-qdet-style">
+<style id="v367-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4050,10 +4050,9 @@ migAcct=()=>{if(!D.pins)D.pins={};let n=0;D.staff.forEach(x=>{if(!x.dob){x.dob=(
 const isNew=x=>/^1\d{6}$/.test(x.id),old=D.staff.filter(x=>!isNew(x)).sort((a,b)=>(a.joined||'').localeCompare(b.joined||'')||String(a.id).localeCompare(String(b.id))),used=new Set(D.staff.filter(isNew).map(x=>x.id)),map={};
 old.forEach(x=>{const nid=staffIdFor(x.joined,used);if(nid){map[x.id]=nid;used.add(nid)}});if(Object.keys(map).length){remapIds(map)}
 if(!D.v183){D.v183=1;D.pins={}}D.staff.forEach(x=>{delete D.pins[x.id]});
-D.inst.forEach((z,i)=>{if(!mailOk(z.email))z.email='inst'+String(z.id).toLowerCase()+'@example.com';z.email=String(z.email).trim().toLowerCase();if(!phOk(z.phone))z.phone='9000000'+String(i+1).padStart(3,'0')});
-D.board.forEach((b,i)=>{if(!mailOk(b.email))b.email=(/^[A-Za-z0-9_-]+$/.test(b.id)?b.id:'board'+(i+1)).toLowerCase()+'@example.com';b.email=b.email.trim().toLowerCase();if(!phOk(b.mobile))b.mobile='9000001'+String(i+1).padStart(3,'0')});
-D.ctls.forEach((c,i)=>{if(!phOk(c.phone))c.phone='9000002'+String(i+1).padStart(3,'0')});
-if(!D.mufs)D.mufs=[D.muf?{id:'mufattish',...D.muf}:{id:'mufattish',name:'മുഫത്തിഷ്',email:'mufattish@example.com',mobile:'9000000090'}];delete D.muf};
+D.inst.forEach(z=>{if(z.email)z.email=String(z.email).trim().toLowerCase()});
+D.board.forEach(b=>{if(b.email)b.email=String(b.email).trim().toLowerCase()});
+if(!D.mufs)D.mufs=D.muf?[{id:'mufattish',...D.muf}]:[];delete D.muf};
 const mig=()=>{if(D.pub){if(D.pub.public==null)D.pub.public=false;if(D.pub.say==null)D.pub.say=false;if(D.pub.hsay==null)D.pub.hsay=false}if(!D.exset)D.exset={};if(!D.copt)D.copt=[];if(!D.kcur)D.kcur={};if(!D.kmon)D.kmon={};(D.asyl||[]).forEach(x=>{if(!x.sid)x.sid='m'+(Math.max(1,+x.sb||1)-1)});migReg();if(!D.mgmt)D.mgmt=[];(D.staff||[]).forEach(x=>{if(x.kind=='canteen')x.kind='cook'});migAad();if(!D.csched)D.csched={};if(!D.msent)D.msent={};if(!D.asyl)D.asyl=[];D.asyl=D.asyl.filter(x=>x.kitab!=null);if(!D.hsched)D.hsched={};if(!D.hses)D.hses={};if(!D.hwd)D.hwd={};if(!D.hw)D.hw={h:{...D.hwd},s:{...D.hwd}};if(!D.hwi)D.hwi={};if(!D.cpub){D.cpub={ch:{...D.hsched},cs:{}};const bm={};Object.keys(D.csched||{}).forEach(q=>{const p=q.split('|'),mm=p[2];(bm[mm]=bm[mm]||new Set()).add(D.csched[q])});Object.keys(bm).forEach(mm=>{if(bm[mm].size==1)D.cpub.cs[mm]=[...bm[mm]][0]})}Object.keys(D.assign||{}).forEach(k=>{const x=D.staff.find(z=>z.id==D.assign[k]);if(x&&x.kind=='muhaffil')delete D.assign[k]});D.staff.forEach(x=>{if(x.name&&/^പ്രധാന അധ്യാപകൻ /.test(x.name))x.name=x.name.replace(/^പ്രധാന അധ്യാപകൻ /,'സദർ മുദരിസ് ')});D.inst.forEach(i=>{if(!i.types)i.types=['shariat','hifz']});if(!D.years){const n=D.year||'2026-27',y0=+n.slice(0,4)||2026;D.years=[{id:1,name:n,from:y0+'-06-01',to:(y0+1)+'-05-31'}];D.cy=1}if(!D.cy||!D.years.find(y=>y.id==D.cy))D.cy=D.years[D.years.length-1].id;if(!D.cyh||!D.years.find(y=>y.id==D.cyh))D.cyh=D.cy;if(!D.exwin)D.exwin={};['half','annual','say','hhalf','hannual','hsay'].forEach(k=>{if(!D.exwin[k])D.exwin[k]={};if(typeof D.exwin[k].open!=='boolean')D.exwin[k].open=false});if(!D.saccess)D.saccess={};['sh_half','sh_annual','sh_say','h_half','h_annual','h_say'].forEach(k=>{if(typeof D.saccess[k]!=='boolean')D.saccess[k]=false});if(!D.monthOpen)D.monthOpen={};MONTHS.forEach(m=>{if(typeof D.monthOpen[m]!=='boolean')D.monthOpen[m]=false});if(!D.attEditOpen)D.attEditOpen={};if(!D.hplan)D.hplan={};if(!D.hdone)D.hdone={};if(!D.mgmt)D.mgmt=[];if(!D.ctls)D.ctls=[];if(!D.req)D.req=[];if(!D.usedReqs)D.usedReqs={};if(!D.exn)D.exn=[];if(!D.perm)D.perm={grp:{},ppl:{}};if(!D.board)D.board=[{id:'board',name:'വിദ്യാഭ്യാസ ബോർഡ്'}];[...D.students,...D.staff].forEach(x=>{if(x.docUrl===undefined)x.docUrl=((x.docs||[]).find(d=>/^https:\/\/\S+$/.test(d.url))||{}).url||''})};mig();
 const U={pg:[],user:null,tab:0,cls:null,sub:null,m:defM(),ex:'annual',role:'board',pe:null,pa:null,po:null,cs:0,sk:'all',sq:''};
 let save=()=>{try{divSync();if(U.vy&&U.live){const y=D.years.find(z=>z.id==U.vy),cur={};Object.keys(U.live).forEach(x=>{cur[x]=capYear(x);(y.snaps=y.snaps||{})[x]=cur[x]});Object.keys(U.live).forEach(x=>putYear(U.live[x],x));localStorage.setItem(KEY,JSON.stringify(D));Object.keys(cur).forEach(x=>putYear(cur[x],x))}else localStorage.setItem(KEY,JSON.stringify(D));return true}catch(e){
@@ -4101,7 +4100,7 @@ const shSayElig=s=>!isH(s)&&s.status=='active'&&KS(s).length>0&&KS(s).every(k=>s
 const hSayElig=s=>isH(s)&&s.status=='active'&&s.hm?.annual!=null&&s.hm.annual<HPASS;
 const sayMerged=s=>KS(s).map(k=>s.marks?.say?.[k]??s.marks?.annual?.[k]);
 const yearPass=s=>passed(s.marks.annual,s,'annual')||(Object.keys(s.marks?.say||{}).length>0&&passed(sayMerged(s),s,'say'));
-const peRankTxt=s=>{const t=peTot(s);if(t==null)return '';const g=peGR(s.cls),n=peAll(s.cls).filter(x=>peTot(x)!=null).length,r=peIR(s)[s.id];return `<div class="note">ക്ലാസ് റാങ്ക് (സ്ഥാപനത്തിൽ): <b>${r>=1&&r<=3?RN3[r-1]:r}</b><br>പൊതുപരീക്ഷ റാങ്ക് (എല്ലാ സ്ഥാപനങ്ങളിലും): <b>${g[s.id]}</b> / ${n}</div>`};
+const peRankTxt=s=>{const t=peTot(s);if(t==null)return '';const pr=(U.user&&U.user.type==='student'&&D.pubRanks&&D.pubRanks[s.id])?D.pubRanks[s.id]:null;const r=pr?pr.ir:peIR(s)[s.id],gr=pr?pr.gr:peGR(s.cls)[s.id],n=pr?pr.gn:peAll(s.cls).filter(x=>peTot(x)!=null).length;if(!r||!gr)return '';return `<div class="note">ക്ലാസ് റാങ്ക് (സ്ഥാപനത്തിൽ): <b>${r>=1&&r<=3?RN3[r-1]:r}</b><br>പൊതുപരീക്ഷ റാങ്ക് (എല്ലാ സ്ഥാപനങ്ങളിലും): <b>${gr}</b> / ${n}</div>`};
 const PEC=[2,4,6],isPE=s=>!isH(s)&&PEC.includes(s.cls),pubOf=s=>isPE(s)?!!D.pub.public:!!D.pub.annual;
 const peTot=s=>{const K=KS(s),m=s.marks.annual;return K.length&&K.every(k=>m[k]!=null)?K.reduce((a,k)=>a+m[k],0):null};
 const peAll=c=>{const l=act(D.students).filter(s=>!isH(s)&&s.cls==c),has=new Set(l.map(s=>s.id));D.students.forEach(s=>{if(has.has(s.id))return;const r=(s.past||[]).find(r=>r.year==D.year&&!r.why&&r.stream=='shariat'&&r.cls==c&&r.marks);if(r)l.push({...r,id:s.id,inst:s.inst,status:'active'})});return l},peGR=c=>rankMap(peAll(c).map(s=>[s.id,peTot(s)])),peIR=s=>rankMap(peAll(s.cls).filter(x=>x.inst==s.inst).map(x=>[x.id,peTot(x)]));
@@ -5368,7 +5367,8 @@ if(!h)return;const n=app.querySelector('nav.tabs'),d=document.createElement('div
 const STU_ST=[['active','Active'],['transferred','Transferred'],['dropout','Dropout'],['dismissed','Dismissed']],STF_ST=[['active','Active'],['resigned','Resigned'],['transferred','Transferred'],['dismissed','Dismissed']],STL=Object.fromEntries([...STU_ST,...STF_ST]),stl=s=>STL[s]||s||'—';
 const hdr=x=>{const _req=(!canEd()&&typeof myReq==='function')?myReq(curPage().key):null;const _st=_req?reqSt(_req):'';const _pill=_st==='pending'?'<span class="req-pill">Pending</span>':(_st==='declined'?'<span class="req-pill no">Declined</span>':'');return `<span class="hd"><span>${esc(x.name)}</span>${['teacher','head','board'].includes(U.user.type)?'':canEd()?`<button class="g sm" data-a="pedit" data-x="${esc(x.id)}">Edit</button>`:`<span style="display:inline-flex;align-items:center;gap:6px">${_pill}<button class="g sm" data-a="ask">${_st==='pending'?'Requested':'Edit'}</button></span>`}</span>`;};
 const statusSel=(id,list,cur)=>sel(id,'നില',list.some(([v])=>v==cur)?list:[...list,[cur,stl(cur)]],cur);
-const moveFields=(p,g)=>`<div data-g="${g}" data-st="transferred" hidden>${sel(g=='s'?'eti':'fti','മാറുന്ന സ്ഥാപനം',D.inst.filter(z=>z.id!=p.inst).map(z=>[z.id,iname(z.id)+' (ക്ലാസ് '+z.cls.join(', ')+')']),'')}</div><div data-g="${g}" data-st="transferred dropout dismissed resigned" hidden>${inp(g=='s'?'esr':'fsr','കാരണം (നിർബന്ധം)')}</div>`;
+const instPoolForTc=()=>((D.instPublicList&&D.instPublicList.length)?D.instPublicList:D.inst||[]);
+const moveFields=(p,g)=>`<div data-g="${g}" data-st="transferred" hidden>${sel(g=='s'?'eti':'fti','മാറുന്ന സ്ഥാപനം',instPoolForTc().filter(z=>z&&z.id!=p.inst).map(z=>[z.id,(z.short||z.name||z.id)+(Array.isArray(z.cls)&&z.cls.length?' (ക്ലാസ് '+z.cls.join(', ')+')':'')]),'')}</div><div data-g="${g}" data-st="transferred dropout dismissed resigned" hidden>${inp(g=='s'?'esr':'fsr','കാരണം (നിർബന്ധം)')}</div>`;
 const stuEditBase=s=>{const z=D.inst.find(i=>i.id==s.inst),H=isH(s);return `<div class="form">`
 +`<div class="sform-hd"><div class="sform-hd-inst">${esc(iname(s.inst))}</div><span class="sform-hd-id">Student ID: ${esc(s.id)}</span></div>`
 +`<div class="pphoto-box" style="grid-column:1/-1"><div class="pphoto-prev" id="pphoto_prev">${s.photo?`<img src="${esc(s.photo)}" alt="Photo">`:'<span>ഫോട്ടോ</span>'}</div><div class="pphoto-meta"><b>Passport Size Photo <span style="color:#b91c1c">*</span></b><input type="hidden" id="pphoto" value=""><input type="hidden" id="pphoto_rm" value=""><input type="file" id="pphoto_file" accept="image/*" hidden><div class="pphoto-btns"><label for="pphoto_file" class="pphoto-pick">${s.photo?'Change Photo':'Upload Photo'}</label><button type="button" class="pphoto-clr" id="pphoto_clr" data-has-saved="${s.photo?'1':'0'}"${s.photo?'':' hidden'}>Remove</button></div><small style="color:#64748b;font-size:11px">ഗ്രിഡ് ലൈനിൽ മുഖം കൃത്യമാക്കി OK കൊടുക്കുക</small></div></div>`
@@ -5408,7 +5408,7 @@ const addCard=(kind,i,cx)=>{const isS=kind=='s',cl=(D.inst.find(x=>x.id==i)||{})
 +`<div class="pphoto-box"><div class="pphoto-prev" id="pphoto_prev"><span>ഫോട്ടോ</span></div><div class="pphoto-meta"><b>Passport Size Photo <span style="color:#b91c1c">*</span></b><input type="hidden" id="pphoto" value=""><input type="file" id="pphoto_file" accept="image/*" hidden><div class="pphoto-btns"><label for="pphoto_file" class="pphoto-pick">Upload Photo</label><button type="button" class="pphoto-clr" id="pphoto_clr" hidden>Remove</button></div><small style="color:#64748b;font-size:11px">ഗ്രിഡ് ലൈനിൽ മുഖം കൃത്യമാക്കി OK കൊടുക്കുക</small></div></div>`
 +(isS?`<div class="sform-sec">അടിസ്ഥാന വിവരങ്ങൾ</div>`+inp('pn','പേര് <span class="req-s">*</span>')+sel('ps','വിഭാഗം',STREAMS)+`<div data-for="shariat" hidden>${sel('pc','നിലവിലെ ക്ലാസ് <span class="req-s">*</span>',cl.map(z=>[z,z]))}${hasDiv(i)?sel('pdv','ഡിവിഷൻ (ക്ലാസ് തിരിച്ചിട്ടുണ്ടെങ്കിൽ മാത്രം)',[['A','A'],['B','B']]):''}</div><div data-for="hifz">${sel('pt','അധ്യാപകൻ (മുഹഫിള്)',mo)}</div><div class="pair" data-for="hifz"><span>മുമ്പ് ഹിഫ്ളായത്</span><div>${inp('pj','ജുസ്അ്','0','number','n')}${inp('pjp','പേജ്','0','number','n')}</div></div>`+inp('pdob','ജനനത്തീയതി <span class="req-s">*</span>','','date')+inp('pd','അഡ്മിഷൻ തീയതി',isoToday(),'date')+inp('pl2','സ്ഥലം <span class="req-s">*</span>')+inp('ph','ഫോൺ നമ്പർ <span class="req-s">*</span>','','tel')+`<div class="sform-sec">കൂടുതൽ വിവരങ്ങൾ</div>`+inp('padm','സ്ഥാപനത്തിലെ അഡ്മിഷൻ നമ്പർ <span class="req-s">*</span>')+`<div id="v331_stu_slots" class="dslots-wrap"></div>`:inp('pn','പേര് <span class="req-s">*</span>')+sel('pr','തസ്തിക <span class="req-s">*</span>',[['','— തിരഞ്ഞെടുക്കുക —'],...kindsFor(i)])+sel('ptime','ജോലി സമയം (ഫുൾ ടൈം / പാർട്ട് ടൈം) <span class="req-s">*</span>',[['','— തിരഞ്ഞെടുക്കുക —'],['full','Full Time'],['part','Part Time']])+inp('pdob','ജനനത്തീയതി (ലോഗിൻ പാസ്‌വേഡ്) <span class="req-s">*</span>','','date')+inp('pad','ആധാർ നമ്പർ (12 അക്കം) <span class="req-s">*</span>','','tel')+inp('ph','ഫോൺ നമ്പർ <span class="req-s">*</span>','','tel')+structAddrBox('pa','സ്ഥിരം മേൽവിലാസം')+`<input type="hidden" id="pq" value="">`+inp('psd','സ്ഥാപനത്തിൽ ചേർന്ന തീയതി <span class="req-s">*</span>',isoToday(),'date')+`<div id="v331_stf_slots" class="dslots-wrap"></div>`)
 +`${btn('add','Submit',kind)}${cx?btn('pacancel','Cancel','','g'):''}</div>`)};
-const moveErr=(p,k,tc,to)=>{if(tc){if(!to||to==p.inst)return 'മാറുന്ന സ്ഥാപനം തിരഞ്ഞെടുക്കുക.';const z=D.inst.find(x=>x.id==to);if(!z)return 'സ്ഥാപനം കണ്ടെത്തിയില്ല.';if(k=='s'&&!isH(p)&&!z.cls.includes(p.cls)&&!(pubOf(p)&&yearPass(p)&&z.cls.includes(p.cls+1)))return 'ആ സ്ഥാപനത്തിൽ ഈ കുട്ടിക്കുള്ള ക്ലാസ് ഇല്ല.';
+const moveErr=(p,k,tc,to)=>{if(tc){if(U.user&&U.user.type!=='ctl')return 'മറ്റൊരു സ്ഥാപനത്തിലേക്ക് ടിസി (മാറ്റം) ചെയ്യാൻ കൺട്രോളറോട് ആവശ്യപ്പെടുക.';if(!to||to==p.inst)return 'മാറുന്ന സ്ഥാപനം തിരഞ്ഞെടുക്കുക.';const z=instPoolForTc().find(x=>x.id==to)||D.inst.find(x=>x.id==to);if(!z)return 'സ്ഥാപനം കണ്ടെത്തിയില്ല.';if(k=='s'&&!isH(p)&&Array.isArray(z.cls)&&!z.cls.includes(p.cls)&&!(pubOf(p)&&yearPass(p)&&z.cls.includes(p.cls+1)))return 'ആ സ്ഥാപനത്തിൽ ഈ കുട്ടിക്കുള്ള ക്ലാസ് ഇല്ല.';
 if(k!='s'&&p.kind=='head'&&hasHead(to,p.id))return 'ആ സ്ഥാപനത്തിൽ ഇപ്പോൾ ഒരു സദർ മുദരിസ് ഉണ്ട്. ഒരാൾ മാത്രമേ പാടുള്ളൂ.'}return ''};
 function moveP(p,k,tc,r,to,st){const e=moveErr(p,k,tc,to);if(e)return e;const i=p.inst,a=tc?'ടിസി':(STL[st]||'Dismissed');D.moves.unshift({d:today(),n:p.name,k:k=='s'?'വിദ്യാർത്ഥി':'സ്റ്റാഫ്',a,i:iname(i)+(tc?' → '+iname(to):''),r});log(i+' '+a+', '+p.name,iname(i),tc?iname(to):a);if(k!='s'){if(!p.prev)p.prev=[];if(tc){p.prev.push({inst:i,from:p.jin||p.joined,to:isoToday()});p.jin=isoToday();p.out=null}else p.out=isoToday()}if(tc){p.inst=to;p.status='active'}else p.status=st||'dismissed';if(k=='s'){if(tc&&isH(p))p.teacher=''}else{D.students.forEach(z=>{if(z.teacher==p.id)z.teacher=''});Object.keys(D.ct).forEach(z=>{if(D.ct[z]==p.id)delete D.ct[z]});Object.keys(D.assign).forEach(z=>{if(D.assign[z]==p.id)delete D.assign[z]})}return ''}
 const overBtn=(s,cl)=>s.cls>=10?'—':btn('poopen','Board Promote',s.id,'g sm');
@@ -5987,8 +5987,31 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:366,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Irfaniya_Backup_V362_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
-function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');askOK('നിലവിലെ ഡാറ്റ മാറ്റി Backup-ലുള്ള ഡാറ്റ പുനഃസ്ഥാപിക്കണോ? ആദ്യം നിലവിലെ ഡാറ്റയുടെ Backup എടുത്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക.',()=>{D=d;mig();migAcct();save();say('Backup പുനഃസ്ഥാപിച്ചു.');U.user=null;U.pg=[];render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Irfaniyya ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:367,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function safeMergeBackup(d){
+  const mergeArr=(cur,bk,idFn)=>{
+    const m=new Map();
+    (cur||[]).forEach(x=>{const k=idFn(x);if(k)m.set(String(k),x)});
+    (bk||[]).forEach(x=>{const k=idFn(x);if(k)m.set(String(k),x)});
+    return [...m.values()];
+  };
+  const mergeObj=(cur,bk)=>Object.assign({},cur||{},bk||{});
+  const base=Object.assign({},D);
+  ['year','years','cy','cyh','mand','copt','asyl','syl','csched','circ','pub','cpub','exset','exwin','exn','monthOpen','attEditOpen','admperm','perm','saccess','hw','hsched','ctls','board','mufs','pins','blocked','seen','tdate'].forEach(k=>{if(k in d)base[k]=d[k]});
+  base.inst=mergeArr(D.inst,d.inst,x=>x&&x.id);
+  base.staff=mergeArr(D.staff,d.staff,x=>x&&x.id);
+  base.students=mergeArr(D.students,d.students,x=>x&&x.id);
+  base.mgmt=mergeArr(D.mgmt,d.mgmt,x=>x&&x.id);
+  base.extra=mergeArr(D.extra,d.extra,x=>x&&x.id);
+  base.req=mergeArr(D.req,d.req,x=>x&&x.id);
+  base.sayr=mergeArr(D.sayr,d.sayr,x=>x&&x.id);
+  ['ses','hses','sent','msent','sched','assign','divs','ct','osel','kcur','kmon','kpend','hwi','hdone','hplan','visits','usedReqs'].forEach(k=>{base[k]=mergeObj(D[k],d[k])});
+  base.moves=mergeArr(D.moves,d.moves,x=>x&&(x.d+'|'+x.n+'|'+x.a+'|'+x.i));
+  base.rep=mergeArr(D.rep,d.rep,x=>x&&(x.inst+'|'+x.n+'|'+x.g+'|'+x.t));
+  base.log=mergeArr(D.log,d.log,x=>x&&(x.at+'|'+x.by+'|'+x.what+'|'+x.nw));
+  return base;
+}
+function restoreBackupFile(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),d=j&&j.data?j.data:j;if(!d||!Array.isArray(d.inst)||!Array.isArray(d.staff)||!Array.isArray(d.students)||!d.pub||!d.mand)throw Error('invalid');const msg='സുരക്ഷിത Restore (Merge): ബാക്കപ്പിൽ '+d.students.length+' വിദ്യാർത്ഥികൾ, '+d.staff.length+' സ്റ്റാഫ്. ഇപ്പോൾ സെർവറിൽ '+(D.students||[]).length+' വിദ്യാർത്ഥികൾ, '+(D.staff||[]).length+' സ്റ്റാഫ്. പുതിയതായി ചേർത്ത ആരുടെയും വിവരങ്ങൾ ഡിലീറ്റ് ആവില്ല — ബാക്കപ്പിലുള്ളവ കൂട്ടിച്ചേർക്കുക മാത്രമേ ചെയ്യൂ. തുടരണോ?';askOK(msg,()=>{const addedStu=d.students.length,addedStf=d.staff.length;D=safeMergeBackup(d);mig();migAcct();save();try{if(typeof saveToFirestoreNow==='function')saveToFirestoreNow()}catch(_){}say('✓ സുരക്ഷിതമായി Restore ചെയ്തു ('+addedStu+' വിദ്യാർത്ഥികൾ, '+addedStf+' സ്റ്റാഫ് ലയിപ്പിച്ചു). നിലവിലെ മറ്റു വിവരങ്ങൾ സുരക്ഷിതമാണ്.');render()},'Cancel')}catch(e){say('ഈ Backup ഫയൽ സാധുവായ Edu-Board ഡാറ്റയല്ല.')}};r.onerror=()=>say('ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.');r.readAsText(file)}
 
 const A={aropen:x=>{if(!canCtl())return;U.ari=x;U.ci=x;U.arcls=null;U.arsub=null;render();arGo('arSel')},arclass:x=>{if(!canCtl())return;U.arcls=+x;U.arsub=null;render();arGo('arSubs')},arsub:x=>{if(!canCtl())return;U.arsub=x;render();arGo('arDet')},
 rtab:x=>{if(!['att','mark','visit'].includes(x))return;U.rt=x;U.sacc=null;render()},
@@ -5998,7 +6021,7 @@ quick:x=>login(x,true),slogin:()=>{const raw=V('su').trim(),dob=V('sd');if(!raw|
 login:()=>{const raw=V('lu').trim(),v=raw.toLowerCase(),p=V('lp'),lpEl=$('lp'),dobPicked=lpEl&&lpEl.dataset.dob||'';if(!raw||!p)return say('ID-യും Password-ഉം നൽകുക.');const pDob=s=>{const t=String(s||'').trim();let m;if((m=t.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/)))return m[1]+'-'+m[2].padStart(2,'0')+'-'+m[3].padStart(2,'0');if((m=t.match(/^(\d{1,2})[\/\-\.](\d{1,2})[\/\-\.](\d{4})$/)))return m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0');if((m=t.match(/^(\d{2})(\d{2})(\d{4})$/)))return m[3]+'-'+m[2]+'-'+m[1];return ''};const dob=dobPicked||pDob(p);const cands=[];if(v=='ctl')cands.push('ctl');D.ctls.forEach(q=>{if(String(q.id||'').toLowerCase()==v||String(q.email||'').trim().toLowerCase()==v)cands.push(q.id)});D.board.forEach(q=>{if(String(q.email||'').trim().toLowerCase()==v||String(q.id||'').toLowerCase()==v)cands.push(q.id)});D.mufs.forEach(m=>{if(String(m.email||'').trim().toLowerCase()==v||String(m.id||'').toLowerCase()==v)cands.push(m.id)});D.inst.forEach(i=>{if(String(i.email||'').trim().toLowerCase()==v||('inst'+i.id).toLowerCase()==v)cands.push('inst'+i.id)});const oid=cands.find(x=>pwOk(x,p));if(oid)return login(oid);if(dob){const st=stu(raw.toUpperCase());if(st&&st.dob&&st.dob==dob)return login(st.id);const sf0=sf(raw);if(sf0&&sf0.dob&&sf0.dob==dob)return login(sf0.id)}return say('ID അല്ലെങ്കിൽ Password തെറ്റാണ്.')},
 stflogin:()=>{const s=sf(V('su').trim());if(s&&s.dob&&s.dob==V('sd'))login(s.id);else say('ID അല്ലെങ്കിൽ ജനനത്തീയതി തെറ്റാണ്.')},
 pwset:()=>{const u=U.user;if(!u||!u.must)return;const a=V('np'),b=V('np2'),c=cred(u.aid);if(a.length<6)return say('പാസ്‌വേഡിന് കുറഞ്ഞത് 6 അക്ഷരം വേണം.');if(a!==b)return say('രണ്ട് പാസ്‌വേഡുകളും ഒരുപോലെയല്ല.');if(c&&dig(a)&&dig(a)==dig(c.first))return say('ഫോൺ നമ്പർ തന്നെ പാസ്‌വേഡ് ആക്കാൻ പറ്റില്ല. പുതിയ ഒന്ന് വേണം.');D.pins[u.aid]=a;log('പാസ്‌വേഡ് സെറ്റ് ചെയ്തു',null,u.aid);delete u.must;save();say('പാസ്‌വേഡ് സെറ്റ് ചെയ്തു.');render()},
-pwreset:x=>{if(!canCtl()||(isCtlId(x)&&!isMain()))return;if(!cred(x)||cred(x).main)return;if(D.pins[x]==null)return say('ഇയാൾ ഇതുവരെ പാസ്‌വേഡ് മാറ്റിയിട്ടില്ല; ആദ്യ പാസ്‌വേഡ് (ഫോൺ നമ്പർ) തന്നെയാണ് ഇപ്പോഴും.');delete D.pins[x];log('പാസ്‌വേഡ് ആദ്യ പാസ്‌വേഡിലേക്ക് റീസെറ്റ് ചെയ്തു',null,x);save();say('റീസെറ്റ് ചെയ്തു. അടുത്ത ലോഗിനിൽ ഫോൺ നമ്പർ ഉപയോഗിച്ച് കയറി പുതിയ പാസ്‌വേഡ് സെറ്റ് ചെയ്യണം.');render()},
+pwreset:x=>{if(!canCtl()||(isCtlId(x)&&!isMain()))return;const c=cred(x);if(!c||c.main)return;if(c.user&&String(c.user).includes('@')&&!String(c.user).endsWith('.irfaniyya.app')&&typeof window.sendCloudPwReset==='function'){window.sendCloudPwReset(c.user,x);return}delete D.pins[x];log('പാസ്‌വേഡ് റീസെറ്റ് (ലോക്കൽ)',null,x);save();say('വിദ്യാർത്ഥി/സ്റ്റാഫ് പാസ്‌വേഡ് ജനനത്തീയതിയാണ്. സെർവറിൽ മാറ്റാൻ Firebase Console → Authentication ഉപയോഗിക്കുക.');render()},
 mufsave:()=>{if(!canCtl())return;const r=pplRead('mf','mfm',true);if(r.err)return say(r.err);let k=2,id;do{id='muf'+k++}while(D.mufs.some(x=>x.id==id));D.mufs.push({id,...r.o});log('മുഫത്തിഷിനെ ചേർത്തു'+(r.o.link?' (നിലവിലുള്ള ലോഗിനിൽ നിന്ന്)':''),null,r.o.name+' ('+r.o.email+')');U.pp_mf_x='n';U.pp_mf_p='';save();say('ചേർത്തു. ലോഗിൻ ID: ഇമെയിൽ, ആദ്യ പാസ്‌വേഡ്: മൊബൈൽ നമ്പർ.');render()},
 mufdel:x=>{if(!canCtl()||D.mufs.length<2)return;U.mdl=x;render()},mufdelno:()=>{U.mdl=null;render()},
 mufdelyes:x=>{if(!canCtl()||D.mufs.length<2)return;const m=D.mufs.find(q=>q.id==x);if(!m)return;D.mufs=D.mufs.filter(q=>q.id!=x);delete D.pins[x];delete D.blocked[x];U.mdl=null;log('മുഫത്തിഷിനെ നീക്കം ചെയ്തു',null,m.name+' ('+m.email+')');save();say('നീക്കം ചെയ്തു.');render()},
@@ -6077,8 +6100,8 @@ pmadd:g=>{const v=$('pm_'+g).value;if(!v)return say('ആളെ തിരഞ്�
 pmrem:i=>{delete D.perm.ppl[i];save();render()},
 myprof:()=>{const u=U.user,t=U.pg[U.pg.length-1];if(u.type=='student'||stu(u.id)&&!sf(u.id))return t&&t.p=='stud1'&&t.id==u.id||push({p:'stud1',id:u.id});if(sf(u.id))return t&&t.p=='staff1'&&t.id==u.id||push({p:'staff1',id:u.id});t&&t.p=='me'||push({p:'me'})},
 pback:()=>popPg(),
-sayapply:()=>{const x=U.user.type=='student'&&stu(U.user.id);if(!x)return;const ex=annFail(x);if(!ex||sayReq(x))return;D.sayr=D.sayr||[];D.sayr.push({id:++D.seq,sid:x.id,name:x.name,inst:x.inst,cls:isH(x)?'ഹിഫ്ള്':x.cls,ex,yid:cidOf(isH(x)?'h':'s'),at:new Date().toLocaleString('en-IN'),st:'pending'});save();say('സേ പരീക്ഷയ്ക്ക് അപേക്ഷ അയച്ചു.');render()},
-sayok:x=>{if(!canCtl())return;const r=(D.sayr||[]).find(q=>q.id==+x);if(!r)return;r.st='seen';save();render()},cprint:()=>certPrint(),cdl:()=>certDownload(),
+sayapply:()=>{const x=U.user.type=='student'&&stu(U.user.id);if(!x)return;const ex=annFail(x);if(!ex||sayReq(x))return;const yid=cidOf(isH(x)?'h':'s'),rid='say_'+String(x.id).replace(/[^A-Za-z0-9_-]/g,'')+'_'+yid;const rec={id:rid,sid:x.id,name:x.name,inst:x.inst,cls:isH(x)?'ഹിഫ്ള്':x.cls,ex,yid,at:new Date().toLocaleString('en-IN'),st:'pending'};D.sayr=D.sayr||[];D.sayr.push(rec);save();if(typeof window.submitSayRequestCloud==='function')window.submitSayRequestCloud(rec);say('സേ പരീക്ഷയ്ക്ക് അപേക്ഷ അയച്ചു.');render()},
+sayok:x=>{if(!canCtl())return;const r=(D.sayr||[]).find(q=>String(q.id)===String(x));if(!r)return;r.st='seen';save();if(typeof window.markSayRequestSeenCloud==='function')window.markSayRequestSeenCloud(r);render()},cprint:()=>certPrint(),cdl:()=>certDownload(),
 lo2:()=>A.logout(),logout0:()=>{viewYear('cur');U.user=null;U.lt='normal';U.pg=[];window.__hd=0;try{window.history.replaceState({irfLogin:true},'')}catch(e){}render()},
 hmenu:()=>{const m=document.getElementById('hmenu');if(!m)return;const o=!m.classList.contains('open');if(o){try{if(window.csClose)window.csClose()}catch(_){}try{if(window.dpClose)window.dpClose()}catch(_){}document.documentElement.classList.remove('cs-lock','dp-lock');document.body.classList.remove('cs-lock','dp-lock')}m.classList.toggle('open',o);m.setAttribute('aria-hidden',String(!o));const b=document.querySelector('button.dotb');if(b)b.setAttribute('aria-expanded',String(o))},
 notif:()=>{const t=U.pg[U.pg.length-1];t&&t.p=='notif'||push({p:'notif'})},
@@ -6129,7 +6152,7 @@ cdelyes:x=>{if(!isMain()||x=='ctl')return;const c=D.ctls.find(z=>z.id==x);if(!c)
 cnew:()=>{if(!isMain())return;const r=pplRead('c','cp',true);if(r.err)return say(r.err);let k=2,id;do{id='ctl'+k++}while(D.ctls.some(x=>x.id==id));const o=r.o;D.ctls.push({id,...o,phone:o.mobile});log('കൺട്രോളറെ ചേർത്തു'+(o.link?' (നിലവിലുള്ള ലോഗിനിൽ നിന്ന്)':''),null,o.name+' ('+o.email+')');U.pp_c_x='n';U.pp_c_p='';save();say('ചേർത്തു. ലോഗിൻ ID: ഇമെയിൽ, ആദ്യ പാസ്‌വേഡ്: മൊബൈൽ നമ്പർ.');render()},
 ask:x=>{if(canCtl())return;const key=x||curPage().key,r=myReq(key),_rs=r?reqSt(r):'';if(_rs=='pending')return say('അപേക്ഷ കൺട്രോളർക്ക് അയച്ചിട്ടുണ്ട്; അനുവാദത്തിനായി കാത്തിരിക്കുക.');if(_rs=='allowed'){if(U.pg.length&&['stud1','staff1','mem1'].includes(U.pg[U.pg.length-1].p)){U.pe=U.pg[U.pg.length-1].id;U.es=U.ef=U.pe;}else{U.ie=true;}return render();}const lbl=LBL[key]||curPage().label;LBL[key]=lbl;if(typeof window.openAskEditModal==='function')return window.openAskEditModal(key,lbl);U.askc=key;render()},
 askno:()=>{U.askc=null;render()},
-askyes:x=>{if(canCtl())return;const key=x||curPage().key,why=V('rsn');if(!why)return say('കാരണം ചേർക്കുക.');U.askc=null;D.req.push({id:++D.seq,uid:uid(),uname:U.user.name,utype:U.user.type,inst:U.user.inst||'',key,label:LBL[key]||curPage().label,reason:why,st:'pending',at:new Date().toLocaleString('en-IN')});log('എഡിറ്റ് അനുവാദത്തിന് അപേക്ഷ ('+why+')',null,LBL[key]||curPage().label);save();say('അപേക്ഷ കൺട്രോളർക്ക് Submit ചെയ്തു.');render()},
+askyes:x=>{if(canCtl())return;const key=x||curPage().key,why=V('rsn');if(!why)return say('കാരണം ചേർക്കുക.');U.askc=null;const _rid='req_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,7);D.req.push({id:_rid,uid:uid(),appUid:uid(),uname:U.user.name,utype:U.user.type,inst:U.user.inst||'',key,label:LBL[key]||curPage().label,reason:why,st:'pending',at:new Date().toLocaleString('en-IN')});log('എഡിറ്റ് അനുവാദത്തിന് അപേക്ഷ ('+why+')',null,LBL[key]||curPage().label);save();say('അപേക്ഷ കൺട്രോളർക്ക് Submit ചെയ്തു.');render()},
 nopen:x=>{const r=D.req.find(z=>z.id==x);if(!r)return;const[a,b,c]=r.key.split(':'),l=tabs(),ix=n=>Math.max(0,l.findIndex(t=>t[0]==n));U.pg=[];U.pe=U.ie=null;
 if(['att','mk','hu','hx','hs'].includes(a)){const p=r.key.slice(a.length+1).split('|');if(a=='att'){U.tab=ix('ഹാജർ');U.sub=p[1]+'|'+p[2];U.m=p[3]}else if(a=='mk'){U.tab=ix('മാർക്ക്');U.sub=p[1]+'|'+p[2];U.ex=p[3]}else if(a=='hu'){U.tab=ix('ഹിഫ്ള്');U.m=p[1]}else if(a=='hx'){U.tab=ix('ഹിഫ്ള്');U.hx=p[1]}else{U.tab=ix('ഹോസ്റ്റൽ');U.hc=p[1];U.m=p[2]}render();scrollTo(0,0);return}
 const _openEd=(reqSt(r)==='allowed'&&!canCtl());if(a=='S'){U.tab=0;push({p:'stud1',id:b});if(_openEd){U.pe=b;U.es=b;}}else if(a=='F'){U.tab=0;push({p:'staff1',id:b});if(_openEd){U.pe=b;U.ef=b;}}else if(a=='M'){U.tab=0;push({p:'mem1',id:b});if(_openEd){U.pe=b;}}else if(a=='I'){if(boss()){U.tab=0;U.ci=b;U.ie=U.ia=false;push({p:'iinfo'});return}U.tab=ix('സ്ഥാപനം');if(_openEd)U.ie=true;}else U.tab=ix(c);render();scrollTo(0,0)},
@@ -7450,7 +7473,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v366-firebase-bridge">
+<script id="v367-firebase-bridge">
 (function(){
 'use strict';
 
@@ -7473,7 +7496,7 @@ const GDRIVE_SECRET     = 'Edu.123@cpdv';
 const BOARD_PUBLIC_KEYS = [
   'year','years','cy','cyh','mand','copt','extra','asyl','syl','csched',
   'circ','pub','cpub','exset','exwin','exn','monthOpen','attEditOpen',
-  'admperm','perm','saccess','sayr','tdate','seq','v183','v294','hw','hsched'
+  'admperm','perm','saccess','pubRanks','instPublicList','tdate','seq','v183','v294','hw','hsched'
 ];
 const BOARD_DIR_KEYS = ['ctls','board','mufs','pins','blocked','seen'];
 const INST_MAP_PREFIX_KEYS = ['ses','sent','msent','sched','assign','divs','ct','osel','kcur','kmon','kpend','hwi'];
@@ -7484,6 +7507,8 @@ let activeRoleDoc=null;
 
 // Diff-tracking maps so ONLY changed documents are written (saves free Spark quota!)
 const docHashes={};       // firestorePath -> hash
+const opsBaseline={};     // instId -> last synced ops/data object (for concurrent transaction merge!)
+let pendingOpsInsts=new Map(); // instId -> ops obj queued for transactional merge
 const prevPaths={         // entity tracking for clean delete on TC / removal
   stu:new Map(),          // stuId -> instId
   stf:new Map(),          // stfId -> instId
@@ -7547,7 +7572,7 @@ function clearUnsubs(){
   fbUnsubs=[];
 }
 function resetTrackers(){
-  Object.keys(docHashes).forEach(k=>delete docHashes[k]);
+  Object.keys(docHashes).forEach(k=>delete docHashes[k]);Object.keys(opsBaseline).forEach(k=>delete opsBaseline[k]);pendingOpsInsts.clear();
   prevPaths.stu.clear();prevPaths.stf.clear();prevPaths.mgmt.clear();
   prevPaths.vis.clear();prevPaths.inst.clear();prevPaths.req.clear();
   syncedLogSigs.clear();
@@ -7643,6 +7668,26 @@ function buildSaveOps(){
   };
 
   if(isCtlRole){
+    // Compute anonymous public exam ranks for Student login (zero private data exposed!)
+    try{
+      const pr={};
+      (typeof PEC!=='undefined'?PEC:[2,4,6]).forEach(c=>{
+        const list=peAll(c);
+        const gr=peGR(c);
+        const gn=list.filter(s=>peTot(s)!=null).length;
+        const byInst={};
+        list.forEach(s=>{if(!byInst[s.inst])byInst[s.inst]=[];byInst[s.inst].push(s)});
+        Object.keys(byInst).forEach(iid=>{
+          const ir=rankMap(byInst[iid].map(s=>[s.id,peTot(s)]));
+          byInst[iid].forEach(s=>{if(peTot(s)!=null)pr[s.id]={ir:ir[s.id],gr:gr[s.id],gn}});
+        });
+      });
+      D.pubRanks=pr;
+    }catch(_){}
+    // Non-sensitive institution directory for TC dropdown (NO emails, NO phones!)
+    sortInsts(D.inst);
+    D.instPublicList=(D.inst||[]).filter(z=>z&&z.id).map(z=>({id:z.id,name:z.name||'',short:z.short||'',cls:z.cls||[]}));
+
     const pubObj={};
     BOARD_PUBLIC_KEYS.forEach(k=>{if(k in D)pubObj[k]=D[k]});
     queueSet('board/public',pubObj);
@@ -7666,7 +7711,7 @@ function buildSaveOps(){
   targetInsts.forEach(z=>{
     opsByInst.set(z.id,{
       ses:{},sent:{},msent:{},sched:{},assign:{},divs:{},ct:{},osel:{},
-      kcur:{},kmon:{},kpend:{},hwi:{},hses:{},hdone:{},hplan:{},usedReqs:{},moves:[],rep:[]
+      kcur:{},kmon:{},kpend:{},hwi:{},hses:{},hdone:{},hplan:{},usedReqs:{},extra:[],moves:[],rep:[]
     });
   });
 
@@ -7712,6 +7757,10 @@ function buildSaveOps(){
         if(tid&&opsByInst.has(tid))opsByInst.get(tid).usedReqs[rid]=v;
       });
     }
+    (D.extra||[]).forEach(ex=>{
+      const tid=(ex&&ex.inst)||(isInstStaffRole?myInst:'');
+      if(tid&&opsByInst.has(tid))opsByInst.get(tid).extra.push(ex);
+    });
   }
 
   targetInsts.forEach(z=>{
@@ -7721,7 +7770,12 @@ function buildSaveOps(){
       queueSet('institutions/'+z.id,meta);
     }
     if(isCtlRole||isInstStaffRole){
-      queueSet('institutions/'+z.id+'/ops/data',opsByInst.get(z.id));
+      const oPath='institutions/'+z.id+'/ops/data';
+      const oObj=opsByInst.get(z.id);
+      const oHash=simpleHash(JSON.stringify(oObj));
+      if(docHashes[oPath]!==oHash){
+        pendingOpsInsts.set(z.id,oObj);
+      }
     }
   });
 
@@ -7862,9 +7916,69 @@ async function saveToFirestoreNow(){
   fbWriting=true;fbDirty=false;
   setPill('busy','Saving…');
   try{
+    pendingOpsInsts.clear();
     const ops=buildSaveOps();
     if(ops.length>0){
       await commitOps(ops);
+    }
+    // Transactional field-level merge for ops/data (prevents concurrent teacher saves from overwriting each other!)
+    if(pendingOpsInsts.size>0){
+      const by=fbAuth.currentUser?.email||activeRoleDoc?.id||'';
+      const now=Date.now();
+      const mapKeys=[...INST_MAP_PREFIX_KEYS,'hdone','hplan','hses','usedReqs'];
+      for(const [iid,localOps] of pendingOpsInsts.entries()){
+        const oPath='institutions/'+iid+'/ops/data';
+        const ref=fbDb.doc(oPath);
+        const baseOps=opsBaseline[iid]||{};
+        const merged=await fbDb.runTransaction(async tx=>{
+          const snap=await tx.get(ref);
+          let srv={};
+          if(snap.exists){
+            const raw=snap.data()||{};
+            if(typeof raw.json==='string'){try{srv=JSON.parse(raw.json)||{}}catch(_){srv={}}}
+            else srv=Object.assign({},raw);
+          }
+          const out=Object.assign({},srv);
+          mapKeys.forEach(k=>{
+            const bMap=(baseOps[k]&&typeof baseOps[k]==='object')?baseOps[k]:{};
+            const lMap=(localOps[k]&&typeof localOps[k]==='object')?localOps[k]:{};
+            const sMap=(srv[k]&&typeof srv[k]==='object')?Object.assign({},srv[k]):{};
+            const allK=new Set([...Object.keys(bMap),...Object.keys(lMap)]);
+            allK.forEach(mk=>{
+              const bJ=mk in bMap?JSON.stringify(bMap[mk]):null;
+              const lJ=mk in lMap?JSON.stringify(lMap[mk]):null;
+              if(bJ!==lJ){
+                if(lJ===null)delete sMap[mk];
+                else sMap[mk]=lMap[mk];
+              }
+            });
+            out[k]=sMap;
+          });
+          // Merge extra subjects by id (respecting adds, renames, and deletes relative to baseline!)
+          const bEx=new Map((Array.isArray(baseOps.extra)?baseOps.extra:[]).filter(Boolean).map(x=>[String(x.id),x]));
+          const lEx=new Map((Array.isArray(localOps.extra)?localOps.extra:[]).filter(Boolean).map(x=>[String(x.id),x]));
+          const sEx=new Map((Array.isArray(srv.extra)?srv.extra:[]).filter(Boolean).map(x=>[String(x.id),x]));
+          bEx.forEach((_,id)=>{if(!lEx.has(id))sEx.delete(id)});
+          lEx.forEach((obj,id)=>{
+            if(!bEx.has(id)||JSON.stringify(bEx.get(id))!==JSON.stringify(obj))sEx.set(id,obj);
+          });
+          out.extra=[...sEx.values()];
+          // Union moves & rep safely (never lose another teacher's entries!)
+          const mMap=new Map();
+          [...(Array.isArray(srv.moves)?srv.moves:[]),...(Array.isArray(localOps.moves)?localOps.moves:[])].forEach(m=>{if(m)mMap.set((m.d||'')+'|'+(m.n||'')+'|'+(m.a||'')+'|'+(m.i||''),m)});
+          out.moves=[...mMap.values()].slice(0,500);
+          const rMap=new Map();
+          [...(Array.isArray(srv.rep)?srv.rep:[]),...(Array.isArray(localOps.rep)?localOps.rep:[])].forEach(r=>{if(r)rMap.set((r.inst||'')+'|'+(r.n||'')+'|'+(r.g||'')+'|'+(r.t||''),r)});
+          out.rep=[...rMap.values()].slice(0,500);
+          const js=JSON.stringify(out);
+          const h=simpleHash(js);
+          tx.set(ref,{json:js,updatedAt:now,updatedBy:by,hash:h});
+          return {out,h};
+        });
+        opsBaseline[iid]=JSON.parse(JSON.stringify(merged.out));
+        docHashes[oPath]=merged.h;
+      }
+      pendingOpsInsts.clear();
     }
     setPill('ok','Synced');
   }catch(e){
@@ -7932,7 +8046,7 @@ async function loadFromFirestore(roleDoc){
   base.inst=[];base.students=[];base.staff=[];base.mgmt=[];base.visits={};
   base.ses={};base.hses={};base.sent={};base.msent={};base.sched={};base.assign={};
   base.divs={};base.ct={};base.osel={};base.kcur={};base.kmon={};base.kpend={};
-  base.hwi={};base.hdone={};base.hplan={};base.usedReqs={};base.moves=[];base.rep=[];base.req=[];base.log=[];
+  base.hwi={};base.hdone={};base.hplan={};base.usedReqs={};base.moves=[];base.rep=[];base.req=[];base.sayr=[];base.log=[];if(!Array.isArray(base.extra))base.extra=[];const _mergeExtra=(arr)=>{if(!Array.isArray(arr))return;arr.forEach(ex=>{if(!ex||!ex.id)return;const idx=base.extra.findIndex(z=>z&&String(z.id)===String(ex.id));if(idx>=0)base.extra[idx]=ex;else base.extra.push(ex)});};
 
   if(isBoardViewer){
     const dirSnap=await fbDb.doc('board/directory').get();
@@ -7965,8 +8079,10 @@ async function loadFromFirestore(roleDoc){
       const meta=parseDoc(mSnap);
       if(meta){delete meta.teacherNames;base.inst.push(meta);prevPaths.inst.add(id)}
       const ops=parseDoc(oSnap)||{};
+      opsBaseline[id]=JSON.parse(JSON.stringify(ops));
       INST_MAP_PREFIX_KEYS.forEach(k=>{if(ops[k])Object.assign(base[k],ops[k])});
       ['hdone','hplan','hses','usedReqs'].forEach(k=>{if(ops[k]&&typeof ops[k]==='object')Object.assign(base[k],ops[k])});
+      if(Array.isArray(ops.extra)){base.extra=base.extra.filter(z=>z&&z.inst!==id);_mergeExtra(ops.extra);}
       if(Array.isArray(ops.moves))base.moves.push(...ops.moves);
       if(Array.isArray(ops.rep))base.rep.push(...ops.rep);
 
@@ -7980,6 +8096,10 @@ async function loadFromFirestore(roleDoc){
     try{
       const reqQs=await fbDb.collection('requests').get();
       reqQs.forEach(sn=>{const d=sn.data();if(d){base.req.push(d);prevPaths.req.add(sn.id)}});
+    }catch(_){}
+    try{
+      const sayQs=await fbDb.collection('say_requests').get();
+      sayQs.forEach(sn=>{const d=sn.data();if(d)base.sayr.push(d)});
     }catch(_){}
     if(isCtlRole||role==='board'){
       try{
@@ -7999,8 +8119,10 @@ async function loadFromFirestore(roleDoc){
     const meta=parseDoc(mSnap);
     if(meta){delete meta.teacherNames;base.inst.push(meta);prevPaths.inst.add(myInst)}
     const ops=parseDoc(oSnap)||{};
+    opsBaseline[myInst]=JSON.parse(JSON.stringify(ops));
     INST_MAP_PREFIX_KEYS.forEach(k=>{if(ops[k])Object.assign(base[k],ops[k])});
     ['hdone','hplan','hses','usedReqs'].forEach(k=>{if(ops[k]&&typeof ops[k]==='object')Object.assign(base[k],ops[k])});
+    if(Array.isArray(ops.extra)){base.extra=base.extra.filter(z=>z&&z.inst!==myInst);_mergeExtra(ops.extra);}
     if(Array.isArray(ops.moves))base.moves.push(...ops.moves);
     if(Array.isArray(ops.rep))base.rep.push(...ops.rep);
 
@@ -8019,6 +8141,10 @@ async function loadFromFirestore(roleDoc){
       const reqQs=await fbDb.collection('requests').where('inst','==',myInst).get();
       reqQs.forEach(sn=>{const d=sn.data();if(d){base.req.push(d);prevPaths.req.add(sn.id)}});
     }catch(_){}
+    try{
+      const sayQs=await fbDb.collection('say_requests').where('inst','==',myInst).get();
+      sayQs.forEach(sn=>{const d=sn.data();if(d)base.sayr.push(d)});
+    }catch(_){}
   }else if(isStudent&&myInst&&myId){
     // Least-privilege: student reads ONLY board/public + own inst meta + OWN student document!
     const [mSnap,sSnap]=await Promise.all([
@@ -8034,6 +8160,10 @@ async function loadFromFirestore(roleDoc){
       delete meta.teacherNames;
       base.inst.push(meta);
     }
+    try{
+      const sayQs=await fbDb.collection('say_requests').where('uid','==',fbAuth.currentUser.uid).get();
+      sayQs.forEach(sn=>{const d=sn.data();if(d)base.sayr.push(d)});
+    }catch(_){}
     const stuObj=parseDoc(sSnap);
     if(stuObj){base.students.push(stuObj)}
   }
@@ -8054,28 +8184,66 @@ async function loadFromFirestore(roleDoc){
   return true;
 }
 
+let fbRtTimer=0;
+function scheduleRtReload(){
+  clearTimeout(fbRtTimer);
+  fbRtTimer=setTimeout(async()=>{
+    if(!activeRoleDoc||fbWriting||fbApplyingRemote)return;
+    try{
+      await loadFromFirestore(activeRoleDoc);
+      if(U.user&&!document.activeElement?.matches('input,textarea'))render();
+    }catch(_){}
+  },650);
+}
 function attachRealtimeListeners(){
   clearUnsubs();
   if(!fbReady||!fbAuth||!fbAuth.currentUser||!activeRoleDoc)return;
-  const watchPath=(path)=>{
-    const u=fbDb.doc(path).onSnapshot(async snap=>{
+  const role=activeRoleDoc.role||'';
+  const myInst=activeRoleDoc.inst||'';
+  const isBoardViewer=role==='ctl'||role==='board'||role==='exam';
+  const isInstAdmin=role==='inst'||role==='head';
+  const onErr=err=>{if(err&&err.code!=='permission-denied')setPill('err','Offline')};
+  const watchDoc=(path)=>{
+    fbUnsubs.push(fbDb.doc(path).onSnapshot(snap=>{
       if(!snap.exists||fbWriting||fbApplyingRemote)return;
       const h=snap.data().hash||'';
       if(h&&h===docHashes[path])return;
-      try{
-        await loadFromFirestore(activeRoleDoc);
-        if(U.user&&!document.activeElement?.matches('input,textarea'))render();
-      }catch(_){}
-    },err=>{
-      if(err&&err.code!=='permission-denied')setPill('err','Offline');
-    });
-    fbUnsubs.push(u);
+      scheduleRtReload();
+    },onErr));
   };
-  watchPath('board/public');
-  if(activeRoleDoc.role==='student'&&activeRoleDoc.inst&&activeRoleDoc.id){
-    watchPath('institutions/'+activeRoleDoc.inst+'/students/'+safeId(activeRoleDoc.id));
-  }else if(activeRoleDoc.inst){
-    watchPath('institutions/'+activeRoleDoc.inst+'/ops/data');
+  const watchCol=(q)=>{
+    let first=true;
+    fbUnsubs.push(q.onSnapshot(snap=>{
+      if(first){first=false;return}
+      if(fbWriting||fbApplyingRemote)return;
+      const changed=snap.docChanges().some(ch=>{
+        const h=ch.doc.data()?.hash||'';
+        return ch.type==='removed'||!h||h!==docHashes[ch.doc.ref.path];
+      });
+      if(changed)scheduleRtReload();
+    },onErr));
+  };
+  watchDoc('board/public');
+  if(role==='student'&&myInst&&activeRoleDoc.id){
+    watchDoc('institutions/'+myInst+'/students/'+safeId(activeRoleDoc.id));
+    watchCol(fbDb.collection('say_requests').where('uid','==',fbAuth.currentUser.uid));
+  }else if(isBoardViewer){
+    watchDoc('board/directory');
+    watchCol(fbDb.collection('requests'));
+    watchCol(fbDb.collection('say_requests'));
+    (D.inst||[]).slice(0,25).forEach(z=>{
+      if(!z||!z.id)return;
+      watchDoc('institutions/'+z.id+'/ops/data');
+      watchCol(fbDb.collection('institutions/'+z.id+'/students'));
+      watchCol(fbDb.collection('institutions/'+z.id+'/staff'));
+      watchCol(fbDb.collection('institutions/'+z.id+'/visits'));
+    });
+  }else if(myInst){
+    watchDoc('institutions/'+myInst+'/ops/data');
+    watchCol(fbDb.collection('institutions/'+myInst+'/students'));
+    watchCol(fbDb.collection('institutions/'+myInst+'/staff'));
+    if(isInstAdmin)watchCol(fbDb.collection('institutions/'+myInst+'/mgmt'));
+    watchCol(fbDb.collection('requests').where('inst','==',myInst));
   }
 }
 
@@ -8141,16 +8309,18 @@ async function ensureCloudAccount(email,password,roleDoc){
   return uid;
 }
 
+const _isDemoCred=(em,pw)=>{const e=String(em||'').trim().toLowerCase(),d=dig(pw||'');return !e||e.endsWith('@example.com')||/^900000[012]\d{3}$/.test(d)};
 async function syncAllCloudAccounts(){
   if(!U.user||U.user.type!=='ctl')return say('Controller മാത്രം.');
   if(!initFirebase()||!fbAuth.currentUser)return say('ആദ്യം Cloud-ൽ ലോഗിൻ ചെയ്യുക.');
   say('Cloud അക്കൗണ്ടുകൾ സിങ്ക് ചെയ്യുന്നു…');
-  let added=0,exists=0,failed=0;
+  let added=0,exists=0,failed=0,skippedDemo=0;
   const jobs=[];
-  (D.inst||[]).forEach(z=>{if(z.email&&z.phone)jobs.push([z.email,dig(z.phone),{role:'inst',id:'inst'+z.id,inst:z.id}])});
-  (D.board||[]).forEach(b=>{if(b.email&&b.mobile)jobs.push([b.email,dig(b.mobile),{role:'board',id:b.id}])});
-  (D.mufs||[]).forEach(m=>{if(m.email&&m.mobile)jobs.push([m.email,dig(m.mobile),{role:'exam',id:m.id}])});
-  (D.ctls||[]).forEach(c=>{if(c.email&&c.phone)jobs.push([c.email,dig(c.phone),{role:'ctl',id:c.id}])});
+  const pushJob=(em,pw,rd)=>{if(_isDemoCred(em,pw)){skippedDemo++;return}jobs.push([em,dig(pw),rd])};
+  (D.inst||[]).forEach(z=>{if(z.email&&z.phone)pushJob(z.email,z.phone,{role:'inst',id:'inst'+z.id,inst:z.id})});
+  (D.board||[]).forEach(b=>{if(b.email&&b.mobile)pushJob(b.email,b.mobile,{role:'board',id:b.id})});
+  (D.mufs||[]).forEach(m=>{if(m.email&&m.mobile)pushJob(m.email,m.mobile,{role:'exam',id:m.id})});
+  (D.ctls||[]).forEach(c=>{if(c.email&&c.phone)pushJob(c.email,c.phone,{role:'ctl',id:c.id})});
   (D.staff||[]).forEach(s=>{if(s.status==='active'&&s.role!=='office'&&s.dob)jobs.push([idToEmail(s.id,'f'),dobToPw(s.dob),{role:s.role,id:s.id,inst:s.inst}])});
   (D.students||[]).forEach(s=>{if(s.status==='active'&&s.dob)jobs.push([idToEmail(s.id,'s'),dobToPw(s.dob),{role:'student',id:s.id,inst:s.inst}])});
 
@@ -8160,7 +8330,7 @@ async function syncAllCloudAccounts(){
     else if(r)added++;
     else failed++;
   }
-  say('Sync പൂർത്തിയായി: പുതിയത് '+added+', നിലവിലുള്ളത് '+exists+(failed?', പരാജയപ്പെട്ടത് '+failed:''));
+  say('Sync പൂർത്തിയായി: പുതിയത് '+added+', നിലവിലുള്ളത് '+exists+(skippedDemo?', ഡെമോ ഒഴിവാക്കി '+skippedDemo:'')+(failed?', പരാജയപ്പെട്ടത് '+failed:''));
 }
 
 // ===== REAL FIREBASE LOGIN (NO hardcoded ctl / 1234!) =====
@@ -10790,9 +10960,16 @@ function _checkEditCommon(kind){
     A[actName]=function(...args){
       const err=_checkEditCommon(kind);
       if(err)return say(err);
+      const _prevDob=(actName==='estu'?(stu(U.es)?.dob||''):actName==='estf'?(sf(U.ef)?.dob||''):'');
+      const _nextDob=(actName==='estu'?V('edob'):actName==='estf'?V('fdb'):'');
       const dk=_activeDraftKey();
       const res=_orig.apply(this,args);
-      if(dk&&!document.querySelector('button[data-a="'+actName+'"]'))_irfClearDraft(dk);
+      if(dk&&!document.querySelector('button[data-a="'+actName+'"]')){
+        _irfClearDraft(dk);
+        if(_prevDob&&_nextDob&&_prevDob!==_nextDob){
+          setTimeout(()=>say('⚠ ജനനത്തീയതി മാറ്റി. പുതിയ തീയതി ലോഗിൻ പാസ്‌വേഡാക്കാൻ Firebase Console → Authentication-ലും അപ്ഡേറ്റ് ചെയ്യുക.'),600);
+        }
+      }
       return res;
     };
   }
@@ -11200,7 +11377,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:366,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:367,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -11328,7 +11505,7 @@ function openAskEditModal(key,label){
     const rsn=(document.getElementById('askEdReason')?.value||'').trim()||'തിരുത്തൽ ആവശ്യമുണ്ട്';
     D.req=D.req||[];
     D.req.push({
-      id:++D.seq,
+      id:'req_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,7),
       uid:uid(),
       appUid:uid(),
       uname:U.user.name,
@@ -11349,8 +11526,34 @@ function openAskEditModal(key,label){
   };
 }
 window.openAskEditModal=openAskEditModal;
+window.submitSayRequestCloud=async function(rec){
+  try{
+    if(!initFirebase()||!fbAuth.currentUser||!rec||!rec.id)return false;
+    await fbDb.doc('say_requests/'+safeId(rec.id)).set(Object.assign({},rec,{uid:fbAuth.currentUser.uid,st:'pending',updatedAt:Date.now()}));
+    return true;
+  }catch(e){console.error('say_requests create error:',e);say('സേ പരീക്ഷാ അപേക്ഷ സെർവറിലേക്ക് സേവ് ചെയ്യാനായില്ല.');return false}
+};
+window.markSayRequestSeenCloud=async function(rec){
+  try{
+    if(!initFirebase()||!fbAuth.currentUser||!rec||!rec.id)return false;
+    await fbDb.doc('say_requests/'+safeId(rec.id)).set({st:'seen',updatedAt:Date.now()},{merge:true});
+    return true;
+  }catch(e){console.error('say_requests update error:',e);return false}
+};
+window.sendCloudPwReset=async function(email,id){
+  try{
+    if(!initFirebase())return say('ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിക്കുക.');
+    await fbAuth.sendPasswordResetEmail(String(email||'').trim().toLowerCase());
+    log('പാസ്‌വേഡ് റീസെറ്റ് ഇമെയിൽ അയച്ചു',null,String(email||id||''));
+    save();
+    say('✓ പാസ്‌വേഡ് റീസെറ്റ് ലിങ്ക് '+email+' എന്ന ഇമെയിലിലേക്ക് അയച്ചു!');
+  }catch(e){
+    console.error('sendPasswordResetEmail error:',e);
+    say('റീസെറ്റ് ഇമെയിൽ അയക്കാനായില്ല ('+(e&&e.code||'error')+'). ഈ ഇമെയിൽ Firebase Authentication-ൽ ഉണ്ടെന്ന് ഉറപ്പാക്കുക.');
+  }
+};
 window.irfCloud={
-  version:366,
+  version:367,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -11361,7 +11564,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v366-splash-script">
+<script id="v367-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
