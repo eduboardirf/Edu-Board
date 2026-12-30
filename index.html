@@ -8,33 +8,109 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v390-splash-style">
+<style id="v393-splash-style">
+html.irf-splashing,body.irf-splashing{overflow:hidden!important}
 #irfSplash{
-  position:fixed;inset:0;z-index:99999;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
-  background:radial-gradient(circle at 50% 38%,#ffffff 0%,#e8f2ff 62%,#d7e7fb 100%);
-  transition:opacity .38s ease,visibility .38s ease;
+  position:fixed;top:0;right:0;bottom:0;left:0;inset:0;z-index:200000!important;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(160deg,#0b2447 0%,#123764 50%,#091d36 100%);
+  color:#fff;padding:24px;box-sizing:border-box;
+  transition:opacity .42s ease,visibility .42s ease;
 }
 #irfSplash.hide{opacity:0;visibility:hidden;pointer-events:none}
-#irfSplash img{
-  width:118px;height:118px;object-fit:contain;border-radius:50%;
-  box-shadow:0 12px 32px rgba(15,44,108,.18);
-  animation:irfPop .55s cubic-bezier(.22,1,.36,1) both;
+#irfSplash .sp-pat{
+  position:absolute;inset:0;pointer-events:none;opacity:.09;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z' fill='none' stroke='%23e8c868' stroke-width='0.9'/%3E%3Cpath d='M24 8L40 24L24 40L8 24Z' fill='none' stroke='%23e8c868' stroke-width='0.5' opacity='.6'/%3E%3Ccircle cx='24' cy='24' r='1.6' fill='%23f2d67d' opacity='.65'/%3E%3C/svg%3E");
+  background-size:48px 48px;
 }
-#irfSplash b{
-  font:700 17px/1.3 'Plus Jakarta Sans',system-ui,sans-serif;
-  color:#0f2c6c;letter-spacing:.2px;text-align:center;
+#irfSplash .sp-glow{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-56%);
+  width:280px;height:280px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(232,200,104,.22) 0%,rgba(232,200,104,0) 70%);
 }
-#irfSplash small{
-  font:600 12px/1.3 'Noto Sans Malayalam',system-ui,sans-serif;
-  color:#3b5b94;text-align:center;
+#irfSplash .sp-wrap{
+  position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;
+  width:100%;max-width:340px;
+  animation:irfFadeUp .55s cubic-bezier(.22,1,.36,1) both;
 }
-@keyframes irfPop{0%{opacity:0;transform:scale(.86)}100%{opacity:1;transform:scale(1)}}
-@keyframes irfSpin{to{transform:rotate(360deg)}}
-#irfSplash .sp-ring{
-  width:24px;height:24px;border-radius:50%;margin-top:4px;
-  border:2.5px solid rgba(21,83,184,.18);border-top-color:#1553b8;
-  animation:irfSpin .8s linear infinite;
+#irfSplash .sp-ar{
+  font-family:'Amiri','Noto Naskh Arabic','Traditional Arabic','Segoe UI',serif;
+  font-size:21px;font-weight:700;line-height:1.45;color:#f1da8c;direction:rtl;
+  margin-bottom:24px;text-shadow:0 2px 10px rgba(0,0,0,.32);
+}
+#irfSplash .sp-orb{
+  position:relative;width:158px;height:158px;display:flex;align-items:center;justify-content:center;
+}
+#irfSplash .sp-arc1,#irfSplash .sp-arc2{
+  position:absolute;border-radius:50%;pointer-events:none;box-sizing:border-box;
+}
+#irfSplash .sp-arc1{
+  inset:0;border:2.5px solid transparent;
+  border-top-color:#f2d67d;border-right-color:#f2d67d;
+  animation:irfArcSpin 2.6s linear infinite;
+}
+#irfSplash .sp-arc2{
+  inset:10px;border:1.5px solid transparent;
+  border-bottom-color:rgba(242,214,125,.65);border-left-color:rgba(242,214,125,.65);
+  animation:irfArcSpinRev 3.6s linear infinite;
+}
+#irfSplash .sp-logo{
+  width:114px;height:114px;border-radius:50%;background:#fff;padding:4px;box-sizing:border-box;
+  box-shadow:0 14px 36px rgba(0,0,0,.42),0 0 28px rgba(232,200,104,.16);
+  display:flex;align-items:center;justify-content:center;
+  animation:irfPop .6s cubic-bezier(.22,1,.36,1) both;
+}
+#irfSplash .sp-logo img{width:100%;height:100%;border-radius:50%;object-fit:contain;display:block}
+#irfSplash .sp-title{
+  margin-top:22px;font:800 28px/1.2 'Plus Jakarta Sans',system-ui,sans-serif;
+  color:#fff;letter-spacing:.5px;
+}
+#irfSplash .sp-orn{
+  display:flex;align-items:center;gap:8px;width:154px;margin:10px 0 8px;
+}
+#irfSplash .sp-orn i{flex:1;height:1px;background:rgba(242,214,125,.72);display:block}
+#irfSplash .sp-orn b{width:6px;height:6px;background:#f2d67d;transform:rotate(45deg);display:block}
+#irfSplash .sp-sub{
+  font:600 13.5px/1.35 'Noto Sans Malayalam',system-ui,sans-serif;
+  color:#d6e2f5;
+}
+#irfSplash .sp-prog{margin-top:34px;width:248px;max-width:86%}
+#irfSplash .sp-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px;
+}
+#irfSplash .irf-sp-st{
+  font:600 12px/1.25 'Noto Sans Malayalam',system-ui,sans-serif;
+  color:#e8d38d;background:none;border:0;padding:0;margin:0;box-shadow:none;
+  border-radius:0;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+#irfSplash .sp-pct{
+  font:800 13px/1 'Plus Jakarta Sans',system-ui,sans-serif;
+  color:#fff3c4;font-variant-numeric:tabular-nums;letter-spacing:.3px;flex:none;
+}
+#irfSplash .sp-bar{
+  width:100%;height:6px;border-radius:999px;background:rgba(255,255,255,.15);
+  overflow:hidden;position:relative;box-shadow:inset 0 1px 2px rgba(0,0,0,.35);
+}
+#irfSplash .sp-fill{
+  position:relative;height:100%;width:8%;border-radius:999px;
+  background:linear-gradient(90deg,#c9a23b 0%,#fff2b8 55%,#e8c868 100%);
+  box-shadow:0 0 12px rgba(243,217,133,.72);
+  transition:width .26s cubic-bezier(.22,1,.36,1);
+  overflow:hidden;
+}
+#irfSplash .sp-fill::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.62),transparent);
+  transform:translateX(-100%);
+  animation:irfShimmer 1.35s ease-in-out infinite;
+}
+@keyframes irfPop{0%{opacity:0;transform:scale(.84)}100%{opacity:1;transform:scale(1)}}
+@keyframes irfFadeUp{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
+@keyframes irfArcSpin{to{transform:rotate(360deg)}}
+@keyframes irfArcSpinRev{to{transform:rotate(-360deg)}}
+@keyframes irfShimmer{to{transform:translateX(100%)}}
+@media (prefers-reduced-motion:reduce){
+  #irfSplash .sp-arc1,#irfSplash .sp-arc2,#irfSplash .sp-fill::after,#irfSplash .sp-logo,#irfSplash .sp-wrap{animation:none!important}
 }
 </style><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important} .inst-title{border:0;background:transparent;padding:0;color:inherit;font:inherit;font-weight:700;display:inline-flex;align-items:center;gap:8px;cursor:pointer}.inst-title span{font-size:1.5em;line-height:1;color:var(--muted,#777)}.inst-home-title{width:100%;text-align:left;min-height:76px;margin:0 0 10px}.inst-home-title .tt{align-items:flex-start;gap:3px}.inst-home-title .tt b{font-size:1.18rem;line-height:1.35}.inst-home-title .tt small{display:block;font-size:.78rem;font-weight:400;color:var(--muted,#777)}
 .attperiod{border:1px solid var(--line);border-radius:8px;padding:9px 12px;background:var(--card);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.attperiod b{color:var(--acc)}.att-sub{margin:6px 0 0 12px}.att-send .sbkh{min-height:42px}
@@ -530,7 +606,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v390-upload-style">
+<style id="v393-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +637,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v390-crop-style">
+<style id="v393-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +708,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v390-polish-style">
+<style id="v393-polish-style">
 .oth-mx{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .oth-mx table{width:100%;border-collapse:collapse;table-layout:auto;margin:0}
 .oth-mx th,.oth-mx td{border-bottom:1px solid #dbe6f6;padding:7px 4px;text-align:center;vertical-align:middle;font-size:12.5px}
@@ -699,7 +775,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v390-slots-style">
+<style id="v393-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
@@ -883,7 +959,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v390-com2-style">
+<style id="v393-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -939,7 +1015,7 @@ body #app .stf-qdocs a.doc-open{padding:4px 10px!important;font:600 11px/1.25 'N
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v390-addr-lock-style">
+<style id="v393-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -968,7 +1044,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v390-qdet-style">
+<style id="v393-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -1140,7 +1216,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
 }
 #app .draft-clr:hover,.draft-clr:hover{background:#fef2f2 !important}
 </style>
-<style id="v390-othmx-fix">
+<style id="v393-othmx-fix">
 #app .oth-mx{display:block;width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box}
 #app .oth-mx table{width:100%!important;min-width:0!important;border-collapse:collapse!important;table-layout:fixed!important;margin:0!important}
 #app .oth-mx col.omx-ci{width:28%}
@@ -6398,7 +6474,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:390,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:393,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function safeMergeBackup(d){
   const mergeArr=(cur,bk,idFn)=>{
     const m=new Map();
@@ -7884,7 +7960,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v390-firebase-bridge">
+<script id="v393-firebase-bridge">
 (function(){
 'use strict';
 
@@ -11732,7 +11808,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:390,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:393,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -11908,7 +11984,7 @@ window.sendCloudPwReset=async function(email,id){
   }
 };
 window.irfCloud={
-  version:390,
+  version:393,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -11919,37 +11995,75 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v390-splash-script">
+<script id="v393-splash-script">
 (function(){
   try{
+    var logoSrc=(typeof APPLOGO==='string'&&APPLOGO)?APPLOGO:'./icon-192.png';
     if(typeof APPLOGO==='string'&&APPLOGO){
       var lnk=document.querySelector('link[rel="shortcut icon"]');
       if(lnk&&location.protocol==='file:')lnk.href=APPLOGO;
     }
     var sp=document.createElement('div');
     sp.id='irfSplash';
-    var img=document.createElement('img');
-    img.alt='Edu-Board';
-    img.src=(typeof APPLOGO==='string'&&APPLOGO)?APPLOGO:'./icon-192.png';
-    var b=document.createElement('b');
-    b.textContent='Edu-Board';
-    var sm=document.createElement('small');
-    sm.textContent='ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്';
-    var ring=document.createElement('div');
-    ring.className='sp-ring';
-    sp.appendChild(img);sp.appendChild(b);sp.appendChild(sm);sp.appendChild(ring);
+    sp.innerHTML='<div class="sp-pat"></div><div class="sp-glow"></div>'
+      +'<div class="sp-wrap">'
+      +'<div class="sp-ar">لجنة التعليم العرفانية للشريعة وتحفيظ القرءان</div>'
+      +'<div class="sp-orb"><div class="sp-arc1"></div><div class="sp-arc2"></div><div class="sp-logo"><img alt="Edu-Board" src="'+logoSrc+'"></div></div>'
+      +'<div class="sp-title">Edu-Board</div>'
+      +'<div class="sp-orn"><i></i><b></b><i></i></div>'
+      +'<div class="sp-sub">ഇർഫാനിയ വിദ്യാഭ്യാസ ബോർഡ്</div>'
+      +'<div class="sp-prog">'
+        +'<div class="sp-meta"><span class="irf-sp-st" id="irfSpSt">ആപ്പ് തയ്യാറാക്കുന്നു…</span><span class="sp-pct" id="irfSpPct">12%</span></div>'
+        +'<div class="sp-bar"><div class="sp-fill" id="irfSpFill" style="width:12%"></div></div>'
+      +'</div></div>';
+    document.documentElement.classList.add('irf-splashing');
+    document.body.classList.add('irf-splashing');
     document.body.appendChild(sp);
+
+    var curPct=12,closing=false,tick=0;
+    var fillEl=document.getElementById('irfSpFill');
+    var pctEl=document.getElementById('irfSpPct');
+    var stEl=document.getElementById('irfSpSt');
+    var setProg=function(p,label){
+      var n=Math.max(curPct,Math.min(100,Math.round(p)));
+      curPct=n;
+      if(fillEl)fillEl.style.width=n+'%';
+      if(pctEl)pctEl.textContent=n+'%';
+      if(label&&stEl)stEl.textContent=label;
+    };
+    window.__irfSetSplashProgress=setProg;
+
+    // Smoothly glide progress through real startup stages until auth/data finishes
+    tick=setInterval(function(){
+      if(closing)return;
+      if(curPct<42)setProg(curPct+8,'ആപ്പ് തയ്യാറാക്കുന്നു…');
+      else if(curPct<72)setProg(curPct+6,'ലോഗിൻ പരിശോധിക്കുന്നു…');
+      else if(curPct<92)setProg(curPct+3,'വിവരങ്ങൾ ലോഡ് ചെയ്യുന്നു…');
+    },220);
+    if(document.fonts&&document.fonts.ready){
+      document.fonts.ready.then(function(){if(!closing)setProg(Math.max(curPct,56),'ലോഗിൻ പരിശോധിക്കുന്നു…')}).catch(function(){});
+    }
+
     var hide=function(){
-      if(!sp||sp.classList.contains('hide'))return;
-      sp.classList.add('hide');
-      setTimeout(function(){if(sp&&sp.parentNode)sp.parentNode.removeChild(sp)},420);
+      if(closing||!sp||sp.classList.contains('hide'))return;
+      closing=true;
+      clearInterval(tick);
+      setProg(100,'തയ്യാർ!');
+      setTimeout(function(){
+        if(!sp)return;
+        document.documentElement.classList.remove('irf-splashing');
+        document.body.classList.remove('irf-splashing');
+        sp.classList.add('hide');
+        setTimeout(function(){if(sp&&sp.parentNode)sp.parentNode.removeChild(sp)},440);
+      },220);
     };
     window.__irfHideSplash=hide;
+
     // Safety fallback only if Firebase Auth cannot respond at all (e.g. totally offline)
     var fbActive=!!window.__irfAuthChecking;
     if(!fbActive){
-      window.addEventListener('load',function(){setTimeout(hide,420)});
-      setTimeout(hide,1400);
+      window.addEventListener('load',function(){setTimeout(hide,580)});
+      setTimeout(hide,1600);
     }else{
       setTimeout(hide,10000);
     }
