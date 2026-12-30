@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Edu-Board">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style id="v369-splash-style">
+<style id="v370-splash-style">
 #irfSplash{
   position:fixed;inset:0;z-index:99999;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
@@ -530,7 +530,7 @@ html body .lp-card button.lp-opt.on {
 .cloud-pill.err i{background:#f87171;box-shadow:0 0 0 2.5px rgba(248,113,113,.32)}
 @media(max-width:500px){.cloud-pill span{display:none}.cloud-pill{padding:6px;background:rgba(9,24,58,.42)}}
 </style>
-<style id="v369-upload-style">
+<style id="v370-upload-style">
 .upbox{
   display:flex;flex-direction:column;gap:6px;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -561,7 +561,7 @@ html body .lp-card button.lp-opt.on {
 }
 .doc-path-hint{font-size:11px;color:#64748b;margin-top:2px;word-break:break-word}
 </style>
-<style id="v369-crop-style">
+<style id="v370-crop-style">
 .pphoto-box{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   padding:10px 12px;border:1.5px dashed #9bb6e3;border-radius:12px;
@@ -632,7 +632,7 @@ html body .lp-card button.lp-opt.on {
 /* Ensure profile photos look crisp in 4:5 passport framing */
 .pph img,.av img{object-fit:cover!important;object-position:center top!important}
 </style>
-<style id="v369-polish-style">
+<style id="v370-polish-style">
 /* Rounded-corner passport-size (4:5) photos EVERYWHERE instead of circles */
 img.ph, .ph, .ph.none, #app .ph, #app img.ph{
   width:96px !important;height:120px !important;aspect-ratio:4/5 !important;
@@ -673,7 +673,7 @@ img.ph, .ph, .ph.none, #app .ph, #app img.ph{
 .lead-sub{font-size:12px;color:#526480}
 .lead-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;align-items:center}
 </style>
-<style id="v369-slots-style">
+<style id="v370-slots-style">
 .dslots-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:6px 0}
 .doccats-wrap{grid-column:1 / -1;width:100%}
 .doccats-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
@@ -835,7 +835,7 @@ body #app button.sp-doc-btn::before,body #app button.sp-doc-btn::after{content:n
 .dcrop-h.sw{left:-11px;bottom:-11px;cursor:nesw-resize}
 .dcrop-h.se{right:-11px;bottom:-11px;cursor:nwse-resize}
 </style>
-<style id="v369-com2-style">
+<style id="v370-com2-style">
 .com2-wrap{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0}
 .com2-title{font:700 13.5px/1.3 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#0f2c6c;margin:4px 0 0}
 .com2-card{
@@ -891,7 +891,7 @@ body #app button.sp-doc-btn::before,body #app button.sp-doc-btn::after{content:n
 .com2-cancel{background:#e2e8f0;color:#1e293b}
 .com2-warn{font:600 12px/1.35 'Noto Sans Malayalam','Plus Jakarta Sans',sans-serif;color:#b91c1c;background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:8px 10px}
 </style>
-<style id="v369-addr-lock-style">
+<style id="v370-addr-lock-style">
 .saddr-box{
   width:100%;box-sizing:border-box;border:1px solid #c9daf5;border-radius:13px;
   padding:10px 12px;background:#f8fbff;margin:4px 0;
@@ -920,7 +920,7 @@ button[data-a="iadd"], button[data-a="isave"], button[data-a="add"], #c2Save{
   transition:opacity .22s ease, filter .22s ease, box-shadow .22s ease !important;
 }
 </style>
-<style id="v369-qdet-style">
+<style id="v370-qdet-style">
 .qdet-card{
   border:1px solid #c9daf5;border-radius:12px;padding:9px 11px;background:#f8fbff;
   display:flex;flex-direction:column;gap:7px;margin-top:4px;width:100%;box-sizing:border-box;
@@ -4148,7 +4148,7 @@ const exFor=x=>{const i=U.user?.inst;return !i||(x.st=='h'?hasH(i):hasS(i))},exn
 const exnCard=()=>{const prev=D.seen['x'+uid()]||0,l=(D.exn||[]).filter(exFor);if(reader()&&D.seen['x'+uid()]!==D.seq){D.seen['x'+uid()]=D.seq;save()}
 return l.length?card('പരീക്ഷാ തീയതികൾ',`<div class="fit">${table(['പരീക്ഷ','വിഭാഗം','തീയതികൾ'],l.map(x=>[(x.id>prev?'<span class="new">പുതിയത്</span> ':'')+esc(EXK.find(z=>z[0]==x.e)?.[1]||x.e)+'<div class="mut">'+esc(x.y)+'</div>',EXS.find(z=>z[0]==x.st)?.[1]||'',x.dates.map(dmy).join('<br>')]))}</div>`):''};
 const unread=()=>exnN()+(reader()?[...(['teacher','head'].includes(U.user.type)?[]:D.circ),...(U.user.type=='inst'?[]:D.syl)].filter(x=>x.id>(D.seen[uid()]||0)).length:0);
-const hprog=x=>{const _b=x.base&&(x.base.juz||x.base.page)?`<div class="hprog-item"><small>മുമ്പ് പഠിച്ചത്</small><b>${hz(x.base.juz,x.base.page)}</b></div>`:'';return `<div class="hprog-grid"><div class="hprog-item"><small>പഠനം തുടങ്ങിയിട്ട്</small><b>${dur(x.joined)}</b></div><div class="hprog-item"><small>മനഃപാഠമാക്കിയത്</small><b>${hz(x.juz,x.page)}</b></div>${_b}<div class="hprog-item${_b?'':' full'}"><small>ഹിഫ്ള് അധ്യാപകൻ</small><b>${esc(tname(x))}</b></div></div>`};
+const hprog=x=>`<div class="hprog-grid"><div class="hprog-item"><small>പഠനം തുടങ്ങിയിട്ട്</small><b>${dur(x.joined)}</b></div><div class="hprog-item"><small>മനഃപാഠം</small><b>${hz(x.juz,x.page)}</b></div><div class="hprog-item full"><small>ഹിഫ്ള് അധ്യാപകൻ</small><b>${esc(tname(x))}</b></div></div>`;
 const circulars=(noSyl)=>{const prev=reader()?D.seen[uid()]||0:Infinity,nw=x=>x.id>prev?'<span class="new">പുതിയത്</span> ':'';
 const h=card('സർക്കുലറുകൾ',table(['വിഷയം','PDF'],D.circ.map(c=>[nw(c)+'<span class="wrapt">'+esc(c.t)+'</span>',/^https:\/\//.test(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">തുറക്കുക</a>`:'<span class="mut">ലിങ്ക് ചേർത്തിട്ടില്ല</span>'])))+(noSyl?'':card('മാസ സിലബസ്',table(['ക്ലാസ്','മാസം','വിഷയം','മുതൽ','വരെ'],D.syl.map(s=>[nw(s)+s.cls,s.m,esc(s.sub),esc(s.from),esc(s.to)]))));
 if(reader()){D.seen[uid()]=D.seq;save()}return h};
@@ -4459,7 +4459,7 @@ const _fdDl=`<dl>`
   +row('പഠനം പൂർത്തിയാക്കിയ വർഷം',esc(stuSchYear(x))||'—')
   +`</dl>`;
 const _fdSec=`<button type="button" class="sp-fd-btn" data-spfd="${esc(x.id)}" aria-expanded="${_isOpen?'true':'false'}"><span>Full Details</span><span class="sp-fd-arr" aria-hidden="true">▾</span></button><div class="sp-fd-body" id="spfd_${esc(x.id)}"${_isOpen?'':' hidden'}>${_fdDl}</div>`;
-const mainCard=`<section class="card sp-card">${_top}<div class="sp-body"><div class="sp-info">${_left}</div>${_ph}</div>${_fdSec}${H?hprog(x):''}</section>`;
+const mainCard=`<section class="card sp-card">${_top}<div class="sp-body"><div class="sp-info">${_left}</div>${_ph}</div>${H?hprog(x):''}${_fdSec}</section>`;
 const _docSec=!seeDocs(x)?'':(()=>{
   const _dOpen=!!(U.__spdocOpen&&U.__spdocOpen[x.id]);
   const _inc=personIncompleteReasons(x);
@@ -5993,7 +5993,7 @@ function verifyCurrentLogin(onOK){
   o.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();o.querySelector('#pwverifyyes').click()}if(e.key==='Escape')close()});document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));setTimeout(()=>$('pwverifyval')?.focus(),60);
 }
 const PASSWORD_GATED_ACTIONS=new Set(['backup','reset','restorePick','pub','exsw','exsave','pwreset','block','mufdelyes','cdelyes','promo','over','hclose','move','out','subdel','delasyl','admopen','send','swgo','tc','vsubask','srm','delsub']);
-function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:369,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
+function downloadBackup(){try{const payload={app:'IRFANIYYA Educational Board',version:370,createdAt:new Date().toISOString(),data:D};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='EduBoard_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say('Backup ഫയൽ ഡൗൺലോഡ് ആരംഭിച്ചു. Google Drive-ലേക്ക് പിന്നീട് ഈ ഫയൽ അപ്‌ലോഡ് ചെയ്യാം.')}catch(e){say('Backup സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റോറേജ് പരിശോധിക്കുക.')}}
 function safeMergeBackup(d){
   const mergeArr=(cur,bk,idFn)=>{
     const m=new Map();
@@ -7479,7 +7479,7 @@ if(typeof A==='object'&&A){A.bakmenu=openBackupModal}
 window.openBackupModal=openBackupModal;
 })();
 </script>
-<script id="v369-firebase-bridge">
+<script id="v370-firebase-bridge">
 (function(){
 'use strict';
 
@@ -11388,7 +11388,7 @@ async function runDailyDriveBackup(force){
   _gdriveBkRunning=true;
   try{
     if(force)say('Google Drive ബാക്കപ്പ് അപ്‌ലോഡ് ചെയ്യുന്നു…');
-    const payload={app:'Edu-Board',version:369,date:todayStr,createdAt:new Date().toISOString(),data:D};
+    const payload={app:'Edu-Board',version:370,date:todayStr,createdAt:new Date().toISOString(),data:D};
     const jsonStr=JSON.stringify(payload);
     const j=await postToDrive({
       secret:GDRIVE_SECRET,
@@ -11564,7 +11564,7 @@ window.sendCloudPwReset=async function(email,id){
   }
 };
 window.irfCloud={
-  version:369,
+  version:370,
   schema:'per-institution/per-student/per-staff',
   init:initFirebase,
   saveNow:saveToFirestoreNow,
@@ -11575,7 +11575,7 @@ window.irfCloud={
 };
 })();
 </script>
-<script id="v369-splash-script">
+<script id="v370-splash-script">
 (function(){
   try{
     if(typeof APPLOGO==='string'&&APPLOGO){
